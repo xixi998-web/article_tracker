@@ -26710,5 +26710,21 @@
   "doi:10.1007/s11270-026-10186-z": {
     "source": "top_journal",
     "title": "Esterified Banana Peel Waste as a Low-Cost Biosorbent for Heavy Metal Removal from Real Paint Manufacturing Wastewater: Effects of Concentration, pH, Contact Time, Dosage, and Regeneration"
+  },
+  "arxiv:2611.29236": {
+    "source": "top_journal",
+    "title": "Complementary Geometry in Gaussian Splatting"
+  },
+  "arxiv:2611.29148": {
+    "source": "top_journal",
+    "title": "ArborNet: Volume- and skeleton-aware completion of tree quantitative structure models from incomplete point clouds using anchor-conditioned graph learning"
+  },
+  "arxiv:2611.29630": {
+    "source": "top_journal",
+    "title": "SuperFine3D: Efficient Global-Local Recursive Refinement for Extremely Detailed 3D Geometry Generation"
+  },
+  "doi:10.1145/3842721.3849681": {
+    "source": "top_journal",
+    "title": "Towards Agile and Active Scene Update for Embodied Space Exploration: A WiFi-Guided Approach"
   }
 }
