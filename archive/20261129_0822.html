@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Tracker</title>
+<style>:root{--acc:#16a34a}</style>
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--text:#0f172a;--muted:#667085;--border:#e5e7eb;--acc:#2563eb}
+:root[data-theme="dark"]{--bg:#0b0f17;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--border:#1f2937;--acc:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6}
+.container{max-width:900px;margin:0 auto;padding:18px}
+.header{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:8px 0 16px;flex-wrap:wrap}
+h1{font-size:22px;margin:0}
+.badge{font-size:12px;color:#111827;background:var(--acc);padding:2px 8px;border-radius:999px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.title{font-weight:700;margin:0 0 6px 0;font-size:18px}
+.meta-line{color:var(--muted);font-size:13px;margin:2px 0}
+.links a{color:var(--acc);text-decoration:none;margin-right:12px}
+.links a:hover{text-decoration:underline}
+.detail{margin-top:10px;background:rgba(2,6,23,.03);border:1px solid var(--border);border-radius:10px;padding:8px 10px}
+summary{cursor:pointer;color:var(--acc)}
+.mono{white-space:pre-wrap;background:rgba(2,6,23,.03);border:1px solid var(--border);padding:10px;border-radius:10px}
+.tier-badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px}
+.tier-core{background:#dbeafe;color:#1d4ed8}
+.tier-proxy{background:#fef3c7;color:#92400e}
+.tier-eco{background:#d1fae5;color:#065f46}
+.tier-noise{background:#f3f4f6;color:#6b7280}
+[data-theme="dark"] .tier-core{background:#1e3a5f;color:#93c5fd}
+[data-theme="dark"] .tier-proxy{background:#422006;color:#fbbf24}
+[data-theme="dark"] .tier-eco{background:#064e3b;color:#6ee7b7}
+[data-theme="dark"] .tier-noise{background:#374151;color:#9ca3af}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--border);background:var(--card);padding:6px 10px;border-radius:10px;cursor:pointer;color:var(--text)}
+.btn:hover{border-color:var(--acc)}
+.hr{height:1px;background:var(--border);margin:14px 0}
+.history-list a{display:block;color:var(--acc);text-decoration:none;margin:4px 0}
+.history-list a:hover{text-decoration:underline}
+.footer{color:var(--muted);font-size:13px;margin:20px 0 10px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>Paper Tracker</h1>
+<div style="display:flex;gap:10px;align-items:center">
+
+<div class="controls">
+  <button class="btn" onclick="__toggleTheme()">Theme: <span id="theme-label" style="margin-left:6px">AUTO</span></button>
+  <button class="btn" onclick="__expandAll(true)">Expand All</button>
+  <button class="btn" onclick="__expandAll(false)">Collapse All</button>
+</div>
+<span class="badge">2026-11-29 08:22 · Core 2 · Proxy 0 · Eco 1</span>
+</div>
+</div>
+<div class="hr"></div>
+<div class="row">
+<div class="card"><div class="title">Rice Husk Accumulation and Soil Physicochemical Properties in Wukari Local Government Area, Taraba State, Nigeria<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: R. Gabriel, Esther Baba, Y. Ahmed, V. Ojeh, Calvin Adda</div>
+<div class="meta-line">Venue: African Journal of Climate, Environment and Interdisciplinary Research</div>
+<div class="meta-line">Published: 2026-11-22</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/24d5d4457461fbe9b9d79a5d80886e36e1fd307a">Abs</a> · <a href="https://journals.ipsintelligentsia.com/life-science/index.php/ajceir/article/download/202/196">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">This study assessed the physicochemical characteristics of soils associated with rice husk accumulation around selected rice milling centres in Wukari Local Government Area, Taraba State, Nigeria. Specifically, the study determined the levels of eight soil physicochemical properties and compared their values between rice husk-affected soils and nearby reference soils. Five rice milling locations were purposively selected, and 20 surface soil samples (0–20 cm) were collected, comprising 10 rice husk-affected and 10 reference samples. Laboratory analyses determined soil pH, organic matter, total nitrogen, available phosphorus, exchangeable potassium, water holding capacity, bulk density and porosity. Data were analysed using descriptive statistics and independent samples t tests at a 5% significance level. The results revealed higher mean values of organic matter (20.90% versus 18.69%), total nitrogen (6.32% versus 0.19%), exchangeable potassium (2.62 meq/100g versus 0.57 meq/100g) and porosity (61.16% versus 31.25%) in rice husk-affected soils compared with reference soils. Conversely, available phosphorus (2.87 mg/kg versus 7.40 mg/kg), water holding capacity (1.34 % versus 1.68%) and bulk density (0.95 g/cm³ versus 1.67 g/cm³) were lower in the affected soils. Differences in these seven indicators were statistically significant (p ≤ .002), whereas soil pH did not differ significantly (p = .088). The study concluded that rice husk-affected soils exhibited contrasting physicochemical characteristics, with potentially favourable differences in organic matter, potassium and soil structure alongside lower phosphorus availability and water holding capacity. Sustainable rice husk utilization, periodic soil fertility assessment and appropriate moisture conservation practices are recommended to support improved soil management in rice producing communities.</div></details>
+</div>
+<div class="card"><div class="title">Pendampingan Brigade Pangan melalui Praktik Kerja Lapangan di Lahan Rawa Pasang Surut<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Mukhtar Luffi</div>
+<div class="meta-line">Venue: Jurnal KIRANA</div>
+<div class="meta-line">Published: 2026-11-22</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/b186e0f672c8c150d73bd3b4b86b2850d0ae4494">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Field Work Practice (PKL) II and Food Brigade mentoring were conducted for two months (9 April–9 June 2026) in Bentuk Jaya A5 Village, Dadahup District, Kapuas Regency, Central Kalimantan. The activity aimed to mentor 15 millennial members of the Berkat Manfaat Manuntung Food Brigade in optimizing tidal swamp land through mechanization and to improve farmer capacity through agricultural extension. Methods included live-in mentoring, agricultural machinery (Alsintan) training, Integrated Rat Pest Control (PHTT) extension using lecture-discussion-demonstration, and the Kirkpatrick evaluation model. Results showed a 70% increase in land preparation efficiency, soil pH rise from 3.8 to 5.2, farmer knowledge score increase from 2.86 to 4.15 (Effectiveness of Behavioral Change/EPP 59.09%), and a significant Wilcoxon Signed Rank Test (Z = -2.803; p = 0.002). Participant satisfaction reached 3.90 (Good category). The activity strengthened young farmer regeneration and the application of integrated pest management in the Food Estate tidal swamp area.</div></details>
+</div>
+<div class="card"><div class="title">SANOAT KORXONASI ATROFIDAGI TUPROQLARDA OG‘IR METALLAR VA AGROKIMYOVIY XUSUSIYATLARNING O‘ZARO TAVSIFI<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Nilufar Meylieva, Gulchehra Sodiqova</div>
+<div class="meta-line">Venue: Agro ilm</div>
+<div class="meta-line">Published: 2026-11-22</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/a173d42e41a064048a7a48558aaefbfee22af18b">Abs</a> · <a href="https://doi.org/10.67048/qxju2026ai132iss82m1486">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">This study investigated heavy metal contamination patterns and agrochemical properties of fine-textured soils located at different distances from an industrial facility. Soil samples were analyzed for Mo, Zn, Pb, Cd, Co, Ni, B, Mn, Fe, Cr, Cu, Sr, and Ba, as well as humus content, pH, electrical conductivity, and exchangeable cation composition. The results showed that the concentrations of the investigated elements varied with distance from the industrial facility and soil depth. Humus content generally decreased with increasing soil depth, while pH values ranged from 7.21 to 7.64. Calcium was the dominant exchangeable cation. The findings highlight the importance of considering agrochemical properties and natural geochemical factors together when assessing the distribution of heavy metals in soils.</div></details>
+</div>
+</div>
+<details style="margin-top:16px" class="detail"><summary>History</summary>
+<div class="history-list">
+
+</div>
+</details>
+<div class="footer">Generated by article_tracker</div>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  function apply(t){
+    if(t==='dark')root.setAttribute('data-theme','dark');
+    else if(t==='light')root.removeAttribute('data-theme');
+    else{
+      if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)
+        root.setAttribute('data-theme','dark');
+      else root.removeAttribute('data-theme');
+    }
+  }
+  var t=localStorage.getItem('theme')||'light';
+  if(!['light','dark','auto'].includes(t))t='light';
+  apply(t);
+  window.__toggleTheme=function(){
+    var cur=localStorage.getItem('theme')||'light';
+    if(cur==='light')cur='dark';
+    else if(cur==='dark')cur='auto';
+    else cur='light';
+    localStorage.setItem('theme',cur);apply(cur);
+    var el=document.getElementById('theme-label');
+    if(el)el.textContent=cur.toUpperCase();
+  };
+  window.__expandAll=function(open){
+    document.querySelectorAll('details').forEach(function(d){d.open=!!open});
+  };
+})();
+</script>
+</body>
+</html>
