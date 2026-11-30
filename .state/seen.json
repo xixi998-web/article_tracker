@@ -26738,5 +26738,125 @@
   "doi:10.67048/qxju2026ai132iss82m1486": {
     "source": "top_journal",
     "title": "SANOAT KORXONASI ATROFIDAGI TUPROQLARDA OG‘IR METALLAR VA AGROKIMYOVIY XUSUSIYATLARNING O‘ZARO TAVSIFI"
+  },
+  "arxiv:2611.35174v1": {
+    "source": "arxiv",
+    "title": "$S^3$: Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM"
+  },
+  "arxiv:2611.30787": {
+    "source": "top_journal",
+    "title": "BridgeMVS: Bridging Multi-View Stereo and Monodepth via Bidirectional Dynamic Fusion"
+  },
+  "arxiv:2611.35523v1": {
+    "source": "arxiv",
+    "title": "Seeing a Watermark through Insects: Cavity Splatting in 3D Gaussian Scenes"
+  },
+  "arxiv:2611.35382v1": {
+    "source": "arxiv",
+    "title": "SSF-GS: Steady-State Filtered Densification for Efficient 3D Gaussian Splatting"
+  },
+  "arxiv:2611.35165v1": {
+    "source": "arxiv",
+    "title": "J3PA: A Predictive Approach to Self-Supervised 3D Representation Learning on Point Clouds"
+  },
+  "doi:10.3390/s26237407": {
+    "source": "top_journal",
+    "title": "BiRA-GS: Bilateral Radiance Modeling for Local Capacity Selection in 3D Gaussian Splatting"
+  },
+  "arxiv:2611.35184v1": {
+    "source": "arxiv",
+    "title": "DhakaSense: A Multimodal Driving Dataset and Benchmark for Dense, Heterogeneous Traffic in Dhaka"
+  },
+  "arxiv:2611.35159v1": {
+    "source": "arxiv",
+    "title": "EmbedAnythingAV: Towards Omnimodal Embeddings for Autonomous Driving"
+  },
+  "arxiv:2611.36051v1": {
+    "source": "arxiv",
+    "title": "GazeSplat: Binding Instantaneous Gaze to Persistent Object Instances for Out-of-View Mobile Manipulation"
+  },
+  "arxiv:2611.35452v1": {
+    "source": "arxiv",
+    "title": "SplatTether: Tightly Coupled Visual-Inertial Localization with 3D Gaussian Splatting Maps via Learned Correspondence Uncertainty"
+  },
+  "arxiv:2611.35287v1": {
+    "source": "arxiv",
+    "title": "Geometrically Accurate Feed-Forward Gaussian Splatting for Unbounded Scenes"
+  },
+  "arxiv:2611.35826v1": {
+    "source": "arxiv",
+    "title": "Robot View: Calibrated RGB-D and LiDAR Mapping Across Viewer Restarts on an Articulated Mobile Robot"
+  },
+  "arxiv:2611.35989v1": {
+    "source": "arxiv",
+    "title": "Chaos Gaussian Splatting: Polynomial Regression with Gaussian Splats for Chaotic Maps with Gradient Discontinuities"
+  },
+  "arxiv:2611.35907v1": {
+    "source": "arxiv",
+    "title": "Synchronize or Reveal: Planning for Ambiguous LiDAR Localization"
+  },
+  "arxiv:2611.35869v1": {
+    "source": "arxiv",
+    "title": "SocialMirror: Body Behavior Recognition in Adults with Intellectual and Developmental Disabilities"
+  },
+  "arxiv:2611.35796v1": {
+    "source": "arxiv",
+    "title": "Self-Calibrating Gaussian Splatting for Sparse-View Cone-Beam CT under Geometric Misalignment"
+  },
+  "arxiv:2611.35750v1": {
+    "source": "arxiv",
+    "title": "LAPSE: An Egocentric Indoor Benchmark for Continual Visual Place Recognition across Scenes and Illumination"
+  },
+  "arxiv:2611.35610v1": {
+    "source": "arxiv",
+    "title": "IndoorMem: Floorplan as Spatial Scaffold for Consistent Indoor Video Worlds"
+  },
+  "arxiv:2611.35334v1": {
+    "source": "arxiv",
+    "title": "A Simulated LiDAR-Inertial Odometry Benchmark with Exact Trajectory and Map Ground Truth"
+  },
+  "arxiv:2611.35146v1": {
+    "source": "arxiv",
+    "title": "HESTIA: Temporally Consistent 3D Annotation of Dense Urban Traffic with Vision Language Verification"
+  },
+  "doi:10.3390/photonics13121104": {
+    "source": "top_journal",
+    "title": "Composite Deep Learning Framework for Single-Shot Absolute 3D Shape Measurement Based on 1-Bit Speckle-Embedded Pulse-Width Modulation Pattern"
+  },
+  "doi:10.1093/neuonc/noag245.132": {
+    "source": "top_journal",
+    "title": "P01.10.B Infiltrative tumour cell populations adopt conserved transcriptional programs in IDHmt diffuse adult glioma"
+  },
+  "doi:10.1097/scs.0000000000013608": {
+    "source": "top_journal",
+    "title": "Evaluation of the Morphometry of the Jugular Fossa and Mastoid Emissary Canal Using 3-Dimensional CT Reconstruction."
+  },
+  "doi:10.1007/s00371-026-04818-y": {
+    "source": "top_journal",
+    "title": "Multi-view golf swing analysis and correction using deep learning-based pose estimation"
+  },
+  "doi:10.3390/inventions11060130": {
+    "source": "top_journal",
+    "title": "From Images to Immersion: The i-ScubaDiving Platform for Bridging Underwater Exploration and Community Science"
+  },
+  "arxiv:2611.32202v2": {
+    "source": "arxiv",
+    "title": "SplatTok: Data-Driven Compression of 3D Gaussian Splats with Scene-Level Tokens"
+  },
+  "arxiv:2611.30769": {
+    "source": "top_journal",
+    "title": "Screening for nonrigidity in structure from motion using projected reprojection residuals"
+  },
+  "arxiv:2611.30597": {
+    "source": "top_journal",
+    "title": "ViDiHand2: Unifying Video Diffusion Priors and Hand Geometry for 3D Hand Motion Reconstruction in the Wild"
+  },
+  "doi:10.1002/rob.70388": {
+    "source": "top_journal",
+    "title": "A Multi‐Sensor Fusion Framework for Lateral Slip Identification of Agricultural Machinery: Development and Experiment"
+  },
+  "doi:10.66879/jmla.2026.82": {
+    "source": "top_journal",
+    "title": "An Attention-Driven Spatial-Temporal Aggregation Network for Surgical Phase Recognition"
   }
 }
