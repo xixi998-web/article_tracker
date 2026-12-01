@@ -26918,5 +26918,125 @@
   "doi:10.32846/2306-9716/2026.eco.6-69.58": {
     "source": "top_journal",
     "title": "Resource-efficient methods of managing waste from the destruction of transport infrastructure under sustainable development conditions"
+  },
+  "arxiv:2611.40836v1": {
+    "source": "arxiv",
+    "title": "MotionPatch: Motion-Aware Adversarial Patch Optimization in 4D Driving Scenes"
+  },
+  "arxiv:2611.39035v1": {
+    "source": "arxiv",
+    "title": "Reconstructing High-Fidelity 3D Part Assemblies via Gaussian Splatting"
+  },
+  "arxiv:2611.36220v1": {
+    "source": "arxiv",
+    "title": "ARCH3D: Agentic Reconstruction of hierarCHical 3D building models"
+  },
+  "arxiv:2611.40722v1": {
+    "source": "arxiv",
+    "title": "FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry"
+  },
+  "arxiv:2611.38785v1": {
+    "source": "arxiv",
+    "title": "Rethinking 3DGS for Degraded Inputs in the Era of Foundation Models"
+  },
+  "arxiv:2611.36925v1": {
+    "source": "arxiv",
+    "title": "When 3DGS Meets Narrow Baselines"
+  },
+  "arxiv:2611.41449v1": {
+    "source": "arxiv",
+    "title": "A Dataset and Benchmark for End-of-Life Desktop Disassembly"
+  },
+  "arxiv:2611.39362v1": {
+    "source": "arxiv",
+    "title": "PerturbGS: Fast and Scalable Gaussian Splatting via Camera Perturbations"
+  },
+  "arxiv:2611.37560v1": {
+    "source": "arxiv",
+    "title": "MGOE: Mask-Guided Object Exclusion for Feed-Forward 3D Reconstruction"
+  },
+  "arxiv:2611.37251v1": {
+    "source": "arxiv",
+    "title": "Agent-OBJ: Prompt-Driven 3D Adversaries for Multi-modal Perception"
+  },
+  "arxiv:2611.40532v1": {
+    "source": "arxiv",
+    "title": "World As a Program: Programmable Spatial Reasoning for Multimodal LLMs"
+  },
+  "arxiv:2611.39370v1": {
+    "source": "arxiv",
+    "title": "PanoTrek: Generating Explorable 3D Worlds via Camera-Controlled Panoramic Video"
+  },
+  "arxiv:2611.39215v1": {
+    "source": "arxiv",
+    "title": "ActPrune: Action-Sensitive Pruning of Gaussian World Models for Robotic Manipulation"
+  },
+  "arxiv:2611.38675v1": {
+    "source": "arxiv",
+    "title": "Zero-shot Instance-decomposed 3D Gaussian Splatting using a Parametric Body Model for Pedestrians"
+  },
+  "arxiv:2611.38206v1": {
+    "source": "arxiv",
+    "title": "WIS3R: Watermarking Images with Zero-Shot Survival across 3D Reconstructors"
+  },
+  "arxiv:2611.38137v1": {
+    "source": "arxiv",
+    "title": "SDF-BA: Geometric Bundle Adjustment in Signed Distance Fields for LiDAR SLAM"
+  },
+  "arxiv:2611.37444v1": {
+    "source": "arxiv",
+    "title": "Geometry-Aware Keyframe Selection for Efficient Gaussian Splatting SLAM"
+  },
+  "arxiv:2611.36334v1": {
+    "source": "arxiv",
+    "title": "BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving"
+  },
+  "arxiv:2611.36099v1": {
+    "source": "arxiv",
+    "title": "Reconsolidatable Streaming 3D Reconstruction"
+  },
+  "arxiv:2611.32816": {
+    "source": "top_journal",
+    "title": "SpatialArena: Where Do Geometric Foundation Models Stand?"
+  },
+  "arxiv:2611.41729v1": {
+    "source": "arxiv",
+    "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering"
+  },
+  "arxiv:2611.40699v1": {
+    "source": "arxiv",
+    "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography"
+  },
+  "arxiv:2611.40342v1": {
+    "source": "arxiv",
+    "title": "Fast 3D Gaussian Ray Tracing for Wide-Angle Reconstruction"
+  },
+  "arxiv:2611.40152v1": {
+    "source": "arxiv",
+    "title": "Warp-2DGS: Learnable Warped Kernels for 2D Gaussian Splatting"
+  },
+  "arxiv:2611.39071v1": {
+    "source": "arxiv",
+    "title": "DriveWild3R: Feedforward Transient Removal and Compact Reconstruction of Multi-Traversal Driving Data"
+  },
+  "arxiv:2611.38645v1": {
+    "source": "arxiv",
+    "title": "ActListen: Acoustic World Models for 3D LiDAR Sound-Source Segmentation"
+  },
+  "arxiv:2611.38619v1": {
+    "source": "arxiv",
+    "title": "InterScenes: A Multimodal Interaction-Evolution Dataset for VLA Evaluation and Safety Validation in Automated Driving"
+  },
+  "arxiv:2611.38391v1": {
+    "source": "arxiv",
+    "title": "SHrank: A Memory-Efficient Optimizer for Spherical Harmonics in 3D Gaussian Splatting"
+  },
+  "arxiv:2611.37956v1": {
+    "source": "arxiv",
+    "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids"
+  },
+  "arxiv:2611.37898v1": {
+    "source": "arxiv",
+    "title": "AnyStitch: Generative Large Parallax Image Stitching"
   }
 }
