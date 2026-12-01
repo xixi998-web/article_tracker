@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Tracker</title>
+<style>:root{--acc:#16a34a}</style>
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--text:#0f172a;--muted:#667085;--border:#e5e7eb;--acc:#2563eb}
+:root[data-theme="dark"]{--bg:#0b0f17;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--border:#1f2937;--acc:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6}
+.container{max-width:900px;margin:0 auto;padding:18px}
+.header{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:8px 0 16px;flex-wrap:wrap}
+h1{font-size:22px;margin:0}
+.badge{font-size:12px;color:#111827;background:var(--acc);padding:2px 8px;border-radius:999px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.title{font-weight:700;margin:0 0 6px 0;font-size:18px}
+.meta-line{color:var(--muted);font-size:13px;margin:2px 0}
+.links a{color:var(--acc);text-decoration:none;margin-right:12px}
+.links a:hover{text-decoration:underline}
+.detail{margin-top:10px;background:rgba(2,6,23,.03);border:1px solid var(--border);border-radius:10px;padding:8px 10px}
+summary{cursor:pointer;color:var(--acc)}
+.mono{white-space:pre-wrap;background:rgba(2,6,23,.03);border:1px solid var(--border);padding:10px;border-radius:10px}
+.tier-badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px}
+.tier-core{background:#dbeafe;color:#1d4ed8}
+.tier-proxy{background:#fef3c7;color:#92400e}
+.tier-eco{background:#d1fae5;color:#065f46}
+.tier-noise{background:#f3f4f6;color:#6b7280}
+[data-theme="dark"] .tier-core{background:#1e3a5f;color:#93c5fd}
+[data-theme="dark"] .tier-proxy{background:#422006;color:#fbbf24}
+[data-theme="dark"] .tier-eco{background:#064e3b;color:#6ee7b7}
+[data-theme="dark"] .tier-noise{background:#374151;color:#9ca3af}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--border);background:var(--card);padding:6px 10px;border-radius:10px;cursor:pointer;color:var(--text)}
+.btn:hover{border-color:var(--acc)}
+.hr{height:1px;background:var(--border);margin:14px 0}
+.history-list a{display:block;color:var(--acc);text-decoration:none;margin:4px 0}
+.history-list a:hover{text-decoration:underline}
+.footer{color:var(--muted);font-size:13px;margin:20px 0 10px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>Paper Tracker</h1>
+<div style="display:flex;gap:10px;align-items:center">
+
+<div class="controls">
+  <button class="btn" onclick="__toggleTheme()">Theme: <span id="theme-label" style="margin-left:6px">AUTO</span></button>
+  <button class="btn" onclick="__expandAll(true)">Expand All</button>
+  <button class="btn" onclick="__expandAll(false)">Collapse All</button>
+</div>
+<span class="badge">2026-12-01 17:05 · Core 10 · Proxy 7 · Eco 3</span>
+</div>
+</div>
+<div class="hr"></div>
+<div class="row">
+<div class="card"><div class="title">A spatially explicit dataset of agriculture liming across the contiguous United States<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">12</span></div>
+<div class="meta-line">Authors: S. Tsao, T. J. Suhrhoff, G. Amatulli, M. Almaraz, Jonathan Gewirtzman...</div>
+<div class="meta-line">Venue: Earth System Science Data</div>
+<div class="meta-line">Published: 2026-11-24</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/3ed8eb8038c90c50f394b67e3dbea8dd2c1ac160">Abs</a> · <a href="https://doi.org/10.5194/essd-18-8801-2026">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ Agricultural lime has historically been applied to croplands in the United States to counteract soil acidification and enhance soil fertility, with important consequences for crop productivity and Earth&#x27;s carbon cycle. Previous works on agricultural liming have largely focused on either region-specific case studies or national-level estimates of total application rates, leaving a major gap in understanding the spatial variability in lime application. This study addresses this gap by presenting the first spatially explicit dataset of agricultural lime application across the contiguous United States (https://doi.org/10.5281/zenodo.15758274, Tsao et al., 2026). The dataset comprises state-level data for 1930–1950 and a more detailed county-level dataset for 1954–1987, enabling comprehensive spatial-temporal analyses at multiple scales. Counties in the Midwest region exhibited the highest total amounts of lime applied in the latter half of the twentieth century, reflecting intensive agricultural activity. These counties were characterized by higher overall lime application rates (amount of lime applied per unit of limed area each year) but relatively lower lime-treated fraction (ratio of limed area to total cropland area each year). In contrast, counties in the southeastern coastal region exhibited lower lime application rates per unit of limed area but with a higher lime-treated fraction within the agricultural areas. We used a machine learning framework to assess if the spatial variation of lime application from our dataset can be explained by agricultural and environmental factors with known agronomic relationships. Our results show that the total amount of lime applied for each county, as well as the application rate and treated fraction, can be reasonably explained with regional climatic conditions, soil properties, and agricultural management practices (such as crop production, fertilizer use, and soil pH recommendations). Spatiotemporal integration of the data product results in a revised national estimate of total lime application, with a range of 15–25 million metric tons per year (Mt yr
+ −1
+ ) between 1954–1987. This study establishes a critical observational baseline of historical agricultural lime application and highlights the need for further research into its long-term environmental impacts.
+</div></details>
+</div>
+<div class="card"><div class="title">Soil contamination and acidification jointly increased cereal cadmium and dietary exposure over four decades.<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">8</span></div>
+<div class="meta-line">Authors: Qi-Xin Lu, Shu-You Zhang, Li-Li Niu, Peng-Jie Hu, Zhi-Xian Tang...</div>
+<div class="meta-line">Venue: Proceedings of the National Academy of Sciences of the United States of America</div>
+<div class="meta-line">Published: 2026-11-24</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/be41abf245525a27bbdfb5038282fa5c3e6efca0">Abs</a> · <a href="https://doi.org/10.1073/pnas.2617419123">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Cadmium contamination of staple cereals is an important food-safety concern, yet how long-term changes in soil chemistry alter cadmium transfer into food remains poorly resolved. Here we reconstructed changes in cropland topsoil cadmium and pH across China from 1980 to 2020 and quantified their consequences for cereal grain cadmium, dietary exposure, and mitigation potential. National mean topsoil cadmium increased from 0.123 to 0.236 mg kg-1, while mean cropland pH declined from 6.50 to 6.30 nationally and by about 0.5 units in several southern rice-growing provinces. These coupled changes increased mean grain cadmium from 0.043 to 0.100 mg kg-1 in rice and from 0.017 to 0.032 mg kg-1 in wheat. By 2020, provinces with estimated mean hazard quotients exceeded 1.0 had a combined population of about 138 million. Counterfactual analysis showed that soil cadmium accumulation remained the dominant driver of rising grain cadmium, while acidification substantially amplified soil-to-grain transfer, especially in rice systems. Scenario analysis to 2050 indicated that restoring cropland pH to 6.5 could offset about 44% of the projected increase in rice cadmium even without immediate source control, whereas combining pH restoration with source control reduced mean rice cadmium by about 59% and brought exceedance close to zero. These findings identify soil acidification as an important amplifier of cadmium transfer into staple cereals and highlight targeted cropland pH restoration as a practical near-term strategy for reducing food-chain exposure while longer-term source-control measures take effect.</div></details>
+</div>
+<div class="card"><div class="title">Comparative Effects of Soil Conditioners, Biofertilizers, and Microbial Inoculants on Soil Fertility and Maize Productivity Under Annual Sheep Manure in Tropical Acidic Soil<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">6</span></div>
+<div class="meta-line">Authors: Yong-Peng Wang, Yu-Tong Lu, Ying Cao, Mingniang Qi, Hong-Bin Cheng...</div>
+<div class="meta-line">Venue: Agronomy</div>
+<div class="meta-line">Published: 2026-11-24</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/f1080ee275b3e30eebb5ec1554fffb70c37b6d02">Abs</a> · <a href="https://doi.org/10.3390/agronomy16232374">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Recycling Agricultural wastes as soil amendments offers opportunities to improve tropical acidic soils, but the additional benefits of commercial products under manure-based fertilization remain unclear. A three-year field experiment (2023–2025) was conducted in Sanya, China, to compare two soil conditioners, two biofertilizers, and two microbial inoculants with a base-fertilized control. All treatments received fermented sheep manure annually at 15 t ha−1 and the same compound fertilizer input. Soil properties, aggregate content, labile carbon and nitrogen fractions, microbial biomass, and maize economic yield were measured. Biofertilizer treatments generally maintained higher total organic carbon and particulate organic carbon (POC) concentrations, and greater aboveground fresh biomass. Microbial inoculants showed relatively stronger responses in available nutrients and microbial biomass at selected harvests, whereas soil conditioners mainly increased soil pH and cation exchange capacity. Maize yield did not differ significantly among treatments in 2023, while biofertilizer treatments generally produced the highest yields in 2024 and 2025. At the 2025 harvest, POC, available potassium, and total nitrogen showed the strongest positive correlations with yield. Overall, biofertilizer treatments showed favorable soil fertility and productivity responses under annual sheep manure application. These findings provide evidence to inform the selection of supplementary amendments for tropical acidic soil, while the mechanisms underlying the observed soil-yield associations require further investigation.</div></details>
+</div>
+<div class="card"><div class="title">Effects of enhanced rock weathering on soil gas fluxes across UK land uses<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">6</span></div>
+<div class="meta-line">Authors: Katie Rees, Maria Val Martin, D. Beerling, Aurélia Bézanger, N. Cowan...</div>
+<div class="meta-line">Venue: Biogeosciences</div>
+<div class="meta-line">Published: 2026-11-24</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/1f5c6f54df70c5688d521c6d8ee0bda49ecb07c9">Abs</a> · <a href="https://bg.copernicus.org/articles/23/8577/2026/bg-23-8577-2026.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ Enhanced rock weathering (ERW) is a proposed carbon dioxide (CO
+ 2
+ ) removal strategy via the application of crushed silicate rocks to accelerate the natural breakdown of silicate minerals, permanently trapping atmospheric CO
+ 2
+ . Application of rock dust may alter soil properties, such as pH, with potential consequences for soil trace gases fluxes relevant to climate forcing and air quality. However, previous ERW studies have focused mainly on the principal greenhouse gases, while broader trace gas responses remain poorly constrained. This laboratory study presents measurements of nitric oxide (NO), ammonia (NH
+ 3
+ ), carbon monoxide (CO), hydrogen (H
+ 2
+ ) and volatile organic compounds (VOCs), as well as CO
+ 2
+ , methane (CH
+ 4
+ ) and nitrous oxide (N
+ 2
+ O), from control and ERW-treated soils collected from arable, grassland and newly planted broadleaf and conifer forest field trials in the UK. Soils were sieved, repacked and rewetted for laboratory measurements. A dynamic air-flow-through chamber system, equipped with a high-resolution multi-gas analyser and a proton-transfer-reaction mass spectrometer, was used to measure N
+ 2
+ O, NO, NH
+ 3
+ , CO, and VOCs between 5 and 25 °C. CO
+ 2
+ and CH
+ 4
+ fluxes were measured online at 20 °C using a closed-loop chamber method, and H
+ 2
+ fluxes were measured by discrete sampling from static chamber headspace using gas chromatography. ERW-associated differences varied among gases and soils, with no consistent response across all incubated samples. The reported treatment differences included lower CO
+ 2
+ emissions in both forest soils, greater CH
+ 4
+ uptake in broadleaf forest soil, higher NO emissions in grassland soil, and changes in CO and hydrocarbon fluxes in forest soils. NH
+ 3
+ and H
+ 2
+ fluxes showed no statistically significant treatment responses, and no individual VOC remained significantly different after correction for multiple testing. Overall, rock dust application had limited and inconsistent impacts on trace gas fluxes across the soils examined in this study. As these measurements represent snapshots of field ERW effects under controlled laboratory conditions from manipulated soils, longer-term in-situ measurements at ERW field trials are needed to examine how these responses vary seasonally and evolve as the applied materials continued to weather. These measurements should be accompanied by in-depth soil characterisation and microbial analyses to elucidate the complex relationships between ERW treatment and trace gas fluxes. This evidence is needed to assess the full climate, air-quality and environmental implications of large-scale ERW deployment.
+</div></details>
+</div>
+<div class="card"><div class="title">Pedological Characteristics of the Four (4) Land-Use Units in the Kadzel Sub-Watershed (Lake Chad Basin, Diffa, Niger)<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">6</span></div>
+<div class="meta-line">Authors: Karema Ary Madou Kaoulé, A. I. Abdourhimou, Ousmane Elh Fada Bagalé, Ali Mahamane Maimounatou, M. Boubacar</div>
+<div class="meta-line">Venue: International Journal of Plant &amp;amp; Soil Science</div>
+<div class="meta-line">Published: 2026-11-24</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/4858b2c09f0261bc69615c41de24c1d7312fea71">Abs</a> · <a href="https://doi.org/10.9734/ijpss/2026/v38i116449">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Soil degradation in the Sahel poses challenges for agricultural production and the maintenance of soil functions. This study characterised the morphological and physicochemical properties of soils across four land-use units in the Kadzel sub-watershed, Diffa, Niger: gallery forest, irrigated cultivation, shrub–tree steppe and fallow fields. A stratified sampling approach was used to collect 195 individual soil samples, which were combined into 13 composite samples from the 0–20 cm layer. Four soil pits, one in each land-use unit, were examined to describe soil morphology to a depth of 100 cm. Laboratory analyses covered soil pH, organic carbon, organic matter, phosphorus, electrical conductivity, exchangeable bases and cation exchange capacity. Analysis of variance indicated significant differences in soil chemical characteristics among the land-use units (p &lt; 0.05). The gallery forest exhibited comparatively high exchangeable calcium, organic matter and cation exchange capacity, while the irrigated cultivation zone had elevated available phosphorus. Fallow-field soils were predominantly sandy and exhibited comparatively low nutrient availability and cation exchange capacity. Morphological observations revealed contrasting textures and structural characteristics across the profiles. The first two principal component axes explained 73.4% of the variation in the analysed morphological properties. Estimated soil water reserves were highest in irrigated cultivation and lowest in fallow fields. These findings indicate distinct soil conditions across the four land-use units and support the need for land-use-specific soil management and rehabilitation approaches.</div></details>
+</div>
+<div class="card"><div class="title">Responses of Mineral-Associated Organic Carbon to Liming in Cd-Contaminated Subtropical Paddy Soils from the Poyang Lake Watershed: Implications for Sustainable Remediation and Safe Rice Production<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">5</span></div>
+<div class="meta-line">Authors: Xi-Yang Wang, Hai-Lin You, Fang-Fang Min, Liang Li, Xiao-Hui Li...</div>
+<div class="meta-line">Venue: Sustainability</div>
+<div class="meta-line">Published: 2026-11-24</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/265c4173636b1b1b409a468c676665a782f7735c">Abs</a> · <a href="https://doi.org/10.3390/su182311934">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Lime is widely used to ameliorate acidified and heavy metal-contaminated paddy soils, yet the sustainability of this practice hinges on how repeated lime application over time affects soil quality, particularly the mineral-associated organic carbon (MAOC) pool and its calcium-associated organic carbon (Ca-OC) and iron-associated organic carbon (Fe-OC) fractions, and this linkage remains poorly understood. We conducted a gradient lime experiment (0, 0.5, 1 and 2%, w/w) over four rice seasons on a Cd-contaminated acid red paddy soil from the Poyang Lake basin, and combined density fractionation, sequential extraction, Fourier-transform infrared (FTIR) spectroscopy and multivariate statistics to characterize the content, proportion and selected spectral features of MAOC subfractions and their links to Cd mobility. Liming reshaped MAOC composition: rising pH and exchangeable Ca coincided with an expanded operationally defined Ca-OC pool and a declining complexed Fe-OC pool, although this covariation does not demonstrate inter-fraction carbon transfer or a validated mass balance. The 1% treatment showed the highest MAOC content and the lowest labile Cd, whereas higher rates depleted Fe-OC and reduced MAOC without further Cd immobilization. The overall FTIR spectral profiles were similar between MAOC and non-Ca-OC, while the relative areas of selected bands varied with lime rate. These patterns are consistent with reorganization of mineral–organic associations rather than pronounced shifts in molecular functional-group signals. These findings define a lime-rate trade-off between Ca-associated carbon accrual and Fe-associated carbon loss, and thus inform sustainable liming practices that combine Cd immobilization with MAOC retention and sustained rice productivity in acidic contaminated paddy soils.</div></details>
+</div>
+<div class="card"><div class="title">Industrial and Mining Waste-Contaminated Soil Alters Biochemical Biomarkers in Eisenia Andrei Earthworms<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">4</span></div>
+<div class="meta-line">Authors: B. Clasen, T. R. Storck, Daiane Weiss, Rafael Schroeder Gadini, S. I. Schneider...</div>
+<div class="meta-line">Venue: Water, Air, &amp; Soil Pollution</div>
+<div class="meta-line">Published: 2026-11-24</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/1e82e3efe2521f61bfa9b69f4a9a3e35c79fb562">Abs</a> · <a href="https://link.springer.com/content/pdf/10.1007/s11270-026-10206-y.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">The aim of this study is to evaluate the ecotoxicological potential of soils that received applications of tannery and mining wastes approximately 30 years ago, using Eisenia andrei earthworms. Soils were analyzed under different treatments: control soil (T1) (without application of tannery and mining waste), soil with tannery waste (T2), and soil with tannery and mining waste (T3). Soil samples were collected at depths of 0–10 cm and 10–20 cm for physicochemical characterization. Subsequently, E. andrei were exposed to the treatments, and individual and biochemical biomarker level responses were evaluated at 14 and 28 days. The data obtained show that the deposition of tannery and mining waste culminated in the accumulation of chromium in soils T2 and T3. During the biochemical assays, mortality occurred in T2 and T3. Furthermore, it was verified that the antioxidant enzymes catalase (CAT) and glutathione-S-transferase showed significant differences between treatments, depths, and exposure periods, especially the increase in their activity in T3. In general, acetylcholinesterase (AChE) activity did not show significant differences between treatments and exposure periods. Lipid peroxidation (LPO) levels showed significant differences over time for all treatments. The correlation analysis showed that LPO levels were positively correlated with soil pH and negatively correlated with aluminum and exchangeable lead. CAT activity was positively correlated with residual nickel and AChE activity with pseudo-total nickel. Therefore, the effects on earthworms indicate the persistence of soil contamination, even decades after waste disposal and in the absence of new waste inputs to the area.</div></details>
+</div>
+<div class="card"><div class="title">A Single Biochar Application Transiently Immobilizes Cadmium Without Consistently Reducing Cd Uptake in a Rice–Rice–Vegetable Rotation<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">4</span></div>
+<div class="meta-line">Authors: Lian-Xi Huang, Wei-Sheng Chen, Xiang Li, Wang-Xi Li, Dan Wang...</div>
+<div class="meta-line">Venue: Agriculture</div>
+<div class="meta-line">Published: 2026-11-24</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/dc2bfae940be1852012d894994560bc28e117b2c">Abs</a> · <a href="https://doi.org/10.3390/agriculture16232585">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Biochar is widely used for cadmium (Cd) immobilization, but its long-term effects in rice-rice-vegetable triple rotations are unclear. This three-year field study evaluated a single biochar application at 0, 5, 10, and 20 t ha−1 on crop yield, Cd accumulation, soil properties, and microbial communities in a Cd-contaminated rotation system. Vegetable yields significantly increased across all years, with the 10 t ha−1 treatment giving the most stable gains (9–13% over control). Rice yields improved only occasionally (a significant 11.3% increase in late rice 2019). Brown rice Cd remained below the Chinese safety limit (0.2 mg kg−1), but vegetable edible tissues contained much higher Cd (0.24–1.22 mg kg−1 dry weight). Biochar did not consistently reduce Cd in crop edible parts, yet it temporarily altered Cd partitioning within rice plants. Root and straw retention increased and root-to-brown-rice translocation fell by 35–51% in the first year, after which these effects faded. Microbial analyses showed that biochar did not alter bacterial or fungal alpha diversity (Shannon index, p &gt; 0.05) or overall community structure (PERMANOVA: R = −0.26, p = 0.985 for bacteria and R = −0.13, p = 0.824 for fungi), but selectively enriched Aeribacillus, Aureibacillus, and Elioraea among bacteria and Phomatodes and Stachybotrys among fungi. Soil available Cd was lowered by 2–24% during the 2019 rice seasons, but the immobilization effect diminished after 2020. Soil pH was not significantly changed by biochar but varied markedly with crop type and flooding conditions. Soil organic matter (SOM) increased dose-dependently (6–15% three-year average). Redundancy analysis identified SOM as the only significant driver of bacterial community variation (R2 = 0.635, p = 0.005), the first two axes explaining 57.8% of the constrained variation, whereas no measured factor significantly explained fungal shifts (all p &gt; 0.35). We conclude that a single biochar application delivers sustained vegetable yield improvement and SOM accrual, but its Cd immobilization effect is transient and crop-dependent, supporting the need for repeated applications to maintain long-term remediation benefits.</div></details>
+</div>
+<div class="card"><div class="title">Cation-Specific
+Bridging Governs the pH-Dependent
+Coaggregation of Humic Acid and Phosphate: Molecular Insights into
+Phosphorus Retention and Mobility<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Jia-Lin Wu, Jian-Guo Zhang, Xiong Li</div>
+<div class="meta-line">Venue: Langmuir</div>
+<div class="meta-line">Published: 2026-11-24</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/bac0b0092652d849c4fa62c13773c3b7f3654e6a">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ Phosphorus loss from agriculture fuels eutrophication, yet how humic acid (HA) and phosphate interact in the presence of common monovalent cations and their pH dependence remain unclear, especially at the molecular level. We extracted HA from natural soil, determined its elemental and functional group composition by elemental analysis and solid-state 13C nuclear magnetic resonance (NMR), and constructed a condensed-phase HA model using the Vienna Soil Organic Matter Modeler (VSOMM). Molecular dynamics simulations were performed under conditions corresponding to pH 5.3 and 9.0 with Na+ or K+. Results demonstrate that Na+ bridges HA and phosphate with higher efficiency than K+ owing to a more favorable balance between dehydration and electrostatic binding. This advantage is manifested both in stronger unit binding energies with HA and phosphate and, more prominently, in higher coordination numbers and adsorption capacities. Under conditions corresponding to pH 9.0, which combine increased HA deprotonation and HPO42– speciation, Na+ promotes compact spherical or chain-like HA–phosphate networks, whereas the conditions corresponding to pH 5.3 limit aggregation. Coordination numbers of Na+ with HA carboxyl oxygen are consistently higher than those of K+. Interaction energy analysis indicates that the phosphate–cation interaction, rather than HA–cation interaction, is the predominant contribution to the total interaction energy. Hydrogen bonds play an auxiliary role, more prominent in the weaker K+ system. Notably, the combined conditions of pH and cation type exhibit a coupled regulatory effect: the alkaline condition strongly promotes aggregation in the Na+ system but has limited influence in the K+ system. This work provides molecular-scale mechanistic insights into HA–phosphate coaggregation under concentrated model conditions. These findings reveal intrinsic ion-specific bridging behavior and provide a foundation for future studies under environmentally relevant conditions.</div></details>
+</div>
+<div class="card"><div class="title">Effects of Irrigation, Nitrogen Fertilization, and Aeration on Tomato Yield and Fruit Quality: Insights into Root–Soil–Microbe Interactions Under Greenhouse Conditions<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Ya-Nan Sun, Lei-Lei Yao, Huan-Jie Cai, Yao Li</div>
+<div class="meta-line">Venue: Agronomy</div>
+<div class="meta-line">Published: 2026-11-24</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/bec2c120e6bf5c4d8ba48a92121653318c552811">Abs</a> · <a href="https://doi.org/10.3390/agronomy16232375">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Coordinated irrigation, nitrogen fertilization, and aeration management may improve greenhouse tomato production, but their relationships with root-zone responses remain insufficiently understood. A two-year greenhouse experiment evaluated ten treatment combinations involving two irrigation levels, two nitrogen rates, and three aeration levels, with non-aerated controls included only under full irrigation. Soil conditions, root traits, culturable microbial abundance, yield, and six fruit quality attributes were measured. Path analysis and partial least squares structural equation modeling examined statistical relationships among root-zone indicators and yield. Greater aeration was associated with increased root growth and culturable microbial abundance. Soil pH, oxygen content, and root length were closely associated with microbial abundance. Higher irrigation and nitrogen fertilization generally increased yield but reduced lycopene content, indicating a yield–quality trade-off. The first principal component explained 90.10% and 93.58% of the variation in measured quality attributes in 2021 and 2022, respectively. Lycopene was strongly associated with the comprehensive quality score. A2F1I1 achieved the highest quality score in both years and was a promising combination when prioritizing the measured quality attributes. These findings inform integrated greenhouse management, although the observed statistical associations do not establish biological mechanisms, and broader validation is needed before commercial recommendations.</div></details>
+</div>
+<div class="card"><div class="title">Overstory structure drives seedling traits via soil mediation: implications for plantation regeneration in semiarid rocky mountain restoration<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Gang-Gang Zhang, Yu-Xin Jiang, Yang Wang, Jin-Wei Feng, Xue-Ying Huo...</div>
+<div class="meta-line">Venue: Frontiers in Plant Science</div>
+<div class="meta-line">Published: 2026-11-24</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/3f66de7f1842b2ff7f2ea1b8a79bdb8c82441a73">Abs</a> · <a href="https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2004797/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ 
+ Understanding how forest vertical stratification interacts with belowground processes to regulate seedling functional traits is critical for advancing forest regeneration theory and guiding ecological restoration in semiarid mountainous regions.
+ 
+ 
+ 
+ 
+ This study examined how overstory structure, understory vegetation, soil properties, and seedling traits are interrelated across contrasting slope aspects in
+ Quercus variabilis
+ plantations in semiarid rocky mountainous regions. These components were quantified in sunny- (southwest-facing) and shady-slope (northeast-facing) stands, and their relationships were analyzed using Spearman’s rank correlation, random forest (RF) and partial least squares path modeling (PLS-PM).
+ 
+ 
+ 
+ 
+ 
+ Compared with sunny-slope stands, shady-slope stands exhibited more complex overstory structure (greater species composition, size differentiation, and mingling), denser understory vegetation, and seedlings with larger leaf areas and higher leaf nitrogen concentration, whereas their soil had lower pH, total phosphorus (TP) and ammonium nitrogen. RF and Spearman analyses consistently identified soil pH and TP (%IncMSE = 9.5 and 9.0) as the dominant predictors of seedling leaf traits, followed by overstory species diversity and mingling. PLS-PM (GoF = 0.649) further revealed that overstory structure promoted understory vegetation development but reduced soil pH and TP. Soil was the only factor with a significant direct effect on seedling traits (
+ β
+  = -0.839, P &lt; 0.01), and the strongest total effect of overstory structure (0.613) on seedling traits was transmitted predominantly through the indirect overstory-soil-seedling pathway (indirect effect = 0.490) rather than through direct overstory effects (0.123) or understory mediation.
+ 
+ 
+ 
+ 
+ These results suggest that overstory structure regulates seedling functional traits mainly through soil-mediated indirect pathways rather than through direct effects or understory vegetation under contrasting aspects, highlighting aboveground-belowground coupling as a key mechanism shaping seedling functional trait variation. Coordinating stand-structure regulation with soil management may nonetheless represent a promising, though untested, option for facilitating the natural regeneration of plantations in semiarid mountainous regions.
+</div></details>
+</div>
+<div class="card"><div class="title">Multi-year field study links local bio-inoculants and plant extracts to improved soybean yield and rhizosphere functions<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: M. Mbeboh, D. Achiri, M. Ngone, S. Ndzeshala, G. V. T. Tchakounté...</div>
+<div class="meta-line">Venue: Discover Soil</div>
+<div class="meta-line">Published: 2026-11-24</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/f94a29b294d648b703558fa8d87624a0cfb83911">Abs</a> · <a href="https://link.springer.com/content/pdf/10.1007/s44378-026-00390-y.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Soybean productivity in Cameroon (0.60 t ha⁻¹) remains below the global average (2.76 t ha⁻¹), partly due to poor soil fertility in acidic tropical soils, which drives reliance on chemical inputs that may pose environmental risks. A field study was conducted from 2021 to 2023 in Buea, Cameroon, using a randomized complete block design with four replications to evaluate the effects of microbial inoculants and plant extracts on soybean productivity. Soybean grain yield, 1000-grain weight and nodulation were assessed across all cropping periods from 2021 to 2023. Soil microbial biomass, acid phosphatase, urease and soil physicochemical properties were assessed in August 2021 and April 2022, while plant N, P, K uptake, total root bacteria and qPCR analyses for Kosakonia radicincitans colonization and nifH abundance were assessed only in April 2022 as cumulative indicators. Thirteen management options were tested: a no-input control, chemical input, microbial consortia (Bacteria and Fungi), plant extracts (Mucuna and Piper), and their combinations. Across three years, bio-inputs produced grain yield and 1000-grain weight similar to chemical input (P &gt; 0.05) and significantly higher than the control (P &lt; 0.05). Maximum yield was 6.9 t ha⁻¹ for M + EF in 2022, compared to 3.1 t ha⁻¹ in the control. Soybean yield and 1000-grain weight correlated positively (P &lt; 0.05) with effective nodules, acid phosphatase, urease, microbial biomass, total nitrogen, available phosphorus, and organic matter. Quantitative PCR conducted in the 2022 season only confirmed root colonization by Kosakonia radicincitans in inoculated treatments and higher nifH abundance, suggesting greater genetic potential for biological nitrogen fixation. Plant extracts alone performed comparably to microbial inoculants (P &gt; 0.05). Combinations significantly increased rhizosphere pH, microbial biomass, enzyme activities, effective nodules, and root bacteria compared to chemical input or control (P &lt; 0.05). Overall, locally produced bio-inoculants and plant extracts enhanced rhizosphere functions and soybean yield, offering viable sustainable alternatives to chemical inputs.</div></details>
+</div>
+<div class="card"><div class="title">Particle Swarm Optimization and Genetic Algorithms for Efficient Fertilizer and Pesticide Use<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Alwi Baharudin, Shelvi Eka Tassia</div>
+<div class="meta-line">Venue: Journal of Engineering and Science Application</div>
+<div class="meta-line">Published: 2026-11-24</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/34af62b083ba7b036102d5f753a0310ad7247108">Abs</a> · <a href="https://jesa.aks.or.id/jesa/article/download/150/129">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Farmers in Cibaregbeg Village, Cianjur Regency, generally determine fertilizer and pesticide doses from habit, shop-owner advice, or package labels, ignoring field variables such as soil pH, rice variety, and pest type. This study designs and builds a web-based farmland management application that recommends fertilizer and pesticide types and doses for rice. Particle Swarm Optimization (PSO) determines fertilizer doses as a continuous numerical problem, while a Genetic Algorithm (GA) selects pesticides as a discrete combinatorial problem. The application was developed with the Agile method and evaluated through black box, computation, and database integrity testing. All 37 black box scenarios across eight modules produced the expected results. For a 1-hectare plot of the Ciherang variety with grasshopper infestation and a soil pH of 6.5, PSO produced a combination of Urea, NPK Phonska, and KCl supplying 120 kg N, 36 kg P, and 66 kg K, meeting the variety requirements (120, 36, and 60 kg/ha), while GA selected Decis 25 EC at 500 ml/ha with a fitness value of 1.0. Recommendations were stored consistently in a relational database. The application is functionally feasible as a decision-support tool for farmers; field validation of efficiency and yield remains future work.</div></details>
+</div>
+<div class="card"><div class="title">Use of nitrogen-fixing cyanobacteria cultivated from mine water combination with compost for the restoration of mine area soil<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Peng Yu, Bo Huang, Yu-Ke Hu, Xu-Fan Zheng, Zhi-Kun Xin...</div>
+<div class="meta-line">Venue: Frontiers in Plant Science</div>
+<div class="meta-line">Published: 2026-11-24</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/59288dbf0254e9500a2852f3dfe2b9f7f044f98c">Abs</a> · <a href="https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2002808/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ Northwest China hosts numerous open-pit coal mines. Mining activities have rendered pristine ecosystem vulnerable and generate large volumes of mine water, which can cause water pollution if left untreated. To address these issues, this study focused on indigenous nitrogen-fixing cyanobacteria (NFC) selected from local soil. It examined key factors affecting NFC cultivation, such as mine water type, mine water dilution rate, inoculation concentration, and light intensity The cultivated NFC were then combined with compost derived from the fermentation of local agricultural and livestock waste for mine soil remediation. Experimental results revealed that NFC exhibited better physiological activity when cultured using raw mine water (HL-1), Among the tested strains, NFC No. 1 (
+ Nostoc
+ sp. HL) was selected for its outstanding performance across multiple indicators, including pH, Fv/Fm, dry weight (DW), and chlorophyll a concentration. Additionally, a pot experiments was conducted using NFC combined with compost under six different treatments: CK (control), C (compost alone), M1 (0.1 g/m
+ 2
+ NFC), M2 (1 g/m
+ 2
+ NFC), CM1 (0.1 g/m
+ 2
+ NFC + compost), and CM2 (1 g/m
+ 2
+ NFC + compost). The results indicated that the combined application of 1g/m
+ 2
+ NFC and compost (CM2) significantly promoted the growth of
+ Elymus dahuricus
+ (
+ E. dahuricus
+ ), enhanced its antioxidant enzyme activity, increased its nutritional content, and elevated soil SOM, TN, and AK content. CM2 treatment also increased the abundance of beneficial bacterial phyla, such as
+ Bacillota
+ and
+ Bacteroidota
+ , while reducing the oligotrophic taxa abundance of
+ Acidobacteriota
+ and
+ Gemmatimonadota
+ . In summary, the combined use of NFC and compost as restoration agents represents a highly promising practice for the ecological restoration of open-pit coal mine soil.
+</div></details>
+</div>
+<div class="card"><div class="title">Precipitation-Modulated
+Differential Scavenging of
+Atmospheric Nitric Acid, Nitrogen Dioxide, and Particulate Nitrate:
+Isotopic Constraints on Wet Nitrate Sources<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Yan-Qing Liang, Wei Song, Chao-Fan Duan, Yu-Xin He, Xue-Yan Liu</div>
+<div class="meta-line">Venue: Environmental Science &amp;amp;
+Technology</div>
+<div class="meta-line">Published: 2026-11-24</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/a4d5aa07ada62b4a0ff06ca56d819995dc93f88a">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ Quantifying the relative contributions of nitrogen dioxide (NO2) and gaseous nitric acid (HNO3), and particulate nitrate (p-NO3–) to wet NO3– (w-NO3–) and understanding their differential scavenging remain critical challenges for nitrogen deposition modeling. Traditional approaches often neglect direct NO2 scavenging, introducing source apportionment uncertainties. Here, we compile a global dual-isotope (δ15N, δ18O) data set covering w-NO3– and its three precursors across 91 sites in Asia, North America, and Europe. Using an isotope mass-balance model, we quantify fractional contributions (F values) and preferential scavenging degrees (β values) of each precursor and examine their responses to mean annual precipitation. Average F values for NO2, HNO3, and p-NO3– are 26 ± 18, 39 ± 20, and 35 ± 20%, respectively, while their atmospheric abundance fractions (f values) are 76 ± 12, 9 ± 7, and 15 ± 11%. β values follow a universal order (βHNO3 &gt; βp-NO3– &gt; βNO2), confirming that HNO3 is preferentially scavenged. Precipitation modulates β values species-specifically: βHNO3 decreases with increasing precipitation, whereas βNO2 increases. Notably, our results suggest a tentative shift toward p-NO3– as the dominant precursor of w-NO3– at roughly 1750 mm of mean annual precipitation, although this crossing does not represent a statistically robust threshold. These findings provide quantitative constraints for model parametrization and inform region-specific nitrogen mitigation strategies.</div></details>
+</div>
+<div class="card"><div class="title">Role of Bioremediation in Environmental Sustainable Development<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Muhammad Sulaiman</div>
+<div class="meta-line">Venue: INTERNATIONAL JOURNAL OF CHEMISTRY AND CHEMICAL PROCESSES</div>
+<div class="meta-line">Published: 2026-11-24</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/18462baa1e85a986c0cdc999cf4aedec3aa1539d">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">The Earth is currently experiencing a growing pollution crisis that is endangering both ecosystems
+and human health. Conventional approaches to remediation, frequently severe and not
+environmentally friendly, find it difficult to keep up. Conventional approaches to remediation
+frequently fall short, resulting in a lasting impact of damage. Bioremediation is an eco-friendly
+and economical process that utilizes microorganisms to remediate polluted surroundings in a
+more advanced manner. The importance of sustainable development has become crucial. Quick
+industrial growth and careless disposal of waste have led to pollution of soil, water, and air with
+various harmful substances such as heavy metals, pesticides, and hydrocarbons. These impurities
+present significant risks to human well-being, ecological balance, the safety of food, and the ability
+to continue progressing in a sustainable manner. Previous studies have looked into different
+physicochemical methods for pollution control such as incineration, chemical use, thermal
+remediation, and landfilling, but these methods usually have downsides like being expensive,
+having limited usage, and causing additional environmental harm. Furthermore, they do not tackle
+the main source of pollution. Bioremediation makes use of naturally existing microorganisms like
+Pseudomonas, Sphingomonas, Rhodococcus, Alcaligenes, and Mycobacterium. This paper aims
+to evaluate the possibilities of bioremediation and its integration into sustainable development
+strategies, which can help restore ecosystems, improve soil quality, and reduce the impacts of
+climate change. Assess the efficiency of different in-situ and ex-situ bioremediation methods,
+analyzing their benefits and drawbacks. This article ends with a powerful plea for action,
+encouraging policymakers, researchers, and the public to fully realize the potential of
+bioremediation and work together towards a more sustainable future.</div></details>
+</div>
+<div class="card"><div class="title">CRISPR/Cas-Mediated Genome Editing in Azotobacter vinelandii and Stutzerimonas stutzeri.<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Philipp Franke, Mustafa Özel, P. Dos Santos, O. Einsle</div>
+<div class="meta-line">Venue: Molecular microbiology</div>
+<div class="meta-line">Published: 2026-11-24</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/dd25105eb18144d24fe12b6b84dee070682c9ce7">Abs</a> · <a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/mmi.70137">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">The Gammaproteobacteria Azotobacter vinelandii and Stutzerimonas stutzeri are widely used model organisms for studying biological nitrogen metabolism. In the context of climate change and environmental pollution, they show promise as biofertilizers and in reducing soil nitrification. However, current genomic manipulation methods predominantly rely on the introduction of antibiotic resistance, which might lead to the emergence of multidrug-resistant strains. Here, we report the development of versatile, single-plasmid CRISPR systems for markerless genome editing in A. vinelandii and S. stutzeri. We demonstrate that CRISPR/Cas9 and CRISPR/Cas12a systems efficiently mediate genomic deletions, insertions, and substitutions, with the choice of system dictated by the targeted PAM sequence. We show that, in A. vinelandii, the use of separate linear repair templates instead of plasmid-borne repair templates significantly reduces undesired plasmid incorporation resulting from single-crossover events. Following this approach, a strain of A. vinelandii expressing fluorescent rsLOV2-tagged nitrogenase was constructed and characterized. This construct enabled the spatiotemporal localization of nitrogenase in live cells, demonstrating the rapid expression and cellular distribution of nitrogenase as cells transition into diazotrophy. The genome editing platform described in this study accelerates the comprehensive engineering of A. vinelandii for biotechnological applications, while also advancing our understanding of nitrogenase systems.</div></details>
+</div>
+<div class="card"><div class="title">Partially biodegradable phosphorylated sugarcane bagasse based poly (AA-co-AM) hydrogel as a soil conditioner for drought stress mitigation and supplementary nitrogen delivery in lupine (Lupinus termis L.)<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Faten S. A. Zaki, N. el-Sayed, Alaa E. Elsayed, M. Hasanin, M. E. Abd El-Aziz...</div>
+<div class="meta-line">Venue: BMC Plant Biology</div>
+<div class="meta-line">Published: 2026-11-24</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/f65d3d921547ec9222a8ef244c4fb3fdaab144f9">Abs</a> · <a href="https://link.springer.com/content/pdf/10.1186/s12870-026-10108-5.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">The excessive application of conventional mineral NPK fertilizers has led to severe environmental and agricultural challenges, including nutrient leaching, soil degradation, and ecological risks. Addressing these challenges requires sustainable alternatives that efficiently regulate soil moisture and nutrient availability. This study developed a partially biodegradable hydrogel composite derived from agricultural waste (sugarcane bagasse) to serve the dual purpose of water retention and improved nutrient retention. The hydrogel was synthesized by functionalizing sugarcane bagasse via phosphoric acid phosphorylation, followed by free-radical graft copolymerization with acrylamide (AM) and acrylic acid (AA). Subsequently, pot experiments were conducted to evaluate the efficacy of Phosphorylated Sugarcane Bagasse Based Poly (AA-co-AM) hydrogel on lupine grown under drought conditions. The hydrogel was applied at 0, 0.1% and 0.2% (W/W) in pots subjected to either well-water conditions (100% field capacity, FC) or water deficit (50% FC). FTIR and SEM analyses confirmed the successful grafting of monomers onto the bagasse and the formation of an interconnected porous network. The incorporation of acrylic acid (AA) significantly enhanced the material’s water swelling capacity, reaching up to 2900%. A specific hydrogel formulation with an AM: AA ratio of 1:1 exhibited a 25% weight loss in soil over 4 weeks, which was primarily attributed to the decomposition of the natural bagasse fraction. Elemental analysis revealed a high nutrient loading efficiency, which was particularly pronounced for nitrogen in AM-dominant matrices. In a two-season pot trial conducted under deficit irrigation (50% FC), soil amendment with the H1-type hydrogel at 0.1–0.2% (w/w) significantly improved the growth of lupine (Lupinus termis L.) compared with unamended, drought-stressed controls, the hydrogel-treated plants exhibited increased shoot length by 86.13% (44.42 cm), enhanced chlorophyll a by 117.28%, chlorophyll b by 272.16% and carotenoid contents by 920.88%, and higher fresh by 314.38% and dry biomass by 429.94% (23.92 g and 8.32 g, respectively). Additionally, the application of the hydrogel successfully mitigated drought stress, as evidenced by reduced levels of malondialdehyde, hydrogen peroxide, proline, and total soluble sugars, alongside decreased activities of antioxidant enzymes (SOD, CAT and POX). This study successfully bridges the gap between agricultural waste valorization and sustainable fertilizer management. The sugarcane bagasse-based hydrogel composite effectively enhances soil water retention and mitigates the negative physiological impacts of drought stress while improving nutrient availability. Consequently, this partially biodegradable hydrogel represents a scalable and sustainable strategy to optimize nutrient use efficiency, reduce reliance on conventional mineral fertilizers, and promote resilient agricultural practices under water limited conditions.</div></details>
+</div>
+<div class="card"><div class="title">Microbially mediated soil carbon and nitrogen cycling after prescribed pile burning<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Katie R. Huy, A. Lopez, Kiara Fufunan, Tiffany Chen, C. Avila...</div>
+<div class="meta-line">Venue: Fire Ecology</div>
+<div class="meta-line">Published: 2026-11-24</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/a7f2875a4bc2d8d93f69fc3288f38e0a685ece74">Abs</a> · <a href="https://link.springer.com/content/pdf/10.1186/s42408-026-00609-x.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Prescribed fires are effective tools for mitigating catastrophic wildfires and inducing positive ecological changes, but their impacts on soil biogeochemistry, particularly C and N cycling, remain poorly resolved. Post-fire trajectories of C and N are strongly governed by soil microbial communities, whose composition and functional potential are also altered by burning and subject to successional dynamics. While previous studies show prescribed fires can shift community composition and increase soil organic matter pools, few studies couple microbial community dynamics with geochemical transformations at high temporal resolution. Here, we investigate interactions between microbial community assembly and ash-derived C and N transformation over time after prescribed pile burns in California chaparral and coast live oak woodland soils. Using an approach that integrates high-resolution temporal measurements of soil geochemistry (soluble organic matter pools, inorganic N speciation, pH), in-field CO2 flux measurements, and 16S rRNA amplicon sequencing, we observe significant changes to soluble organic C and N pools and bacterial and archaeal community composition immediately post-fire. In the months following fire, both gradually recovered toward pre-fire conditions, with acceleration during the following wet season, returning to baseline conditions within 1 year, in contrast to decadal wildfire legacies. Shifts in microbial families coincided with measured changes in N speciation and ash-derived C loss; however, these processes appear to be strongly modulated by post-fire moisture dynamics. We complemented this year-long field study with a controlled laboratory incubation, revealing that under sufficient soil moisture, burned soils exhibited higher respiration rates and greater declines in soluble C and N compared to low-moisture and unburned controls. Collectively, our results illustrate the potential for post-fire microbial succession to rapidly regulate C and N cycling after prescribed fires, mediated by a changing moisture regime. Our findings provide insights for evaluating the ecological impacts of prescribed fire and guiding land management practices.</div></details>
+</div>
+<div class="card"><div class="title">Integrating soil properties, land use and atmospheric deposition in the assessment and management of copper-smelter-affected soils: a comparison of Głogów (Poland) and Almalyk (Uzbekistan)<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: J. Kostecki, A. Greinert, Z. Jabbarov, Nodirabonu Muxammadjonova</div>
+<div class="meta-line">Venue: Journal of Soils and Sediments</div>
+<div class="meta-line">Published: 2026-11-24</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/1c9f995637d000272f39296c903ac7cbda62eee7">Abs</a> · <a href="https://link.springer.com/content/pdf/10.1007/s11368-026-04651-9.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Long-term copper smelting may produce substantial soil contamination under contrasting environmental conditions. This study compared Cu and Pb enrichment and selected soil properties in the Głogów (Poland) and Almalyk (Uzbekistan) smelting regions and, for Głogów, additionally examined vertical metal distribution and accumulation in tree compartments. Surface soils from eight sites were compared using physicochemical properties, pseudo-total Cu and Pb concentrations, geoaccumulation and pollution indices. Cross-regional correlations and PCA were treated as exploratory and restricted to selected non-derived soil variables. Complete soil profiles and Betula pendula and Populus robusta tissues were additionally evaluated at Głogów. Both regions showed pronounced Cu and Pb enrichment relative to their respective control sites. Cu and Pb exhibited closely corresponding between-site patterns (r = 0.97), whereas soil conditions differed markedly, particularly in soil reaction and organic carbon. The revised PCA did not show a simple separation of the two regions. At Głogów, Cu and Pb were concentrated mainly in the litter and upper mineral horizons. Bark and unwashed foliage were considerably more enriched than stem wood, but these compartments integrate both internal uptake and externally retained material and therefore do not provide direct measures of atmospheric deposition. Strong metal enrichment may develop under substantially different soil and management conditions. Assessment of smelter-affected soils should therefore combine contamination magnitude with characteristics of the receiving soil. The Głogów data additionally show surface enrichment consistent with legacy contamination and support the use of bark and foliage as complementary indicators of environmental exposure.</div></details>
+</div>
+</div>
+<details style="margin-top:16px" class="detail"><summary>History</summary>
+<div class="history-list">
+
+</div>
+</details>
+<div class="footer">Generated by article_tracker</div>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  function apply(t){
+    if(t==='dark')root.setAttribute('data-theme','dark');
+    else if(t==='light')root.removeAttribute('data-theme');
+    else{
+      if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)
+        root.setAttribute('data-theme','dark');
+      else root.removeAttribute('data-theme');
+    }
+  }
+  var t=localStorage.getItem('theme')||'light';
+  if(!['light','dark','auto'].includes(t))t='light';
+  apply(t);
+  window.__toggleTheme=function(){
+    var cur=localStorage.getItem('theme')||'light';
+    if(cur==='light')cur='dark';
+    else if(cur==='dark')cur='auto';
+    else cur='light';
+    localStorage.setItem('theme',cur);apply(cur);
+    var el=document.getElementById('theme-label');
+    if(el)el.textContent=cur.toUpperCase();
+  };
+  window.__expandAll=function(open){
+    document.querySelectorAll('details').forEach(function(d){d.open=!!open});
+  };
+})();
+</script>
+</body>
+</html>
