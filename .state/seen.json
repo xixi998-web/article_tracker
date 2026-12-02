@@ -27038,5 +27038,125 @@
   "arxiv:2611.37898v1": {
     "source": "arxiv",
     "title": "AnyStitch: Generative Large Parallax Image Stitching"
+  },
+  "arxiv:2612.01299v1": {
+    "source": "arxiv",
+    "title": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution"
+  },
+  "arxiv:2611.40722v2": {
+    "source": "arxiv",
+    "title": "FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry"
+  },
+  "arxiv:2612.01372v1": {
+    "source": "arxiv",
+    "title": "Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images"
+  },
+  "arxiv:2612.02105v1": {
+    "source": "arxiv",
+    "title": "Benchmarking Corruption Robustness for Feed-forward 3D Reconstruction Models"
+  },
+  "arxiv:2612.01495v1": {
+    "source": "arxiv",
+    "title": "PhysMap: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes"
+  },
+  "arxiv:2612.00753v1": {
+    "source": "arxiv",
+    "title": "Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views"
+  },
+  "arxiv:2612.01640v1": {
+    "source": "arxiv",
+    "title": "AgroMap3D: Reliability-Aware Dense Mapping from Agricultural UAV Video"
+  },
+  "arxiv:2612.01307v1": {
+    "source": "arxiv",
+    "title": "Anchorless Robot SLAM with UWB Radar: Per-Reflection AoA and Metric Loop Closure"
+  },
+  "arxiv:2612.01184v1": {
+    "source": "arxiv",
+    "title": "PGGR-Splat: Differentiable Polarization Guidance for Feed-Forward Gaussian Geometry Refinement"
+  },
+  "arxiv:2612.01170v1": {
+    "source": "arxiv",
+    "title": "USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting"
+  },
+  "arxiv:2612.00484v1": {
+    "source": "arxiv",
+    "title": "Order Sensitivity in Multiview Diffusion Models for Set-Novel View Synthesis"
+  },
+  "arxiv:2612.00140v1": {
+    "source": "arxiv",
+    "title": "World Turing Machine: Learning Read-Write Memory for 3D Worlds"
+  },
+  "doi:10.1007/s00138-026-01962-2": {
+    "source": "top_journal",
+    "title": "Dynamic reconstruction model of neural radiance fields integrated with Unreal Engine HDR light estimation algorithm"
+  },
+  "arxiv:2611.34489": {
+    "source": "top_journal",
+    "title": "Who Is Ego? Scaling Cross-View Camera Wearer Identification and Segmentation beyond Humans"
+  },
+  "arxiv:2612.02267v1": {
+    "source": "arxiv",
+    "title": "VersoGS: Editing the Hidden Side of a 3D Gaussian Scene from a Single Image"
+  },
+  "arxiv:2612.01678v1": {
+    "source": "arxiv",
+    "title": "LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation"
+  },
+  "arxiv:2612.01364v1": {
+    "source": "arxiv",
+    "title": "PersistGS: Persistence-Aware Gaussian Mapping in Changing Environments"
+  },
+  "arxiv:2612.01342v1": {
+    "source": "arxiv",
+    "title": "GSWAM: A Unified Gaussian World Action Model for Robotic Manipulation"
+  },
+  "arxiv:2612.00535v1": {
+    "source": "arxiv",
+    "title": "QUADify: Extracting Meshes with Pixel-level Details and Materials from Images"
+  },
+  "arxiv:2612.00210v1": {
+    "source": "arxiv",
+    "title": "TracksTo4DGS: Feed-Forward 4D Gaussian Splatting from Dense Tracks"
+  },
+  "arxiv:2611.41729v2": {
+    "source": "arxiv",
+    "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering"
+  },
+  "arxiv:2611.37689v1": {
+    "source": "arxiv",
+    "title": "The Spindle Lidar Codec: Point Cloud Compression for Spinning Lidars"
+  },
+  "arxiv:2611.37459v1": {
+    "source": "arxiv",
+    "title": "PseudoWorld: 3D Pseudo-Supervision for Semantic Occupancy World Models"
+  },
+  "arxiv:2611.36684v1": {
+    "source": "arxiv",
+    "title": "Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability"
+  },
+  "doi:10.19153/cleiej.29.5.1": {
+    "source": "top_journal",
+    "title": "Low-Cost 3D Anthropometric Reconstruction Using Image Processing and Deep Learning"
+  },
+  "arxiv:2611.33796": {
+    "source": "top_journal",
+    "title": "SprintGS: Eliminating Redundancy for Fast 3D Gaussian Splatting Training"
+  },
+  "arxiv:2611.35287": {
+    "source": "top_journal",
+    "title": "Geometrically Accurate Feed-Forward Gaussian Splatting for Unbounded Scenes"
+  },
+  "arxiv:2612.02444v1": {
+    "source": "arxiv",
+    "title": "What if ...? Interventional Resimulation of Physical Interactions from Video"
+  },
+  "arxiv:2612.01566v1": {
+    "source": "arxiv",
+    "title": "Make Diffusion Models Quasi-Autoregressive for 3D Reconstruction"
+  },
+  "arxiv:2612.00943v1": {
+    "source": "arxiv",
+    "title": "Spike and Stop Early: Neuromorphic-Friendly End-to-End Driving with Risk-Aware Adaptive Ticks"
   }
 }
