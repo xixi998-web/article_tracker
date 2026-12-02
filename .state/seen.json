@@ -27158,5 +27158,73 @@
   "arxiv:2612.00943v1": {
     "source": "arxiv",
     "title": "Spike and Stop Early: Neuromorphic-Friendly End-to-End Driving with Risk-Aware Adaptive Ticks"
+  },
+  "doi:10.1126/sciadv.aei2154": {
+    "source": "top_journal",
+    "title": "A precipitation threshold delineates contrasting controls on global soil pH under nitrogen fertilization"
+  },
+  "doi:10.64898/2026.09.10.750615": {
+    "source": "top_journal",
+    "title": "Managing the genetic diversity of Dioscorea yams for adaptation to climate change"
+  },
+  "doi:10.1111/1462-2920.70501": {
+    "source": "top_journal",
+    "title": "Biocrust Type Modulates Soil Multifunctionality and Microbial Responses to Long-Term Nitrogen Addition."
+  },
+  "doi:10.1071/sr26031": {
+    "source": "top_journal",
+    "title": "Biochar-immobilized\n Bacillus subtilis\n increases\n Apium graveolens\n yield under continuous cropping by improving soil fertility and microbial community: evidence from a pot experiment"
+  },
+  "doi:10.9734/jenrr/2026/v18i12559": {
+    "source": "top_journal",
+    "title": "Hydrocarbon Contamination and Distribution in Soils Around Petroleum-Handling and Gas-Flaring Areas of Edo State, Nigeria"
+  },
+  "doi:10.55041/ijcope.v2i11.151": {
+    "source": "top_journal",
+    "title": "Autonomous Multi-Crop Weeding and Nutrient Machine"
+  },
+  "doi:10.1002/agg2.70511": {
+    "source": "top_journal",
+    "title": "Vermicompost and nitrogen fertilization effects on bread wheat and tef yield: Validation study across agroecologies in Ethiopia"
+  },
+  "doi:10.3389/fmicb.2026.1983827": {
+    "source": "top_journal",
+    "title": "Differential effects of Pseudomonas fluorescens and Trichoderma harzianum combined with water-soluble amino acid fertilizer on rhizosphere reassembly and tobacco growth"
+  },
+  "doi:10.1073/pnas.2622549123": {
+    "source": "top_journal",
+    "title": "Design of ionic self-assembled monolayers suppressing proton release to mitigate proton-based degradation of perovskite solar cells."
+  },
+  "doi:10.1021/acs.jpca.6c06593": {
+    "source": "top_journal",
+    "title": "Gas-Phase Prebiotic Peptide Elongation in Water Nanoclusters:\nFrom Diglycine to Tetraglycine"
+  },
+  "doi:10.1007/s44378-026-00397-5": {
+    "source": "top_journal",
+    "title": "Integrated nano-DAP seed and foliar application with reduced conventional phosphorus improves growth and yield of wheat (Triticum aestivum L.)"
+  },
+  "doi:10.1021/acsagscitech.6c00419": {
+    "source": "top_journal",
+    "title": "Sustainable Zinc Fertilization of Lettuce: Biochar-Mediated Zn Availability from Conventional and Battery-Recovered Sources"
+  },
+  "doi:10.1007/s44288-026-00853-3": {
+    "source": "top_journal",
+    "title": "Geochemical and palynological investigation and their implications for Provenance, tectonic setting and depositional environment of Permian carbonaceous shales from the Garu-Gensi road section, Arunachal Pradesh, India"
+  },
+  "doi:10.3390/biology15232175": {
+    "source": "top_journal",
+    "title": "Effects of Saline and Alkaline Complex Stress on Seed Germination of Impatiens balsamina and Impatiens balsamina ‘Chahua’"
+  },
+  "doi:10.3389/fpubh.2026.1973287": {
+    "source": "top_journal",
+    "title": "Prevention and control of growth-neurocognitive impairment of children polluted by solid waste remediation driven by environmental law governance"
+  },
+  "doi:10.29244/agrokreatif.12.3.484-491": {
+    "source": "top_journal",
+    "title": "Pelatihan Pembuatan Pupuk Organik Cair sebagai Upaya Mendukung Pertanian Berkelanjutan: Kajian Respon dan Pemahaman"
+  },
+  "doi:10.3390/rs18234054": {
+    "source": "top_journal",
+    "title": "A Novel Soil Moisture Retrieval Framework Using Target-Domain Transfer Learning Guided by Source-Domain Stacking Knowledge for Arid Oasis Croplands"
   }
 }
