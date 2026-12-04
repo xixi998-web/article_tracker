@@ -27318,5 +27318,125 @@
   "doi:10.1007/s11356-026-38444-x": {
     "source": "top_journal",
     "title": "Soil microbial biodiversity as a bioindicator for restoration success in heavy metal-contaminated agricultural landscapes."
+  },
+  "arxiv:2612.04098v1": {
+    "source": "arxiv",
+    "title": "U-MVP: Encode Locally, Decode Globally for Feed-Forward 3D Gaussian Splatting"
+  },
+  "arxiv:2612.04927v1": {
+    "source": "arxiv",
+    "title": "Geometry-Aware Neural Rendering for High-Resolution Novel View Synthesis"
+  },
+  "arxiv:2612.03732v1": {
+    "source": "arxiv",
+    "title": "AdaVGGT: Self-Supervised Test-Time Adaptation of VGGT"
+  },
+  "arxiv:2612.02831v1": {
+    "source": "arxiv",
+    "title": "3D reconstruction and phenotyping of plants in field conditions using drone-based and 360-degree panoramic imaging"
+  },
+  "arxiv:2612.06255v1": {
+    "source": "arxiv",
+    "title": "Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes"
+  },
+  "arxiv:2611.40722v3": {
+    "source": "arxiv",
+    "title": "FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry"
+  },
+  "arxiv:2612.05662v1": {
+    "source": "arxiv",
+    "title": "CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting"
+  },
+  "arxiv:2612.03196v1": {
+    "source": "arxiv",
+    "title": "LoopT$^3$: Looped Test-Time Training as a Neural Optimizer for Feed-forward 3DGS Reconstruction"
+  },
+  "arxiv:2612.02807v1": {
+    "source": "arxiv",
+    "title": "RACE: Real-Time Adaptive Camera Calibration via Control Theory"
+  },
+  "arxiv:2612.05541v1": {
+    "source": "arxiv",
+    "title": "EGSplat: Multiview Evidence-Guided Optimization for Sparse-View 3D Gaussian Splatting"
+  },
+  "arxiv:2612.03790v1": {
+    "source": "arxiv",
+    "title": "PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction"
+  },
+  "arxiv:2612.03164v1": {
+    "source": "arxiv",
+    "title": "TrustGS: Trustworthy 3D Gaussian Splatting via Uncertainty-Modulated Rendering"
+  },
+  "arxiv:2612.03163v1": {
+    "source": "arxiv",
+    "title": "CalibGS: Calibrated Selective Geometric Completion for 3D Gaussian Splatting"
+  },
+  "arxiv:2612.05821v1": {
+    "source": "arxiv",
+    "title": "KeyLoc: Keypoints, Not Gaussians, as Landmarks for Visual Relocalization"
+  },
+  "arxiv:2612.05393v1": {
+    "source": "arxiv",
+    "title": "UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions"
+  },
+  "arxiv:2612.03965v1": {
+    "source": "arxiv",
+    "title": "Picture over Parallax: A Cue-Conflict Study of Feed-Forward 3D Reconstruction Models"
+  },
+  "arxiv:2612.03828v1": {
+    "source": "arxiv",
+    "title": "EcoLGS: Economical Language Gaussian Splatting for 3D Semantic Understanding"
+  },
+  "arxiv:2611.38206": {
+    "source": "top_journal",
+    "title": "WIS3R: Watermarking Images with Zero-Shot Survival across 3D Reconstructors"
+  },
+  "arxiv:2612.06017v1": {
+    "source": "arxiv",
+    "title": "Point Clustering Encoders"
+  },
+  "arxiv:2612.06016v1": {
+    "source": "arxiv",
+    "title": "Reason the Scene, Reconstruct the Space, Render the Unseen: TinkerCube for Spatial Intelligence"
+  },
+  "arxiv:2612.05695v1": {
+    "source": "arxiv",
+    "title": "ML-2DGS: Real-Time 2D Gaussian Image Fitting for Individual Targets via Learned Gradient Dynamics"
+  },
+  "arxiv:2612.05610v1": {
+    "source": "arxiv",
+    "title": "Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation"
+  },
+  "arxiv:2612.04915v1": {
+    "source": "arxiv",
+    "title": "Wayfarer: Expanding Explorable 3D Worlds via Consistency-Driven Image Generation"
+  },
+  "arxiv:2612.04822v1": {
+    "source": "arxiv",
+    "title": "UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains"
+  },
+  "arxiv:2612.04449v1": {
+    "source": "arxiv",
+    "title": "D-FCGS++: Enhanced Feedforward Compression of Dynamic Gaussian Splatting for Streamable Free-Viewpoint Videos"
+  },
+  "arxiv:2612.03734v1": {
+    "source": "arxiv",
+    "title": "Splagent: 3DGS-Guided Agentic Discovery and Reconstruction of Compositional Indoor Scenes"
+  },
+  "arxiv:2612.03233v1": {
+    "source": "arxiv",
+    "title": "Articulating Static Splats: Skill-Evolving Agents for Parameterized 3DGS via Replay-based Policy Improvement"
+  },
+  "arxiv:2612.03148v1": {
+    "source": "arxiv",
+    "title": "VLA-ED: View-Level Asymmetric Environmental Change Detection via Adaptive Gaussian Splatting and Probabilistic Mask Learning"
+  },
+  "arxiv:2612.03074v1": {
+    "source": "arxiv",
+    "title": "SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain"
+  },
+  "arxiv:2612.02959v1": {
+    "source": "arxiv",
+    "title": "MCSP: Incorporating multi-view coherence and shape priors in diffusion models for tooth generation"
   }
 }
