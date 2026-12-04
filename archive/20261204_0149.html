@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Tracker</title>
+<style>:root{--acc:#16a34a}</style>
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--text:#0f172a;--muted:#667085;--border:#e5e7eb;--acc:#2563eb}
+:root[data-theme="dark"]{--bg:#0b0f17;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--border:#1f2937;--acc:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6}
+.container{max-width:900px;margin:0 auto;padding:18px}
+.header{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:8px 0 16px;flex-wrap:wrap}
+h1{font-size:22px;margin:0}
+.badge{font-size:12px;color:#111827;background:var(--acc);padding:2px 8px;border-radius:999px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.title{font-weight:700;margin:0 0 6px 0;font-size:18px}
+.meta-line{color:var(--muted);font-size:13px;margin:2px 0}
+.links a{color:var(--acc);text-decoration:none;margin-right:12px}
+.links a:hover{text-decoration:underline}
+.detail{margin-top:10px;background:rgba(2,6,23,.03);border:1px solid var(--border);border-radius:10px;padding:8px 10px}
+summary{cursor:pointer;color:var(--acc)}
+.mono{white-space:pre-wrap;background:rgba(2,6,23,.03);border:1px solid var(--border);padding:10px;border-radius:10px}
+.tier-badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px}
+.tier-core{background:#dbeafe;color:#1d4ed8}
+.tier-proxy{background:#fef3c7;color:#92400e}
+.tier-eco{background:#d1fae5;color:#065f46}
+.tier-noise{background:#f3f4f6;color:#6b7280}
+[data-theme="dark"] .tier-core{background:#1e3a5f;color:#93c5fd}
+[data-theme="dark"] .tier-proxy{background:#422006;color:#fbbf24}
+[data-theme="dark"] .tier-eco{background:#064e3b;color:#6ee7b7}
+[data-theme="dark"] .tier-noise{background:#374151;color:#9ca3af}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--border);background:var(--card);padding:6px 10px;border-radius:10px;cursor:pointer;color:var(--text)}
+.btn:hover{border-color:var(--acc)}
+.hr{height:1px;background:var(--border);margin:14px 0}
+.history-list a{display:block;color:var(--acc);text-decoration:none;margin:4px 0}
+.history-list a:hover{text-decoration:underline}
+.footer{color:var(--muted);font-size:13px;margin:20px 0 10px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>Paper Tracker</h1>
+<div style="display:flex;gap:10px;align-items:center">
+
+<div class="controls">
+  <button class="btn" onclick="__toggleTheme()">Theme: <span id="theme-label" style="margin-left:6px">AUTO</span></button>
+  <button class="btn" onclick="__expandAll(true)">Expand All</button>
+  <button class="btn" onclick="__expandAll(false)">Collapse All</button>
+</div>
+<span class="badge">2026-12-04 01:49 · Core 7 · Proxy 4 · Eco 4</span>
+</div>
+</div>
+<div class="hr"></div>
+<div class="row">
+<div class="card"><div class="title">The Influence of Water Applications on Post-Harvest’s Soil Nutrient and The Potential for Water Pollution in Indonesia’s Rice Cultivation<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">5</span></div>
+<div class="meta-line">Authors: I. D. Lestariningsih, Renaldi Yoga Wibawa, R. Suntari, Wen-Shin Lin, Yu-Min Wang</div>
+<div class="meta-line">Venue: Sriwijaya Journal of Environment</div>
+<div class="meta-line">Published: 2026-11-27</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/4f617d5819ca48e64fc9f72f675534f31c79e3fc">Abs</a> · <a href="https://ojs.pps.unsri.ac.id/index.php/ppsunsri/article/download/742/402">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Background: Water used in rice cultivation causes nutrient leaching, which contributesto low soil fertility, fertilizer inefficiency, and water pollution. Soil nutrient residuestrigger soil microbes to provide nutrients for the next season or inter-season plants.Inefficient fertilizer uses causes losses for farmers and harms the environment.Objective: This research aimed to examine post-harvest water applications related tosoil fertility and their potential contribution to water pollution. The study wasconducted in Brawijaya University’s experimental garden in IndonesiaMethods: The study tested five irrigation methods: Continuous Flooding (CF), 5 cmwater ponding (P5), 10 cm water ponding (P10), Saturated (St), and Field Capacity (FC).The experiment used a simple Randomized Block Design, with observed parameterswere N, P, and K in soil and irrigation water. Soil pH, Eh, and some initial soil propertieswere measured.Results: The results showed no significant differences in soil Eh and pH; but thetreatments with high amount of water tend to have low soil pH. Total soil N, P, and Kdiffered significantly. P5 showed the highest concentrations of N, P, and K in the soilsample, followed by P10, CF, St, and FC. Ammonium ( NH4+) and phosphate (PO43−) inwater did not differ significantly; however, both exceeded the threshold limit. K in thewater differed significantly, with CF having the highest concentration.Conclusion: The concentration was above the threshold. PO43− showed the largest gapfrom the threshold. The research result recommends applying fertilizer in CF on astricter schedule to prevent nutrients from flowing into drainage channels</div></details>
+</div>
+<div class="card"><div class="title">Establishment of a Soil Quality Index to Evaluate the Effects of Enhanced Rock Weathering on Soil Quality in Subtropical Croplands<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">5</span></div>
+<div class="meta-line">Authors: Man-Yi Li, Hua-Lian Zhang, Cheng Li, Zheng Mao, Su-Wei Wang...</div>
+<div class="meta-line">Venue: Agriculture</div>
+<div class="meta-line">Published: 2026-11-27</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/9e36b2562d82bcf8dd2ea0f05544e5a03db991a6">Abs</a> · <a href="https://doi.org/10.3390/agriculture16232616">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Enhanced rock weathering is increasingly considered as a promising carbon dioxide removal strategy in croplands, yet its effects on soil quality (SQ) remain poorly understood. An appropriate soil quality index (SQI) is crucial for the evaluation of SQ. In this study, four SQIs were established using two indicator selection methods and two weighting approaches to select the appropriate SQI for assessing the impacts of enhanced rock weathering on SQ in subtropical croplands. Soil samples were collected under five silicate addition rates of 0 (CK), 25 (GL25), 50 (GL50), 100 (GL100) and 200 t ha−1 (GL200) after one-year enhanced rock weathering, and 19 soil indicators were measured at 0–15 cm depth. Enhanced rock weathering significantly influenced 13 of the 19 measured soil indicators, which were therefore selected to constitute the total data set for SQ assessment. Principal component analysis identified four soil indicators, including silt and clay content (SCC), soil organic carbon (SOC), bulk density and available nitrogen (AN), which were retained in the minimum data set (MDS). In contrast, six indicators, including catalase activity, SCC, soil porosity, pH, SOC and AN, were chosen for the revised MDS. All p-values from the ANOVA test were less than 0.001, indicating that the four SQIs quantified the influences of enhanced rock weathering on SQ equally well. However, the sensitivity index of SQI established by revised MDS and unequal weighting approaches (SQI-RMWE) was 1.64, which was significantly higher than other SQIs of MDS and unequal weighting (1.47), MDS and equal weighting (1.16) and revised MDS and equal weighting (1.29), suggesting SQI-RMWE was the appropriate SQI for SQ evaluation regarding its sensitivity in subtropical croplands. The SQI-RMWE results showed that enhanced rock weathering significantly increased SQ values by 35–64% compared with CK. However, differences in SQ values among GL50, GL100, and GL200 were not significant. The total Ni contents under the GL25 and GL200 treatments were 176 and 339 mg kg−1, respectively, while the corresponding total Cr contents were 199 and 313 mg kg−1, respectively. All these values exceeded the corresponding screening values, indicating a potential risk of soil contamination. Therefore, long-term monitoring is necessary to evaluate the potential effects of Ni and Cr accumulation in soil and plant. These results indicated that enhanced rock weathering can significantly alter SQ and that an addition rate of 50 t ha−1 may be the most effective treatment within the first 12 months for improving SQ in subtropical croplands, provided that silicate rock amendments do not cause Cr and Ni contamination in soil and plants.</div></details>
+</div>
+<div class="card"><div class="title">Effects of Bamboo Biochar and Arbuscular Mycorrhizal Fungi on Soil Properties, Growth Performance and Phenolic Content of Chinese Kale (Brassica oleracea var. alboglabra) Under Field Conditions<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">4</span></div>
+<div class="meta-line">Authors: Kritsana Jatuwong, Worrawoot Aiduang, Orlavanh Xayyavong, D. Gonkhom, T. Kiatsiriroat...</div>
+<div class="meta-line">Venue: Agronomy</div>
+<div class="meta-line">Published: 2026-11-27</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/5bfbdcc4c009a4d6df124ad6dd71535647bcbf00">Abs</a> · <a href="https://doi.org/10.3390/agronomy16232401">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Biochar and arbuscular mycorrhizal fungi (AMF) have considerable potential for improving soil quality and plant performance while reducing dependence on conventional fertilizers. However, their effects under field conditions may vary depending on amendment combinations and crop responses. This study evaluated the effects of bamboo biochar (BB-char), AMF, and fertilizer treatments on soil chemical properties, growth, mineral content, and phenolic content of Chinese kale (Brassica oleracea var. alboglabra) under field conditions. Six soil amendment treatments were evaluated: untreated soil (T1), soil amended with chemical fertilizer (T2), organic fertilizer (T3), BB-char (T4), BB-char + AMF (T5), and BB-char + half-rate chemical fertilizer (T6). Soil chemical properties were analyzed after amendment and incorporation but before planting, and again after 45 days of cultivation. At the end of the cultivation period, plant growth was assessed, and the leaf samples were analyzed for mineral and total phenolic contents. Post-harvest soil analysis showed that T6 had the highest values for soil pH, organic matter, organic carbon, total nitrogen, and exchangeable potassium; however, available phosphorus data was not available. Treatment T2 promoted the greatest vegetative growth, producing the longest shoots and roots and the highest shoot and root biomass. In contrast, T4 produced the highest number of leaves (8.63 ± 0.64 leaves per plant), while the highest SPAD value was recorded in T2 (51.62 ± 1.80 SPAD units). Regarding leaf mineral content, T5 showed the highest nitrogen, calcium, and magnesium contents, although these values did not differ significantly from those in the untreated soil (T1). The highest phosphorus (3.55 ± 0.15%) and potassium (3.00 ± 0.14%) contents were recorded in T1. In addition, T3, T4, and T5 exhibited the highest total phenolic contents, with no significant differences among these treatments. Collectively, the soil amendment treatments differentially influenced soil chemical properties, plant growth, leaf mineral content, and total phenolic content of Chinese kale. Although chemical fertilizer promoted biomass production, BB-char-based treatments demonstrated potential for improving soil chemical properties and some nutritional and functional properties of Chinese kale, supporting their potential as components of more sustainable field-based nutrient management strategies under field conditions.</div></details>
+</div>
+<div class="card"><div class="title">Integrated multi-omics analysis links climatic conditions, soil physicochemical properties, and rhizosphere microbial communities to flavonoid accumulation in Citrus reticulata ‘Dahongpao’<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Kai-Lin Qiao, Lu-Xin Xie, Qian Qin, Bo Wang, Xin-Lin Peng...</div>
+<div class="meta-line">Venue: Frontiers in Plant Science</div>
+<div class="meta-line">Published: 2026-11-27</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/b88302c0c586d1a33a7c1943bc415d2874656c8c">Abs</a> · <a href="https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2019650/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ 
+ 
+ The quality of
+ Citrus reticulata
+ ‘Dahongpao’ peel varies markedly among production regions because of ecological differences. Climatic conditions, soil physicochemical properties, and root-associated microorganisms are important factors associated with the accumulation of bioactive compounds in medicinal plants. However, their associations with bioactive compound accumulation in citrus have seldom been quantified.
+ 
+ 
+ 
+ 
+ Bioactive compounds, flavonoid metabolite profiles, and gene expression were characterized using HPLC, UPLC–MS/MS, and RNA sequencing, respectively. Nineteen climatic variables were extracted from the WorldClim database, 15 soil physicochemical parameters were measured using national standard methods, and rhizosphere microbial communities were characterized by 16S rRNA and ITS amplicon sequencing.
+ 
+ 
+ 
+ Flavonoid glycosides and polymethoxyflavones (PMFs) exhibited concordant changes, with total flavonoid abundance following the order B &gt; A &gt; C, suggesting coordinated metabolic redistribution rather than variation in a single modification step. Associations with climate and soil properties did not follow a simple “more-is-better” pattern. Region B had the highest flavonoid content, although Region C showed the greatest climatic stability. In Region B, the lowest levels of available P, K, Zn, and ECsw coincided with the highest flavonoid levels, whereas Region C had the highest organic matter and pH but the lowest total P. These patterns suggest a potential phosphorus availability–pH axis. Bacterial and fungal diversity exhibited contrasting associations with flavonoids, indicating that microbial diversity cannot be assumed to be uniformly beneficial. We propose that regional variation may be associated primarily with a climate–source–sink–gene expression axis, potentially modulated by soil nutrients, pH, and the rhizosphere microbiome.
+ 
+ 
+ 
+ 
+ Overall, climatic conditions, soil physicochemical properties, and root-associated microorganisms were jointly associated with flavonoid accumulation in the peel of
+ Citrus reticulata
+ ‘Dahongpao’. These findings provide a scientific basis for cultivation-site selection and peel-quality assessment.
+ 
+</div></details>
+</div>
+<div class="card"><div class="title">Sodium Alginate-Based
+Bioplastic Matrices: Evaluating
+Their Impact on Soil Physicochemical Properties for Potential Agricultural
+Applications<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: C. M. Granados-Carrera, V. Perez-Puyana, A. García-López, M. Jiménez-Rosado, A. Romero</div>
+<div class="meta-line">Venue: ACS Applied Polymer Materials</div>
+<div class="meta-line">Published: 2026-11-27</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/301fbbb55bfadd8e4a3b18ed69eac64f9efff1cc">Abs</a> · <a href="https://pubs.acs.org/aapmcd/article-pdf/doi/10.1021/acsapm.6c03782/69319534/acsapm.6c03782.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ Biopolymer-based bioplastics offer a sustainable approach to addressing the agricultural challenge of soil degradation. Among them, sodium alginate stands out as a biopolymer due to its biodegradability and compatibility with ecosystems, particularly in the context of eutrophication. However, its hydrophilic nature makes it highly susceptible to environmental factors that influence its properties. The objective of this article is to develop bioplastics using 70/30 alginate/glycerol blends through injection molding. In this study, bioplastics were processed at two mold temperatures (60 and 100 °C) due to the presence of a blend with a glass transition temperature of 90 °C, which exhibits improved mechanical and thermal resistance and structural stability at higher temperatures. Moreover, the materials showed thermal stability within the temperature range found in soils (below 40 °C), as well as water retention, as observed in the swelling after soil burial. Soil burial tests demonstrated that the physical disintegration rate of the matrices was strongly influenced by the molding temperature, with samples molded at 60 °C undergoing complete visual fragmentation within 70 days, whereas samples processed at 100 °C exhibited higher structural stability, persisting beyond 80 days. Therefore, the materials demonstrated potential for soil improvement, influencing key soil parameters: pH increased from 7.63 to 8.30, and electrical conductivity and organic matter decreased by 17.16% and 15.68%, respectively. Overall, the findings demonstrate the potential of alginate-based bioplastics to contribute to sustainable agricultural practices by enhancing soil fertility and promoting ecological balance in a circular economy context.</div></details>
+</div>
+<div class="card"><div class="title">Vegetation succession redirects microbial carbon metabolism via conserved core
+ CAZyme
+ gene families to enhance soil carbon molecular complexity<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Lei Du, Ru-Yi Luo, Qing-Hua Liu, Lin Luo, Juan Zhan...</div>
+<div class="meta-line">Venue: Functional Ecology</div>
+<div class="meta-line">Published: 2026-11-27</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/5b4453d06379077f304451d646dcbe306e6daf70">Abs</a> · <a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2435.70509">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ 
+ 
+ 
+ Understanding how core carbohydrate‐active enzyme (CAZyme) gene families regulate soil organic carbon (SOC) molecular diversity and persistence remains a central challenge in linking vegetation succession to long‐term carbon storage.
+ 
+ 
+ We investigated this dynamic across a 130‐year glacial retreat chronosequence, spanning six plant community stages from grass–shrub communities to primary forests, using metagenomics and SOC molecular profiling to resolve vegetation‐driven microbial controls on carbon complexity.
+ 
+ 
+ 
+ As plant communities transitioned from shrubs to forests, microbial resource allocation changed significantly. The 37 identified persistent core CAZyme families coordinated this metabolic reorganization through both direct and indirect regulatory pathways (
+ R
+ 2
+  = 0.758). In these pathways, core families directly modulated enzymatic transformation kinetics by optimizing enzyme–substrate affinity, while indirectly shaping SOC dynamics by dictating the functional potential of the broader microbial CAZyme repertoire. Microbial communities systematically reduced investment in extracellular plant polysaccharide decomposition (e.g., declines in CBM66 by 30.1% and PL22 by 19.2%). Instead, these communities increasingly directed metabolic effort towards the intracellular processing of necromass, a process evidenced by the significant (
+ p
+  &lt; 0.05) rebounds in GH177 and CE4 abundance during the late‐successional Prim.6 stage. This functional reorientation directly governed the assembly of SOC molecular architecture by shifting the network from modular clusters (modularity: 0.93; density: 0.023) to highly integrated webs with an average degree of 12.81. Furthermore, the 10‐fold increase in available phosphorus acted as a stoichiometric switch that modulated the abundance of these core gene families and fundamentally drove the trajectory of microbially mediated SOC stabilization.
+ 
+ 
+ 
+ Our study reveals that during vegetation succession, core CAZyme families act as central metabolic hubs. By redirecting microbial carbon metabolism towards enhanced intracellular recycling pathways, amplified by soil phosphorus availability, this mechanism enhances molecular network complexity and extends the microbial carbon pump concept. Crucially, in the context of global environmental change, shifts in atmospheric nutrient deposition may alter exogenous nutrient supply, with potential consequences for the carbon sequestration capacity of high‐alpine soils. These results highlight that the metabolic sensitivity of microbially driven carbon sinks must be explicitly accounted for in future ecological conservation strategies for fragile alpine environments.
+ 
+ 
+ 
+ 
+ Read the free
+ Plain Language Summary
+ for this article on the Journal blog.
+</div></details>
+</div>
+<div class="card"><div class="title">Ammonia volatilisation from enhanced-efficiency nitrogen fertilisers in two contrasting Western Australian soils<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: M. Debnath, Z. Solaiman, K. Siddique, N. Bolan</div>
+<div class="meta-line">Venue: Soil Research</div>
+<div class="meta-line">Published: 2026-11-27</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/bec782cfb03afbf40b6fd0a6194118185894af39">Abs</a> · <a href="https://connectsci.au/sr/article-pdf/doi/10.1071/SR25255/1977280/sr25255.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ 
+ Ammonia (NH3) volatilisation can be a major pathway for nitrogen (N) loss from agricultural soils, reducing fertiliser use efficiency and threatening environmental sustainability.
+ 
+ 
+ 
+ This study assessed the effectiveness of enhanced-efficiency N fertilisers in mitigating NH3 volatilisation compared with urea fertiliser across two contrasting Western Australian soils.
+ 
+ 
+ 
+ An eight-week laboratory incubation was conducted using five N fertilisers, each replicated three times. Treatments included standard urea, an inhibitor-coated urea (NBPT and DMPP), and three urea-based fertilisers coated with vegetable oil, water, and organic matter (humic and fulvic acids) in various combinations. Soils were sourced from Kojonup (Tenosol) and Shenton Park (Podosol) in southwestern Western Australia, representing typical wheatbelt and sandy coastal soils, respectively.
+ 
+ 
+ 
+ Ammonia volatilisation was markedly higher in Shenton Park soil (58–62%) than in Kojonup soil (7–11%); the soils also differed substantially in clay content (3.0% vs 18.3%) and soil pH buffering capacity (1.88 vs 3.60 mmol kg−1 pH−1). The inhibitor-coated urea significantly reduced cumulative NH3 volatilisation by 36.3% relative to uncoated urea in Kojonup soil, whereas Shenton Park soil showed no significant reduction. Among the organic coatings, the formulation containing calcium carbonate and fulvic acid significantly reduced cumulative volatilisation by 13.0% relative to uncoated urea in Kojonup soil. In contrast, the other organic-coated formulations did not significantly differ from uncoated urea.
+ 
+ 
+ 
+ These findings highlight the soil-dependent effectiveness of enhanced-efficiency N fertilisers in mitigating NH3 volatilisation.
+ 
+ 
+ 
+ Further field research is warranted to confirm their long-term benefits across diverse crops and soil types.
+</div></details>
+</div>
+<div class="card"><div class="title">Land Use-Induced Changes in Physicochemical Properties of Soils<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: S. Thangarasu, Raji Swaroop, B. Rani, Kiran Karthik Raj, P. Gopinath</div>
+<div class="meta-line">Venue: Asian Journal of Soil Science and Plant Nutrition</div>
+<div class="meta-line">Published: 2026-11-27</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/d249c1698a60ae15f681714e7b06332a9e84c984">Abs</a> · <a href="https://doi.org/10.9734/ajsspn/2026/v12i4805">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Changes in land use are associated with variation in soil reaction, electrical conductivity and nutrient availability, but depth-resolved comparisons in the southern laterite region of Kerala remain limited. This study examined five land-use systems—banana, coconut, rubber, rice and uncultivated fallow—in agro-ecological unit 8 of Thiruvananthapuram district. In November 2025, soils were sampled at 50 sites per land-use system at depths of 0–15 and 15–30 cm. Soil pH and electrical conductivity (EC) were determined in a soil–water suspension, while available nitrogen (N), phosphorus (P) and potassium (K) were measured using the methods described in the study. Soil pH and EC varied among land uses and depths; rice soils had the highest reported pH (5.72) and EC (0.23 dS m⁻¹). Rubber soils recorded the highest reported available N (333.17 kg ha⁻¹). Banana soils showed the highest reported available P (50.01 kg ha⁻¹) and K (231.28 kg ha⁻¹). Uncultivated fallow soils generally had lower measured nutrient availability than cropped and plantation soils. Across the five systems, surface soils contained more available nutrients than subsurface soils, while pH and EC also tended to be higher in the surface layer. These findings demonstrate associations between current land-use systems, soil depth and measured fertility indicators. They support land-use-specific assessment of nutrient status in the southern laterite landscape, without establishing the causal contribution of individual management practices.</div></details>
+</div>
+<div class="card"><div class="title">Biochar Increases Acid-Hydrolyzable Nitrogen Accumulation Under Simulated Nitrate-Enriched Acid Rain by Reshaping Rare Soil Microbial Taxa<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Yuan-Hao Liu, Hang-Hang Zhang, Hai-Bo Hu, Shu-Shu Yao, Jia-Xuan Liu...</div>
+<div class="meta-line">Venue: Microorganisms</div>
+<div class="meta-line">Published: 2026-11-27</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/dfcd3b7b957f3387e7a49256f3b72ffea2bcd626">Abs</a> · <a href="https://doi.org/10.3390/microorganisms14122765">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Nitrate-enriched acid rain (NAR)-induced acidification and nitrogen (N) loss threaten the stability of acid-hydrolyzable nitrogen (AHN), a reactive soil organic N pool linked to forest N retention. Biochar (BC) can regulate AHN dynamics by modifying soil microbial communities under NAR stress. However, the underlying mechanisms by which BC regulates key microbial taxa to influence AHN accumulation remain largely unclear. Here, a simulated NAR field experiment in a Quercus acutissima plantation was established. Pyrochar (PC) and hydrochar (HC) derived from Q. acutissima leaf litter were applied to quantify their effects on soil AHN and the structures of abundant and rare microbial communities. Results indicated that PC and HC increased AHN content by 28.2% and 44.2%, respectively, under NAR stress. Moreover, PC significantly increased rare bacterial diversity by 23.8%, while PC and HC significantly enhanced rare fungal diversity by 29.4% and 32.1%, respectively, under NAR stress. PC and HC elevated the network robustness of rare bacteria to 0.687 and 0.699, respectively. Furthermore, rare microbial taxa explained 79.5% of the variation in AHN content. Network complexity and diversity of rare microbes were identified as the dominant predictors promoting AHN accumulation. These findings will provide an ecological basis for using biomass-derived amendments to protect soil ecosystem health under NAR stress.</div></details>
+</div>
+<div class="card"><div class="title">The effectiveness of mineral nutrition of Cichorium endivia L. at different levels of acidity of sod-podzolic medium loamy soil<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: A. Lavrishchev, T. Lavrishcheva</div>
+<div class="meta-line">Venue: Vegetable crops of Russia</div>
+<div class="meta-line">Published: 2026-11-27</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/105f2b08c0c61483f3af0fcacde29ab144d22dbf">Abs</a> · <a href="https://doi.org/10.18619/2072-9146-2026-5-126-135">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ Relevance
+ . Cichorium endivia L. is a valuable medicinal crop. Lettuce leaves contain protein, sugars, ascorbic acid and B vitamins, provitamin A, potassium, calcium and iron salts, as well as inulin and glucoside intibin, which have beneficial effects on digestion, metabolism, nervous and cardiovascular system activity. Due to the presence of inulin, endive is valuable in the diet of patients with diabetes mellitus. At the moment, there is little information in the literature about the effect of fertilizers and ameliorants on the growth and development of cyclor endive lettuce.
+ 
+ 
+ Materials and Methods
+ . The purpose of the research to study the effectiveness of the complex fertilizer APAVIVA NPK(S) 15:15:15(10) on Cichorium endivia L. grown on acidic sod-podzolic soil without liming and using dolomite flour. The object of the study was two varieties of
+ C. endivia
+ L. Green curled and Milady. The study of the effect of APAVIVA NPK(S) fertilizer 15:15:15(10) on plants
+ C. endivia
+ L. was carried out under controlled conditions of laboratory and vegetation experiment in a phytolaboratory.
+ 
+ 
+ Results
+ . Fertilization had a positive effect on the growth and development of endive and led to an increase in plant yields. However, increased mineral nutrition led to an accelerated transition to the generative phase of plant development, the formation of a flowering shoot and the outflow of nutrients from the leaves to the stem. This had a negative impact on the output of marketable products – lettuce leaves. Regular application of APAVIVA led to an increase in the metabolic and hydrolytic acidity of soils, which negatively affected plant growth and development.
+ 
+ 
+ Conclusion
+ . The application of the complex mineral fertilizer APAVIVA together with the liming of the soil with dolomite flour contributed to an increase in the yield of lettuce. Liming of soils with dolomite flour helped to neutralize the acidifying effect of APAVIVA, inhibit the accelerated transition to the generative phase of development and increase plant yields.
+</div></details>
+</div>
+<div class="card"><div class="title">Low-energy electrowinning recovery of high-purity copper from waste printed circuit boards for sustainable clean-energy supply<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Z. Karm, Raed R. Shwaish, Ghadeer Asaad Sabih, Yusr Abbas Abdul Wahid, Waleed K. Ahmed</div>
+<div class="meta-line">Venue: Clean Energy Science and Technology</div>
+<div class="meta-line">Published: 2026-11-27</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/db818a8713a36236917c2abf444e0d2dec32a4c5">Abs</a> · <a href="https://cest.usp-pl.com/index.php/cest/article/download/424/519">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Massive growth in consumer electronics has accelerated the generation of waste printed-circuit boards (WPCBs), creating an environmental hazard and a largely untapped secondary reservoir of critical metals. Conventional copper recovery relies on high-temperature smelting that consumes considerable fossil energy and releases toxic off-gases. This study presents an electrochemical route operating near-ambient conditions to reclaim copper efficiently from two WPCB streams, end-of-life laptop motherboards, and phone boards. X-ray fluorescence has identified copper as the primary metal in each feedstock, guiding a process sequence of mechanical disassembly and the combined effect of acidic leaching and low-voltage electrowinning. Mechanical disassembly yielded copper production of 244 g from the laptop PCB and 16.62 g from the mobile phone PCB. In the electrowinning process, we have used a graphite anode and a reusable copper cathode at 40 °C, 2 V, and 0.4 A. Dense metallic deposits formed within two hours, achieving 87.3 wt.% purity for laptop boards and 81.4 wt.% for phone boards. Extending the run to four hours reduced the copper concentration, forming a copper oxide (Cu₂O) layer (confirmed by XRD). This caused purity drops of 78.8% (laptops) and 74.1% (mobiles), but there was no lead, tin, or nickel co-deposition. Scanning electron microscopy and energy dispersive spectroscopy revealed coherent layers with 5–10 µm grain sizes. At the same time, X-ray diffraction confirmed the face-centered cubic Cu phase and the absence of oxide scalings. The recovered copper meets conductivity specifications for power-grid cabling, photovoltaic busbars, and wind turbine generators, demonstrating how targeted low energy electrowinning can transform e-waste into a strategic resource for the clean energy transition while sharply reducing both carbon footprint and hazardous waste generation.</div></details>
+</div>
+<div class="card"><div class="title">Nitrogen Application Rate Modulates Soil Ammonia Volatilization in Maize–Soybean Intercropping and Monoculture Systems<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Shen-Qiang Lv, X. Guan, Yue-Gui Chen, Shengchang Huai, Shen-Zhong Tian...</div>
+<div class="meta-line">Venue: Agronomy</div>
+<div class="meta-line">Published: 2026-11-27</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/bc175914c786ca4ae928a59be2ddae5906d6eb46">Abs</a> · <a href="https://doi.org/10.3390/agronomy16232403">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Ammonia (NH3) volatilization is a major pathway of gaseous nitrogen (N) loss from croplands, yet how N application rate modifies soil NH3 volatilization (SAV) in maize–soybean intercropping remains poorly understood. A three-year field experiment (2024–2026) in a calcareous soil on the North China Plain compared maize monoculture (MM), soybean monoculture (MS), and maize–soybean intercropping (IMS) under no N (NN), conventional N (ConN), and 20% reduced N (20%RN). SAV was monitored using a chamber-based portable ammonia detection system, alongside measurements of soil water content (SWC), temperature (ST), pH, and labile N pools; exploratory structural equation modeling (SEM) was used to evaluate statistical associations among variables in the 2024 dataset. A controlled-release compound fertilizer (N–P2O5–K2O = 28–10–12) was applied before sowing. ConN rates were 225 and 45 kg N ha−1 for maize and soybean, respectively, and 20%RN rates were 180 and 36 kg N ha−1; IMS received the sum of the corresponding monoculture rates. The intercropping effect on cumulative SAV depended on N rate: cumulative SAV in IMS was 13.3–16.8% higher than in MM under ConN but 3.1–10.6% lower under 20%RN, whereas MS consistently exhibited the lowest emissions. Season-mean pH did not differ significantly among cropping systems but was significantly affected by N application: values were significantly higher under NN (8.46) than under ConN (8.43), with 20%RN (8.44) being intermediate and not significantly different from either. IMS had larger nitrate, water-extractable organic N, and microbial biomass N pools than MM and maintained higher mid-season SWC. Across systems, NH4+-N showed the strongest direct statistical association with SAV (standardized path coefficients, 0.57–0.61). Path networks showed different descriptive patterns among systems; however, these observational SEM results indicate exploratory associations rather than providing independent evidence of causation. Overall, N rate modulated the direction and magnitude of the intercropping–SAV relationship. Whether IMS combined with moderate N reduction can jointly reduce emissions and maintain productivity remains a hypothesis requiring validation through crop yield and N-use-efficiency measurements.</div></details>
+</div>
+<div class="card"><div class="title">Monitoring Environmental Quality in Urban Gardens Using Moss Analyses of Heavy Metals and Pigments<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Elle Rajandu, M. Kulp, M. Kaasik, Aaro Videvik, Kadi Karmen Kaldma...</div>
+<div class="meta-line">Venue: Athens Journal of Sciences</div>
+<div class="meta-line">Published: 2026-11-27</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/5ffea79b6b925b3ef1d7a1abae02895f41409728">Abs</a> · <a href="https://doi.org/10.30958/ajs.13-4-1">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Urban gardening has become increasingly popular, raising concerns about the safety of food production in urban environments. As direct pollution measurements are often costly and time-consuming, this study evaluated the potential of the moss Syntrichia ruralis as a bioindicator of environmental pollution in Tallinn, Estonia. Concentrations of Zn, Cu, Ni, Cd, Pb, Hg, and photosynthetic pigments (chlorophyll a, chlorophyll b, and carotenoids) were measured in moss samples collected from 30 sites, including 22 community or educational gardens, in autumn 2019. Additional pigment measurements from eight sites in spring 2018 and soil heavy-metal data from eleven gardens were included. Long-term PM10 and NOx concentrations were estimated using emission inventories and dispersion modelling. Most heavy metals in moss showed weak relationships with PM10 concentrations, except for Cu, which was significantly positively correlated with air pollution indicators. Concentrations of Cu, Cd, Ni, and Pb were strongly intercorrelated, and higher soil concentrations of Hg, Cd, and Cu were associated with elevated Hg levels in moss. Pigment content showed weak and inconsistent relationships with heavy metals. Instead, light availability, substrate type, and season had the strongest influence on pigment concentrations. The results suggest that Cu and Hg are the most suitable moss-based indicators of environmental pollution, whereas moss pigment content is not a reliable indicator of pollution in urban gardens.
+Keywords: Bioindication, Syntrichia ruralis, bryophyte, PM10, nitrogen oxides</div></details>
+</div>
+<div class="card"><div class="title">Biochar Surface Modification: Impact of Soil Organic and Inorganic Components on Rhodamine B Sorption<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Dan-Ping Wu, Ji-Hong Dong, Tao Dong, Cheng-Hong Ao, Zhao-Feng Chang...</div>
+<div class="meta-line">Venue: Molecules</div>
+<div class="meta-line">Published: 2026-11-27</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/d5a295fdc6c5ebef2a9085ac880726835e213e29">Abs</a> · <a href="https://doi.org/10.3390/molecules31234361">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Biochar has emerged as a promising material for environmental remediation; its interactions with soil constituents may modify the surface properties of biochar particles through biochar–soil interfacial interactions, thereby altering their sorption behavior. This study investigated the sorption of rhodamine B (RhB) by biochar in soil and pure biochar, aiming to understand the impact of these interactions on organic sorption. Our findings reveal that RhB sorption on biochar was more closely related to the accessibility of its pore structure than to the abundance of surface oxygen-containing groups: water washing increased the specific surface area from 3.22 to 91.37 m2/g (BC350) and from 237.47 to 485.48 m2/g (BC700), and raised the uptake of WBC700 by ca. 30%, whereas that of WBC350 was essentially unchanged. When mixed with mineral-rich red soil, the sorption capacity of biochar for RhB fell below the value predicted by the additive model, consistent with a reduction in the accessible pore volume of the biochar following the accumulation of soil mineral particles at its surface and pore openings. In contrast to the observed pore blockage in red soil systems, biochar mixed with humus soil demonstrates comparable or enhanced sorption capacity for RhB relative to pure biochar. This phenomenon is attributed to the association of soil organic matter (SOM) with the biochar surface, whose oxygen-containing functional groups facilitate enhanced electrostatic interactions with RhB, thereby promoting sorption efficiency. These interactions between biochar and SOM or mineral particles can alter the sorption of organics on biochar in soil. The results of this study provide valuable insights into the application of biochar in soil pollution control, offering a theoretical foundation for future engineering applications.</div></details>
+</div>
+<div class="card"><div class="title">Soil microbial biodiversity as a bioindicator for restoration success in heavy metal-contaminated agricultural landscapes.<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: E. Purnomo, Mardiantono Mardiantono</div>
+<div class="meta-line">Venue: Environmental science and pollution research international</div>
+<div class="meta-line">Published: 2026-11-27</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/2fb9bcd5745bfb4acdace0dba23674d43e2828c2">Abs</a></div>
+</div>
+</div>
+<details style="margin-top:16px" class="detail"><summary>History</summary>
+<div class="history-list">
+
+</div>
+</details>
+<div class="footer">Generated by article_tracker</div>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  function apply(t){
+    if(t==='dark')root.setAttribute('data-theme','dark');
+    else if(t==='light')root.removeAttribute('data-theme');
+    else{
+      if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)
+        root.setAttribute('data-theme','dark');
+      else root.removeAttribute('data-theme');
+    }
+  }
+  var t=localStorage.getItem('theme')||'light';
+  if(!['light','dark','auto'].includes(t))t='light';
+  apply(t);
+  window.__toggleTheme=function(){
+    var cur=localStorage.getItem('theme')||'light';
+    if(cur==='light')cur='dark';
+    else if(cur==='dark')cur='auto';
+    else cur='light';
+    localStorage.setItem('theme',cur);apply(cur);
+    var el=document.getElementById('theme-label');
+    if(el)el.textContent=cur.toUpperCase();
+  };
+  window.__expandAll=function(open){
+    document.querySelectorAll('details').forEach(function(d){d.open=!!open});
+  };
+})();
+</script>
+</body>
+</html>
