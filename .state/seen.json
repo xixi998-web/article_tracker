@@ -27558,5 +27558,37 @@
   "arxiv:2612.02816v1": {
     "source": "arxiv",
     "title": "CuLaG-Net: An Ultra Fast, Physically Grounded Network for Joint Curb, Lane, and Ground Detection from LiDAR"
+  },
+  "doi:10.3390/su182312151": {
+    "source": "top_journal",
+    "title": "Application of an EDTA–Ammonia Solution System as an Alternative to Na2EDTA for Eluting a Lead-Contaminated Soil"
+  },
+  "doi:10.22146/veg.121012": {
+    "source": "top_journal",
+    "title": "Morphological Responses and Soil Nutrient Status of Ratoon Sugarcane (Saccharum officinarum L.) to Variations in NPK Dosage (Zn-Cu + Humic Acid)"
+  },
+  "doi:10.59256/indjcst.20260503133": {
+    "source": "top_journal",
+    "title": "Crop and Fertilizer Recommendation from Soil Data Using Machine Learning"
+  },
+  "doi:10.22146/veg.103235": {
+    "source": "top_journal",
+    "title": "Perubahan Sifat Kimia Tanah Gambut, Pertumbuhan, dan Hasil Pakcoy Pasca Aplikasi Kompos Tandan Kosong Kelapa Sawit"
+  },
+  "doi:10.3390/su182312165": {
+    "source": "top_journal",
+    "title": "Comparative Assessment of Topsoil Physicochemical Properties in Two Neighboring Watersheds in Northern Türkiye"
+  },
+  "doi:10.1007/s10457-026-01735-w": {
+    "source": "top_journal",
+    "title": "Performance and productivity of Ocimum species under an aonla-based agroforestry system in the submontane low hill zone of the North-Western Himalaya"
+  },
+  "doi:10.22146/veg.117668": {
+    "source": "top_journal",
+    "title": "The Effect of Biochike+ on Nutrient Availability and Sweet Corn Production in Peat Soil"
+  },
+  "doi:10.51699/cajmns.v8i1.3518": {
+    "source": "top_journal",
+    "title": "Evaluation of Heavy Metal Deposition in Some Indigenous Vegetables Irrigated with Sewage Water in Kirkuk City"
   }
 }
