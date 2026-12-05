@@ -27438,5 +27438,125 @@
   "arxiv:2612.02959v1": {
     "source": "arxiv",
     "title": "MCSP: Incorporating multi-view coherence and shape priors in diffusion models for tooth generation"
+  },
+  "arxiv:2611.38785": {
+    "source": "top_journal",
+    "title": "Rethinking 3DGS for Degraded Inputs in the Era of Foundation Models"
+  },
+  "arxiv:2612.01678v2": {
+    "source": "arxiv",
+    "title": "LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation"
+  },
+  "arxiv:2612.01342v2": {
+    "source": "arxiv",
+    "title": "GSWAM: A Unified Gaussian World Action Model for Robotic Manipulation"
+  },
+  "arxiv:2611.41729v3": {
+    "source": "arxiv",
+    "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering"
+  },
+  "arxiv:2612.05727v1": {
+    "source": "arxiv",
+    "title": "A2O: Asset-to-Occupancy for Vision-Only Semantic 3D Occupancy Auto-Labeling"
+  },
+  "arxiv:2612.05465v1": {
+    "source": "arxiv",
+    "title": "MDGS: Leveraging Temporal Consistency through Motion Dictionary Learning for Dynamic Gaussian Splatting"
+  },
+  "arxiv:2612.04350v1": {
+    "source": "arxiv",
+    "title": "ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait"
+  },
+  "arxiv:2612.03881v1": {
+    "source": "arxiv",
+    "title": "WildFlow: Monocular Dynamic SLAM via Online Flow Residual Learning"
+  },
+  "arxiv:2612.03675v1": {
+    "source": "arxiv",
+    "title": "STAR: Seeing Through Any Rig for Camera-to-LiDAR Rectification"
+  },
+  "arxiv:2612.02961v1": {
+    "source": "arxiv",
+    "title": "ExRaGS: Explaining Radar Observations with Gaussian Splatting for Scene Reconstruction and Synthesis"
+  },
+  "arxiv:2611.41905v1": {
+    "source": "arxiv",
+    "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction"
+  },
+  "arxiv:2612.06201v1": {
+    "source": "arxiv",
+    "title": "RealRecon: Learning 3D Reconstruction on Real-World Data"
+  },
+  "arxiv:2612.05911v1": {
+    "source": "arxiv",
+    "title": "SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos"
+  },
+  "arxiv:2612.05501v1": {
+    "source": "arxiv",
+    "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine"
+  },
+  "arxiv:2612.05378v1": {
+    "source": "arxiv",
+    "title": "A Map-Aware Hybrid Backtracking Strategy for Random-Tree-Based Robotic Exploration"
+  },
+  "arxiv:2612.05243v1": {
+    "source": "arxiv",
+    "title": "StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting"
+  },
+  "arxiv:2612.05240v1": {
+    "source": "arxiv",
+    "title": "Trustworthy and Efficient Map-Free LiDAR Localization via Scan-Pose Alignment and Flow-Matching"
+  },
+  "arxiv:2612.04905v1": {
+    "source": "arxiv",
+    "title": "GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos"
+  },
+  "arxiv:2612.04706v1": {
+    "source": "arxiv",
+    "title": "Memory Matters: A Diagnostic Memory Benchmark for Online 3D Reconstruction"
+  },
+  "arxiv:2612.04698v1": {
+    "source": "arxiv",
+    "title": "BuildScale: Sense, Infer, Propagate - A Multimodal Framework for Large-Scale Building Attribute Mapping"
+  },
+  "arxiv:2612.04672v1": {
+    "source": "arxiv",
+    "title": "Look or Wait: Dispersion-Gated Sensor Acquisition for Driving Vision-Language-Action Models"
+  },
+  "arxiv:2612.04619v1": {
+    "source": "arxiv",
+    "title": "Automated 3D Damage Mapping of Historical Covered Timber Bridges Using Multi-View UAV Imagery"
+  },
+  "arxiv:2612.04361v1": {
+    "source": "arxiv",
+    "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying"
+  },
+  "arxiv:2612.04356v1": {
+    "source": "arxiv",
+    "title": "LoP3R: Long Sequence Panoramic 3D Reconstruction"
+  },
+  "arxiv:2612.03718v1": {
+    "source": "arxiv",
+    "title": "TRACE: Towards Scalable Tray-Level Insect Digitisation"
+  },
+  "arxiv:2612.03496v1": {
+    "source": "arxiv",
+    "title": "EPGS-World: Contactable Physical Gaussian Worlds for Real-Time Simulation of Robot Interaction with Elastoplastic Environments"
+  },
+  "arxiv:2612.03433v1": {
+    "source": "arxiv",
+    "title": "SplatAtlas: A Reusable State-Level Benchmark for Gaussian Splatting"
+  },
+  "arxiv:2612.03230v1": {
+    "source": "arxiv",
+    "title": "STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification"
+  },
+  "arxiv:2612.03161v1": {
+    "source": "arxiv",
+    "title": "Forecasting ROI-Local Sparse 3D Geometry with Rigid Annotation Proxies"
+  },
+  "arxiv:2612.02816v1": {
+    "source": "arxiv",
+    "title": "CuLaG-Net: An Ultra Fast, Physically Grounded Network for Joint Curb, Lane, and Ground Detection from LiDAR"
   }
 }
