@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Tracker</title>
+<style>:root{--acc:#16a34a}</style>
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--text:#0f172a;--muted:#667085;--border:#e5e7eb;--acc:#2563eb}
+:root[data-theme="dark"]{--bg:#0b0f17;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--border:#1f2937;--acc:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6}
+.container{max-width:900px;margin:0 auto;padding:18px}
+.header{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:8px 0 16px;flex-wrap:wrap}
+h1{font-size:22px;margin:0}
+.badge{font-size:12px;color:#111827;background:var(--acc);padding:2px 8px;border-radius:999px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.title{font-weight:700;margin:0 0 6px 0;font-size:18px}
+.meta-line{color:var(--muted);font-size:13px;margin:2px 0}
+.links a{color:var(--acc);text-decoration:none;margin-right:12px}
+.links a:hover{text-decoration:underline}
+.detail{margin-top:10px;background:rgba(2,6,23,.03);border:1px solid var(--border);border-radius:10px;padding:8px 10px}
+summary{cursor:pointer;color:var(--acc)}
+.mono{white-space:pre-wrap;background:rgba(2,6,23,.03);border:1px solid var(--border);padding:10px;border-radius:10px}
+.tier-badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px}
+.tier-core{background:#dbeafe;color:#1d4ed8}
+.tier-proxy{background:#fef3c7;color:#92400e}
+.tier-eco{background:#d1fae5;color:#065f46}
+.tier-noise{background:#f3f4f6;color:#6b7280}
+[data-theme="dark"] .tier-core{background:#1e3a5f;color:#93c5fd}
+[data-theme="dark"] .tier-proxy{background:#422006;color:#fbbf24}
+[data-theme="dark"] .tier-eco{background:#064e3b;color:#6ee7b7}
+[data-theme="dark"] .tier-noise{background:#374151;color:#9ca3af}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--border);background:var(--card);padding:6px 10px;border-radius:10px;cursor:pointer;color:var(--text)}
+.btn:hover{border-color:var(--acc)}
+.hr{height:1px;background:var(--border);margin:14px 0}
+.history-list a{display:block;color:var(--acc);text-decoration:none;margin:4px 0}
+.history-list a:hover{text-decoration:underline}
+.footer{color:var(--muted);font-size:13px;margin:20px 0 10px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>Paper Tracker</h1>
+<div style="display:flex;gap:10px;align-items:center">
+
+<div class="controls">
+  <button class="btn" onclick="__toggleTheme()">Theme: <span id="theme-label" style="margin-left:6px">AUTO</span></button>
+  <button class="btn" onclick="__expandAll(true)">Expand All</button>
+  <button class="btn" onclick="__expandAll(false)">Collapse All</button>
+</div>
+<span class="badge">2026-12-05 08:51 · Core 6 · Proxy 0 · Eco 2</span>
+</div>
+</div>
+<div class="hr"></div>
+<div class="row">
+<div class="card"><div class="title">Application of an EDTA–Ammonia Solution System as an Alternative to Na2EDTA for Eluting a Lead-Contaminated Soil<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">12</span></div>
+<div class="meta-line">Authors: Xiao-Xia Zhang, Quan-Ying Wang, Xin-Yi Hu, Xi Wu, Zu-Ming Ni</div>
+<div class="meta-line">Venue: Sustainability</div>
+<div class="meta-line">Published: 2026-11-28</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/adc5124996befd1d5422a24d69a25e0292bd0b2b">Abs</a> · <a href="https://doi.org/10.3390/su182312151">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Ethylenediaminetetraacetic acid disodium salt (Na2EDTA) is an effective soil-washing agent used for the removal of heavy metals from contaminated soils. However, its use leads to an increase in sodium salt in the soil and eluent, and this, coupled with its high acidity, can cause soil salinization and acidification. Batch-eluting experiments were conducted in this study to evaluate the effectiveness of an EDTA–ammonia composite eluent to remove lead (Pb) from contaminated soil. The results showed that the removal rate of Pb by the EDTA–ammonia (99.9%) system is slightly higher than that of Na2EDTA (97.7%). In addition, there was much less soluble sodium in the soil (12.16 mg·kg−1) and eluent (0.03 g·L−1) after elution by EDTA–ammonia than by Na2EDTA (352.24 mg·kg−1 and 1.44 g·L−1, respectively). Soil pH increased from 7.20 to 8.29 before and after elution. In the early washing period (0.5~3.5 h), the simplified Elovich equation provided the best empirical description of the Pb kinetic behaviour. Finally, EDTA–ammonia showed low removal efficiency for cadmium (Cd), chromium (Cr), copper (Cu), and zinc (Zn), which indicated that EDTA–ammonia preferentially elutes Pb over other metals. The greater the electronegativity of heavy metals and the deprotonation of EDTA, the higher the removal rate of heavy metals. Therefore, EDTA–ammonia provides a low-sodium reagent formula for extracting lead from the tested soil. Replacing Na2EDTA with EDTA–ammonia eluent can reduce the sodium/salt load returned to soil and wastewater and avoid soil acidification and salinization. These attributes make EDTA–ammonia a lower-impact option for the sustainable remediation and reuse of contaminated land.</div></details>
+</div>
+<div class="card"><div class="title">Morphological Responses and Soil Nutrient Status of Ratoon Sugarcane (Saccharum officinarum L.) to Variations in NPK Dosage (Zn-Cu + Humic Acid)<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">6</span></div>
+<div class="meta-line">Authors: Fachrul Egar, Sutan Tarmizi Lubis, Anis Nur Afifah</div>
+<div class="meta-line">Venue: Vegetalika</div>
+<div class="meta-line">Published: 2026-11-28</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/a13496517ca415f9ddf24e1eb510f435105e02bf">Abs</a> · <a href="https://journal.ugm.ac.id/jbp/article/download/121012/46085">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Ratoon sugarcane productivity may decline with successive harvest cycles because of soil fertility depletion and reduced nutrient availability. This study aimed to evaluate the morphological responses and soil nutrient status of ratoon sugarcane (Saccharum officinarum L.) under three NPK application rates supplemented with fixed doses of Zn–Cu and humic acid. A randomized complete block design comprised three treatments and four blocks. Observed variables included stem height, stem diameter, internode number, leaf number, tiller number, population per 10 m, leaf area, and soil pH, organic C, total N, cation exchange capacity (CEC), and available P, K, Cu, and Zn. Data were subjected to analysis of variance, followed by Duncan’s multiple range test at the 5% level where appropriate, and Pearson correlation analysis. According to the reported treatment means, P1 had the greatest leaf number (7.62), leaf area (600.11), and available K (56.90 mg kg⁻¹), whereas P2 had the greatest available P (70.61 mg kg⁻¹). Pearson correlations were reported between stem diameter and tiller number (r = 0.839), organic C and available Zn (r = 0.802), and stem height and leaf number (r = 0.725). These findings describe treatment-associated differences in selected traits and soil nutrients; they do not isolate the effects of Zn–Cu or humic acid because both inputs were applied at the same rate in all treatments.</div></details>
+</div>
+<div class="card"><div class="title">Crop and Fertilizer Recommendation from Soil Data Using Machine Learning<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Naik R. Prasanna Kumar, G. S. Chethan Kumar, A. Swarnalatha, K. P. Preethi, B. Meghana</div>
+<div class="meta-line">Venue: Indian Journal of Computer Science and Technology</div>
+<div class="meta-line">Published: 2026-11-28</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/eccb97d0394b023ad6fa50a315aff2ee49deb795">Abs</a> · <a href="https://www.indjcst.com/archiver/archives/crop_and_fertilizer_recommendation_from_soil_data_using_machine_learning.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Agriculture is essential to maintaining rural economies and guaranteeing food security, but old farming methods frequently rely on conventional wisdom and homogenous fertilizer schedules rather than scientific soil analysis. Selecting unsuitable crops or applying imbalanced chemical fertilizers leads to reduced crop yields, nutrient depletion, soil degradation, and unnecessary financial expenditure for farmers. To enable data-driven precision agriculture, this paper presents an automated Machine learning (ML) is used by the Crop and Nourishment Recommendation System to examine soil and conservation features. The suggested framework evaluates essential soil macronutrients—Nitrogen (N), Phosphorus (P), and Potassium (K)—along with soil pH, soil type, temperature, humidity, and rainfall to provide dual decision support: foreseeing the most fit crop for agriculture and recommending the optimal fertilizer type for balanced soil nutrition. Agricultural datasets undergo systematic preprocessing, including missing-value handling, label encoding of categorical soil and crop attributes, and feature normalization. Supervised ML classification models, with Random Forest serving as the core ensemble classifier, are trained to capture non-linear relationships among soil parameters and agronomic targets, and appraised by exactness, precision, recall, and F1-score. Integrated into an accessible web-based interface, the system allows farmers and agricultural advisors to input soil test metrics and obtain immediate, reliable crop and nourishment recommendations to enhance productivity and preserve long-term soil health.</div></details>
+</div>
+<div class="card"><div class="title">Perubahan Sifat Kimia Tanah Gambut, Pertumbuhan, dan Hasil Pakcoy Pasca Aplikasi Kompos Tandan Kosong Kelapa Sawit<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: R. Wahdah, M. Noor, R. Saputra, Nida Lutfina</div>
+<div class="meta-line">Venue: Vegetalika</div>
+<div class="meta-line">Published: 2026-11-28</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/3e18344c4854c524ef9d74452ea63fb64bbeeea4">Abs</a> · <a href="https://journal.ugm.ac.id/jbp/article/download/103235/46082">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Oil palm processing generates substantial quantities of empty fruit bunches (EFB), which can be used as organic soil amendments. This study evaluated changes in peat soil chemical properties and the growth and yield of pakcoy (Brassica rapa L.) following the application of compost derived from EFB that had undergone approximately eight years of natural decomposition. The experiment was conducted using a randomized complete block design with six EFB compost application rates (0, 10, 20, 30, 40, and 50 t ha⁻¹) and three replications. The compost was incorporated into the peat soil and incubated for 14 days before transplanting. Soil chemical properties were evaluated descriptively, whereas plant growth and yield data were analyzed using analysis of variance followed by a least significant difference (LSD) test. The initial peat soil pH was 3.5, compared with values ranging from 6.0 to 6.8 after treatment. Available P₂O₅ and nitrate nitrogen (N-NO₃) concentrations were higher after treatment; however, the effects of EFB compost could not be distinguished from those of dolomite applied during medium preparation. The 50 t ha⁻¹ treatment resulted in the greatest pakcoy plant height (20.5 cm) and fresh weight (51.3 g) at harvest. These findings suggest that naturally decomposed EFB compost has potential as an organic soil amendment for pakcoy cultivation in peat soil, although further research is needed to determine its independent effects on soil chemical properties.</div></details>
+</div>
+<div class="card"><div class="title">Comparative Assessment of Topsoil Physicochemical Properties in Two Neighboring Watersheds in Northern Türkiye<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Senem Güneş Şen, M. Aydın</div>
+<div class="meta-line">Venue: Sustainability</div>
+<div class="meta-line">Published: 2026-11-28</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/d82c3ba68519d3471e69dbb73f8748642cd2a302">Abs</a> · <a href="https://doi.org/10.3390/su182312165">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Understanding soil-property variability is important for watershed monitoring. This study compared 60 topsoil samples from the Taşçılar and Yumurtacılar watersheds in Kastamonu, Türkiye, which differ in their land-cover compositions. Soil pH, electrical conductivity (EC), organic matter (SOM), and texture were evaluated using univariate tests, correlation analysis, principal component analysis (PCA), and linear discriminant analysis (LDA). Spatial dependence, compositional sensitivity, and classification performance were assessed using Moran’s I, spatial generalized least-squares models, log-ratio-transformed PCA and LDA, and spatially blocked cross-validation. Taşçılar had higher SOM (4.5%) and clay (22.2%), whereas Yumurtacılar had higher sand (71.1%), pH (7.21), and EC (149.2 µS cm−1). The main watershed-level differences remained statistically significant after accounting for within-watershed spatial correlation. The first two PCA components explained 65.2% of variance; compositional transformation yielded 57.4%. Full-model LDA achieved 78.3% leave-one-out and 73.9% mean spatially blocked accuracy, exceeding the best selected one- or two-predictor model by 8.3 and 6.7 percentage points, respectively. The ilr-transformed LDA retained 78.3% leave-one-out accuracy and achieved 71.7% mean spatially blocked accuracy. These findings characterize topsoil physicochemical differences between the sampled watersheds and demonstrate the sensitivity of multivariate discrimination to predictor selection, soil texture representation, and spatial validation. However, the observed differences cannot be attributed specifically to land-cover composition because other watershed-level environmental factors were not independently controlled. The results provide baseline information for future soil monitoring rather than direct evidence of land-cover effects or soil-management outcomes.</div></details>
+</div>
+<div class="card"><div class="title">Performance and productivity of Ocimum species under an aonla-based agroforestry system in the submontane low hill zone of the North-Western Himalaya<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Saakshi, Vipan Guleria, Renu Kapoor, Sahil Chauhan, Prashant Rana...</div>
+<div class="meta-line">Venue: Agroforestry Systems</div>
+<div class="meta-line">Published: 2026-11-28</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/b8c1c3dcaef30eb5503f514790c45b107e6a0a0f">Abs</a> · <a href="https://www.researchsquare.com/article/rs-10729440/latest.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">The present investigation, entitled “Performance and Productivity of Ocimum species under an Aonla-based Agroforestry System in the Submontane low hill zone of the North-Western Himalaya” was carried out from 2024 to 2025 under subtropical conditions at the Regional Horticultural Research and Training Station, Jachh, Kangra, Himachal Pradesh. The study evaluated the effects of different nutrient sources (NPK, farmyard manure (FYM), and vermicompost) on the crop response (growth, biological yield, and essential oil yield) and soil physico-chemical properties of three Ocimum species under an Aonla-based agroforestry system. The trial was arranged in a Randomized Block Design (RBD) featuring twelve distinct treatment combinations comprising three Ocimum species (Ram Tulsi (Ocimum tenuiflorum L.) (green morphotype), Shyam Tulsi (Ocimum tenuiflorum L.) (purple morphotype), Bhabri Tulsi (Ocimum basilicum L.) and four nutrient treatments, replicated thrice. Vermicompost application (10 t ha−1) significantly enhanced growth and yield over the control. Ocimum basilicum (Bhabri tulsi) recorded the highest plant height (89.93 cm), number of leaves (700.43 plant−1), and biological yield (16 q ha−1), while (Shyam tulsi) exhibited the highest chlorophyll content at 60 and 90 days after transplanting. The maximum essential oil yield (9.06 kg ha−1) was obtained from (Ram tulsi). Soil pH, and electrical conductivity remained unaffected, whereas organic carbon and available nitrogen, phosphorus, and potassium increased significantly. The highest available nitrogen (347.46 kg ha⁻1) was recorded under Aonla + NPK + Ram Tulsi, available phosphorus (35.34 kg ha⁻1) under Aonla + vermicompost + Shyam Tulsi, and available potassium (259.52 kg ha⁻1) under Aonla + vermicompost + Ram Tulsi. Vermicompost + Ram tulsi yielded the highest gross return (₹261,000 ha−1) and net return (₹183,713 ha−1), while FYM + Ram tulsi achieved the maximum benefit–cost ratio (3.92). Overall, Ram Tulsi with vermicompost is recommended for maximizing productivity, essential-oil yield and soil fertility under Aonla-based agroforestry systems in subtropical Himalayan conditions.</div></details>
+</div>
+<div class="card"><div class="title">The Effect of Biochike+ on Nutrient Availability and Sweet Corn Production in Peat Soil<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Urai Yulies Indrawati, D. Kurniati, W. Warsidah</div>
+<div class="meta-line">Venue: Vegetalika</div>
+<div class="meta-line">Published: 2026-11-28</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/6c1bd2ba87bad97e6589db135f225e2b98bb46ec">Abs</a> · <a href="https://journal.ugm.ac.id/jbp/article/download/117668/46103">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Peatlands in West Kalimantan are marginal lands characterized by low pH, limited nutrients, and high organic matter, which restrict crop productivity. Biochike+, a fertilizer combining empty oil palm bunch biochar, chicken manure, and coated urea, was developed to address these constraints. Previous trials on 3–9-month-old oil palm seedlings showed that B1 (25% empty bunch biochar, 75% chicken manure biochar, and 100% coated urea) produced the greatest plant height, leaf number, and stem diameter, increasing plant height by 213%, leaf number by 36%, soil nitrogen by 49.7%, phosphorus by 16.12%, and potassium by 35.04% relative to the control. Biochike+ received simple patent No. IDS000009294 and may improve soil fertility, structure, water retention, acidity, fertilizer efficiency, greenhouse gas mitigation, and crop yields. This study was conducted from August to October 2025 using polybags in the Faculty of Agriculture, Untan Greenhouse. A factorial completely randomized design evaluated two factors: Biochike+ dosage (0%, 25%, 50%, and 75% of the recommended rate) and Mutiara NPK fertilizer (16-16-16) dosage (25%, 50%, 75%, and 100%). Data were analyzed using analysis of variance (ANOVA), followed by Duncan’s Multiple Range Test (DMRT) at 5% when significant differences occurred. Observations included chicken manure chemical characteristics after one month of incubation, biochar morphology and pore size, soil available N, P, and K after incubation, plant height through maximum vegetative growth, and sweet corn yield. Results showed that B3N2 (75% Biochike+ and 50% NPK) performed best compared with the control, increasing soil organic carbon by 40.51%, total nitrogen by 57.55%, available potassium by 88.8%, plant height by 50%, and cob weight by 80%.</div></details>
+</div>
+<div class="card"><div class="title">Evaluation of Heavy Metal Deposition in Some Indigenous Vegetables Irrigated with Sewage Water in Kirkuk City<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Najlaa Abd Alsalam Ahmed</div>
+<div class="meta-line">Venue: Central Asian Journal of Medical and Natural Science</div>
+<div class="meta-line">Published: 2026-11-28</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/fcbf93cbc546ccf265e21f5640c8a0c3fe8aeb77">Abs</a> · <a href="https://cajmns.casjournal.org/index.php/CAJMNS/article/download/3518/3381">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Untreated sewage contaminating crops under irrigation poses health and environmental risks. The study used flame atomic absorption spectrophotometer to evaluate the concentrations of four hazardous heavy metals—nickel, cadmium, lead, and chromium—in 20 plant samples and five soil samples, with a focus on four important green vegetables: parsley, cress, celery, and chard. A laboratory study of the soil samples revealed severe contamination that exceeded international standards in kirkuk city. Cadmium , chromium , Lead and Nickle levels in the soil were determined to be (103.05 mg/kg), (122.67 mg/kg),(152.9 mg/kg) and (23.5 g/kg) respectively. In terms of crops, the results showed that different vegetable kinds had significantly different degrees of pollution. Parsley had the greatest level of lead contamination, with a tremendous amount of (126.5 mg/kg). Cadmium levels in celery (84.65 mg/kg), parsley, and chard exceeded safe thresholds. With chromium levels of (58.65 mg/kg), cress topped the list, all of which significantly above the permissible limit. On the other hand, nickel was the only metal whose levels in all vegetables remained within globally permitted limits. According to the Health Risk Index, children had dangerously high levels of cadmium (664), and both adults and children had values for nickel, cadmium, and lead that were higher than the recommended limit. These findings show that children are the most vulnerable group to the health risks associated with eating these vegetables. The research recommends taking regulatory action to restrict irrigation using untreated sewage water in order to ensure food safety in kirkuk city.</div></details>
+</div>
+</div>
+<details style="margin-top:16px" class="detail"><summary>History</summary>
+<div class="history-list">
+
+</div>
+</details>
+<div class="footer">Generated by article_tracker</div>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  function apply(t){
+    if(t==='dark')root.setAttribute('data-theme','dark');
+    else if(t==='light')root.removeAttribute('data-theme');
+    else{
+      if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)
+        root.setAttribute('data-theme','dark');
+      else root.removeAttribute('data-theme');
+    }
+  }
+  var t=localStorage.getItem('theme')||'light';
+  if(!['light','dark','auto'].includes(t))t='light';
+  apply(t);
+  window.__toggleTheme=function(){
+    var cur=localStorage.getItem('theme')||'light';
+    if(cur==='light')cur='dark';
+    else if(cur==='dark')cur='auto';
+    else cur='light';
+    localStorage.setItem('theme',cur);apply(cur);
+    var el=document.getElementById('theme-label');
+    if(el)el.textContent=cur.toUpperCase();
+  };
+  window.__expandAll=function(open){
+    document.querySelectorAll('details').forEach(function(d){d.open=!!open});
+  };
+})();
+</script>
+</body>
+</html>
