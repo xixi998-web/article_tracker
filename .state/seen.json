@@ -27590,5 +27590,101 @@
   "doi:10.51699/cajmns.v8i1.3518": {
     "source": "top_journal",
     "title": "Evaluation of Heavy Metal Deposition in Some Indigenous Vegetables Irrigated with Sewage Water in Kirkuk City"
+  },
+  "arxiv:2612.02742v1": {
+    "source": "arxiv",
+    "title": "Towards Self-Supervised, Generalizable and Decomposable 4D Driving Scene Reconstruction"
+  },
+  "arxiv:2612.02599v1": {
+    "source": "arxiv",
+    "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments"
+  },
+  "arxiv:2612.01965v1": {
+    "source": "arxiv",
+    "title": "Boxes or Features? Heterogeneous Collaborative Perception with a Partner That Trains Only on Its Own Data"
+  },
+  "arxiv:2612.01853v1": {
+    "source": "arxiv",
+    "title": "Metrically Biased, Visually Consistent: The Error Structure of Depth-Lifted Dynamic Points in Monocular-Inertial SLAM"
+  },
+  "arxiv:2612.01686v1": {
+    "source": "arxiv",
+    "title": "One 4RROW, Every Target: Unified 4D Reconstruction and Recognition"
+  },
+  "arxiv:2612.01612v1": {
+    "source": "arxiv",
+    "title": "Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs"
+  },
+  "arxiv:2612.01506v1": {
+    "source": "arxiv",
+    "title": "Invariant EKF Based Active SLAM for 3D Exploration with Frontier-Guided Uncertainty-Aware Action Selection"
+  },
+  "arxiv:2612.01444v1": {
+    "source": "arxiv",
+    "title": "GyroSplat: Direct and Differentiable Linear Representations of Plasma Turbulence"
+  },
+  "arxiv:2612.01397v1": {
+    "source": "arxiv",
+    "title": "SOLE Searching: Simulated Foot Drops for Perceptive Humanoid Locomotion"
+  },
+  "arxiv:2612.01388v1": {
+    "source": "arxiv",
+    "title": "Segmentation and quantification of surface defects in 3D reconstructions for damage assessment and inspection"
+  },
+  "arxiv:2612.00823v1": {
+    "source": "arxiv",
+    "title": "Rev3R: The Geometry of Native Corrections in Frozen Feed-forward 3D Models"
+  },
+  "arxiv:2612.00762v1": {
+    "source": "arxiv",
+    "title": "TweenGS: Supervising 4D Gaussians Between Captured Frames"
+  },
+  "arxiv:2612.00754v1": {
+    "source": "arxiv",
+    "title": "WorldClave: Extending Enclave Boundaries to Devices for Trusted Robotic Workloads"
+  },
+  "arxiv:2611.41893v1": {
+    "source": "arxiv",
+    "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows"
+  },
+  "arxiv:2611.41722v1": {
+    "source": "arxiv",
+    "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References"
+  },
+  "arxiv:2611.41415v1": {
+    "source": "arxiv",
+    "title": "StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory"
+  },
+  "arxiv:2611.41363v1": {
+    "source": "arxiv",
+    "title": "LP-LIL: Tightly-Coupled LiDAR-Inertial Localization on Prior Maps with Landmark-Pair Global Relocalization"
+  },
+  "arxiv:2611.41353v1": {
+    "source": "arxiv",
+    "title": "Foresight: Post-hoc Predictive Uncertainty for Dynamic Gaussian Splatting at Novel Views and Times"
+  },
+  "arxiv:2611.41137v1": {
+    "source": "arxiv",
+    "title": "VGGT-Long++: Optimize Scale, Align Geometry, and Adapt Online for Globally Consistent Long-Sequence 3D Reconstruction"
+  },
+  "arxiv:2612.06279v1": {
+    "source": "arxiv",
+    "title": "HeSIV: Heterogeneous System Identification from Videos"
+  },
+  "arxiv:2611.39262": {
+    "source": "top_journal",
+    "title": "From Pair to Scene: Free-View Infrared-Visible Fusion from Misaligned RGB-IR Observations"
+  },
+  "arxiv:2611.39478": {
+    "source": "top_journal",
+    "title": "FoundationCov: Making Geometric Foundation Models Probabilistic with Predictive Covariances"
+  },
+  "arxiv:2611.39279": {
+    "source": "top_journal",
+    "title": "EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation"
+  },
+  "doi:10.26437/bh1ept13": {
+    "source": "top_journal",
+    "title": "Transformer-Based Image Enhancement and Restoration under Low-Light and Noisy Conditions"
   }
 }
