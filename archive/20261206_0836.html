@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Tracker</title>
+<style>:root{--acc:#16a34a}</style>
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--text:#0f172a;--muted:#667085;--border:#e5e7eb;--acc:#2563eb}
+:root[data-theme="dark"]{--bg:#0b0f17;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--border:#1f2937;--acc:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6}
+.container{max-width:900px;margin:0 auto;padding:18px}
+.header{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:8px 0 16px;flex-wrap:wrap}
+h1{font-size:22px;margin:0}
+.badge{font-size:12px;color:#111827;background:var(--acc);padding:2px 8px;border-radius:999px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.title{font-weight:700;margin:0 0 6px 0;font-size:18px}
+.meta-line{color:var(--muted);font-size:13px;margin:2px 0}
+.links a{color:var(--acc);text-decoration:none;margin-right:12px}
+.links a:hover{text-decoration:underline}
+.detail{margin-top:10px;background:rgba(2,6,23,.03);border:1px solid var(--border);border-radius:10px;padding:8px 10px}
+summary{cursor:pointer;color:var(--acc)}
+.mono{white-space:pre-wrap;background:rgba(2,6,23,.03);border:1px solid var(--border);padding:10px;border-radius:10px}
+.tier-badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px}
+.tier-core{background:#dbeafe;color:#1d4ed8}
+.tier-proxy{background:#fef3c7;color:#92400e}
+.tier-eco{background:#d1fae5;color:#065f46}
+.tier-noise{background:#f3f4f6;color:#6b7280}
+[data-theme="dark"] .tier-core{background:#1e3a5f;color:#93c5fd}
+[data-theme="dark"] .tier-proxy{background:#422006;color:#fbbf24}
+[data-theme="dark"] .tier-eco{background:#064e3b;color:#6ee7b7}
+[data-theme="dark"] .tier-noise{background:#374151;color:#9ca3af}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--border);background:var(--card);padding:6px 10px;border-radius:10px;cursor:pointer;color:var(--text)}
+.btn:hover{border-color:var(--acc)}
+.hr{height:1px;background:var(--border);margin:14px 0}
+.history-list a{display:block;color:var(--acc);text-decoration:none;margin:4px 0}
+.history-list a:hover{text-decoration:underline}
+.footer{color:var(--muted);font-size:13px;margin:20px 0 10px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>Paper Tracker</h1>
+<div style="display:flex;gap:10px;align-items:center">
+
+<div class="controls">
+  <button class="btn" onclick="__toggleTheme()">Theme: <span id="theme-label" style="margin-left:6px">AUTO</span></button>
+  <button class="btn" onclick="__expandAll(true)">Expand All</button>
+  <button class="btn" onclick="__expandAll(false)">Collapse All</button>
+</div>
+<span class="badge">2026-12-06 08:36 · Core 4 · Proxy 1 · Eco 0</span>
+</div>
+</div>
+<div class="hr"></div>
+<div class="row">
+<div class="card"><div class="title">Toward urban dark earths: Biochar-compost improves soil chemistry and reshapes dispersal and selection in community assembly<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">7</span></div>
+<div class="meta-line">Authors: Nicholas Medina, Seneca Lee, Naim Edwards</div>
+<div class="meta-line">Venue: bioRxiv</div>
+<div class="meta-line">Published: 2026-11-29</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/5380b514a0975b61b7c9c8f1a84e7a929d6056d4">Abs</a> · <a href="https://doi.org/10.64898/2026.11.26.769284">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Urban soils revitalized for agriculture invoke various management strategies from compost to potentially dark earth-inspired biochar. However, few studies analyze how biochar components holistically shape urban soil physical, chemical, and biological properties, including microbial community asssembly and potential functional groups. This study tested how compost co-application, biochar particle size, and application rate affect urban soil chemistry and ecological communities in Detroit, USA over two seasons. Results show that, 1) biochar alone lowered bulk density and increased bacterial dispersal limitation compared to compost alone, while biochar-compost together raised soil organic matter (SOM) and P and suppressed dispersal limitation; 2) particle size shaped microbial assembly, with fine particles &lt;1 mm enriching topsoil copiotroph network modules, homogeneous selection in fungi, and potentially mites; and 3) higher application rates lowered bulk density, Ca, and cation exchange capacity, while raising SOM, P, and K, and favoring chemoheterotrophy and N cycling functions, shifting from oligotrophic to copiotrophic bacteria, but no change in richness. Overall, this study suggests that biochar-compost mixes improve urban soil chemical and biological fertility with some trade-offs.</div></details>
+</div>
+<div class="card"><div class="title">Effects of Bacillus albus and Bacillus wiedmannii and compost on nitrogen fractions and physicochemical properties of agricultural soil<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Wilinton Josué Gracia Pratt, Anghelo Josue Álvarez Borja, Jonathan Gerardo Chicaiza Intriago</div>
+<div class="meta-line">Venue: Journal of Ecological Engineering</div>
+<div class="meta-line">Published: 2026-11-29</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/a85dabc332f8d8bd0a2d94d302794bb4ed4a4148">Abs</a> · <a href="https://www.jeeng.net/pdf-242091-150622?filename=Effects-of-Bacillus-albus.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Excessive use of nitrogen fertilizers can alter soil nitrogen fractions and physicochemical properties. This study aimed to evaluate changes in nitrogen fractions and physicochemical properties of agricultural soil following the application of Bacillus albus , Bacillus wiedmannii , and a consortium of both species, combined with two compost doses. A completely randomized design with a 3 × 2 factorial arrangement was used, comprising three bacterial treatments and two compost doses (800 and 1200 g), with three replicates per treatment. Total nitrogen, nitrate, nitrite, ammonium, pH, and electrical conductivity were measured at the beginning and after 60 days. Total nitro - gen decreased from 1689.24 mg/kg to 485.57–528.61 mg/kg, corresponding to reductions of 68.71–71.26%. The bacterial consortium with 800 g of compost showed the largest numerical reduction (71.26%), although Tukey’s test did not detect statistically significant differences among treatment means. In contrast, nitrate increased from 52.63 to 217.50–403.97 mg/kg, with significant effects of bacterial treatment, compost dose, and their interac - tion (p &lt; 0.0001). Soil pH decreased from 7.21 to 5.70–6.38, while electrical conductivity increased from 85 to 237.67–590.33 µS/cm. The results show changes in soil nitrogen fractions and physicochemical properties across the evaluated combinations. However, the absence of uninoculated control treatments and a nitrogen balance pre - vents determining the specific contribution of the bacteria to the reduction in total nitrogen.</div></details>
+</div>
+<div class="card"><div class="title">Cloud-Based Crop-Specific Monitoring and Preliminary Care Advisories for Greenhouse Intercropping<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Triana Fatmawati, Y. Syaifudin, Yuri Ariyanto, Dewi Nur Arifa Febriyanti, M. H. Ratsanjani...</div>
+<div class="meta-line">Venue: INOVTEK Polbeng - Seri Informatika</div>
+<div class="meta-line">Published: 2026-11-29</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/6ffcebf4854bef8492cae07a557ff53134efa229">Abs</a> · <a href="https://jurnal.polbeng.ac.id/index.php/ISI/article/download/1953/933">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Greenhouse intercropping requires sensor readings to be interpreted against the requirements of several crops sharing a bed. This study developed a cloud-based monitoring platform whose data model links crops, growth stages, stage-specific target ranges, planting batches, beds, and sensor records, and evaluated it in a commercial greenhouse in Batu, Indonesia. One ESP32 node with soil probes in a strawberry–Japanese pumpkin intercropped bed and a kale bed sent data through MQTT to a PostgreSQL-backed web application every 25.9 s (median), covering 89.5% of minutes from 28 March to 25 June 2025. In 266 eight-hour observations per bed, about half of the intercropped-bed observations fell within the pH range shared by both crops; for kale the share ranged from 35.3% to 49.6% depending on the reference, and the stored strawberry moisture target was never reached, showing that target ranges need site-specific calibration. After sensor faults were excluded, exploratory K-Means clustering of soil pH, moisture, and temperature showed weak structure (mean Silhouette 0.29–0.34, k = 2–8), so the derived care categories are preliminary and not experimentally validated. All 20 black-box tests passed, User Acceptance Testing (11 farmers) scored 3.79/5, and the System Usability Scale (n = 10) scored 72.0 (95% CI 67.1–76.9). The platform is feasible; the agronomic effectiveness of its advisories remains to be validated.</div></details>
+</div>
+<div class="card"><div class="title">GASTROPOD ABUNDANCE AS A BIOINDICATOR OF WATER QUALITY RELATED TO MINING ACTIVITIES ON THE COAST OF DONGGALA VILLAGE, WOLO DISTRICT<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Putu Dewiyanti, Andi Muh. Nabil Irgiansyah, Muh. Syahid Amrullah, Maqfira Zalianti, Sutriani Kaliu...</div>
+<div class="meta-line">Venue: BIOEDUSAINS:Jurnal Pendidikan Biologi dan Sains</div>
+<div class="meta-line">Published: 2026-11-29</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/ba45b58a4e47d7417d7909fa3331528f6a0743e9">Abs</a> · <a href="https://journal.ipm2kpe.or.id/index.php/BIOEDUSAINS/article/download/21022/13767">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">This study aimed to determine the abundance and community structure of gastropods as bioindicators of water quality in the coastal area of Donggala Village, Wolo District, Kolaka Regency, Southeast Sulawesi, Indonesia, where mining activities may alter environmental conditions and affect benthic organisms. The method used was a quantitative observational approach employing the Line Transect–Quadrat method. Three transects, each consisting of five 1 × 1 m quadrats, were established perpendicular to the shoreline. Gastropods were collected and identified based on morphological characteristics, while environmental parameters, including turbidity, salinity, soil pH, soil moisture, light intensity, substrate type, and geographical coordinates, were measured in situ. The results showed that a total of 70 individuals representing 23 species from 13 families were recorded, with Telescopium telescopium being the most abundant species. The Shannon–Wiener diversity index (H′) ranged from 1.835 to 2.312, indicating moderate diversity, whereas the evenness index (E) ranged from 0.825 to 0.876, indicating high evenness. The Simpson dominance index (C) ranged from 0.149 to 0.234, indicating low dominance across all transects. Variations in community structure were associated with environmental characteristics, particularly substrate type, turbidity, light intensity, soil pH, soil moisture, and salinity. In conclusion, gastropod abundance and community structure have considerable potential as bioindicators of water quality in coastal ecosystems affected by mining activities.
+Keywords: Bioindicator, Coastal Ecosystem, Gastropods, Mining Activities, Water Quality</div></details>
+</div>
+<div class="card"><div class="title">Leaching and migration behaviors of phosphorus and heavy metals from phosphate mining area: numerical simulation under different rainfall intensities.<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: H. Mu, Bo-Lan Zhou, Fu-Chun Li, Li-Kui Feng, Chen Wang...</div>
+<div class="meta-line">Venue: Journal of environmental management</div>
+<div class="meta-line">Published: 2026-11-29</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/5bee60a6ed0ca7a8f846dfd6877a5170c3cd6eff">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Leaching and discharging of phosphorus and heavy metals from phosphate mine waste rocks (PMWRs) pose significant threat to the surrounding water and soil, especially under the rainfall erosion conditions. However, the release behavior and the migration mechanism still remain unclear. Here, leaching tests using seven typical PMWRs were conducted to evaluate the releasing behavior of phosphorus, heavy metals and other toxic pollutants under different rainfall intensities. Then, seepage-convection-reaction-diffusion coupling model were explored to clarify the potential mechanisms of phosphorus. Experimental results manifested that as high as 532.15 to 744.96 mg/kg phosphorus were detected in the waste rock samples, in which the fluorapatite was identified as the dominant phosphorus-bearing mineral. The batch leaching concentration of total phosphorus (TP) and Mn exceeded the standard limits for Class III surface water and groundwater, and particularly F- concentration exceeded the hazardous-waste leaching-toxicity limit (100 mg/L), suggesting a high toxic-leaching risk for PMWRs. Column tests showed that rainfall intensities of 240 and 360 mm/d enhanced the leaching of orthophosphate (0.554-8.812 mg/L), total dissolved phosphorus (0.634-8.908 mg/L), and TP (0.891-9.002 mg/L) from the seven PMWRs through the combined effects of scouring intensity and sufficient residence time under single continuous rainfall events. By contrast, a relative higher releasing of Mn and Ni was observed under a lower rainfall intensity of 24, 48 and 96 mm/d due to longer contact times and pH. Numerical simulations showed that the higher rainfall intensities, the deeper migration distances and the higher releasing concentration. Overall, the slopes and toe of the phosphate mine waste rocks were identified as potential pollution sources of phosphorus due to the early wetting and pollutant accumulation. This study provided a scientific basis for the controlling pollutants associated with PMWRs, especially in the phosphate mining areas.</div></details>
+</div>
+</div>
+<details style="margin-top:16px" class="detail"><summary>History</summary>
+<div class="history-list">
+
+</div>
+</details>
+<div class="footer">Generated by article_tracker</div>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  function apply(t){
+    if(t==='dark')root.setAttribute('data-theme','dark');
+    else if(t==='light')root.removeAttribute('data-theme');
+    else{
+      if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)
+        root.setAttribute('data-theme','dark');
+      else root.removeAttribute('data-theme');
+    }
+  }
+  var t=localStorage.getItem('theme')||'light';
+  if(!['light','dark','auto'].includes(t))t='light';
+  apply(t);
+  window.__toggleTheme=function(){
+    var cur=localStorage.getItem('theme')||'light';
+    if(cur==='light')cur='dark';
+    else if(cur==='dark')cur='auto';
+    else cur='light';
+    localStorage.setItem('theme',cur);apply(cur);
+    var el=document.getElementById('theme-label');
+    if(el)el.textContent=cur.toUpperCase();
+  };
+  window.__expandAll=function(open){
+    document.querySelectorAll('details').forEach(function(d){d.open=!!open});
+  };
+})();
+</script>
+</body>
+</html>
