@@ -27706,5 +27706,125 @@
   "doi:10.1016/j.jenvman.2026.131495": {
     "source": "top_journal",
     "title": "Leaching and migration behaviors of phosphorus and heavy metals from phosphate mining area: numerical simulation under different rainfall intensities."
+  },
+  "doi:10.1145/3829249.3837802": {
+    "source": "top_journal",
+    "title": "Digital Humans: Representation, Reconstruction, Animation, and Generation"
+  },
+  "arxiv:2612.07916v1": {
+    "source": "arxiv",
+    "title": "SDFer: A Feed Forward Signed Distance Function Model"
+  },
+  "arxiv:2612.07129v1": {
+    "source": "arxiv",
+    "title": "LiV3R: Unified Feed-Forward Transformer for Universal Registration Across LiDAR and Vision"
+  },
+  "arxiv:2612.06674v1": {
+    "source": "arxiv",
+    "title": "PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association"
+  },
+  "arxiv:2612.06591v1": {
+    "source": "arxiv",
+    "title": "Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data"
+  },
+  "arxiv:2611.41449": {
+    "source": "top_journal",
+    "title": "A Dataset and Benchmark for End-of-Life Desktop Disassembly"
+  },
+  "arxiv:2612.07126v1": {
+    "source": "arxiv",
+    "title": "A natural language interface for urban 3DGS scene representations using large language models"
+  },
+  "arxiv:2612.06921v1": {
+    "source": "arxiv",
+    "title": "EventGS-SLAM: Event-Guided RGB-D Gaussian Splatting SLAM under Motion Blur and Low Illumination"
+  },
+  "doi:10.1145/3829340.3842209": {
+    "source": "top_journal",
+    "title": "GeoWeave: Learning Reliable Cross-View Dependencies for Feed-Forward 3D Reconstruction"
+  },
+  "arxiv:2611.41753": {
+    "source": "top_journal",
+    "title": "Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography"
+  },
+  "arxiv:2612.00140": {
+    "source": "top_journal",
+    "title": "World Turing Machine: Learning Read-Write Memory for 3D Worlds"
+  },
+  "arxiv:2612.07516v1": {
+    "source": "arxiv",
+    "title": "DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze"
+  },
+  "arxiv:2612.06914v1": {
+    "source": "arxiv",
+    "title": "Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam"
+  },
+  "arxiv:2612.06891v1": {
+    "source": "arxiv",
+    "title": "StructArt: Dense-to-Structural Representation and Learning for Physical Articulation Inference"
+  },
+  "arxiv:2612.06583v1": {
+    "source": "arxiv",
+    "title": "CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving"
+  },
+  "arxiv:2612.06543v1": {
+    "source": "arxiv",
+    "title": "GraLagGS: Physics-Aware Graph Lagrangian Dynamics for Predictive 3D Gaussian Splatting"
+  },
+  "doi:10.1145/3829340.3842371": {
+    "source": "top_journal",
+    "title": "X-CAMReg: Cross-Pose Camera-Group Registration for Multi-Pose Object Reconstruction"
+  },
+  "doi:10.1145/3829340.3842263": {
+    "source": "top_journal",
+    "title": "Metric-Aware 3DGS Pruning via Differentiable Parameter Editing"
+  },
+  "doi:10.1145/3829340.3842293": {
+    "source": "top_journal",
+    "title": "Instant Random Phase Holography with Parallax and Defocus Cues"
+  },
+  "doi:10.1145/3829340.3842183": {
+    "source": "top_journal",
+    "title": "TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion"
+  },
+  "arxiv:2612.07850v1": {
+    "source": "arxiv",
+    "title": "Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer"
+  },
+  "arxiv:2612.07278v1": {
+    "source": "arxiv",
+    "title": "SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction"
+  },
+  "arxiv:2612.07016v1": {
+    "source": "arxiv",
+    "title": "EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model"
+  },
+  "arxiv:2612.06984v1": {
+    "source": "arxiv",
+    "title": "MoDE: An Interpretable Multimodal Dynamic Emulator for Hashimoto Thyroiditis Diagnosis"
+  },
+  "arxiv:2612.06670v1": {
+    "source": "arxiv",
+    "title": "FOCUS: Fixation from Omnidirectional Capture of Unconstrained Subjects"
+  },
+  "arxiv:2612.06581v1": {
+    "source": "arxiv",
+    "title": "AGI-Coop: A Real-World Air-Ground-Infrastructure Cooperative Perception Dataset"
+  },
+  "arxiv:2612.06509v1": {
+    "source": "arxiv",
+    "title": "OmniSVIn: Omnidirectional Underwater Visual-Inertial SLAM"
+  },
+  "arxiv:2611.41722": {
+    "source": "top_journal",
+    "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References"
+  },
+  "doi:10.1007/s44443-026-01478-9": {
+    "source": "top_journal",
+    "title": "ReSTAR: reliability-guided structure-texture interaction and degradation-aware reconstruction for Dunhuang mural inpainting"
+  },
+  "arxiv:2611.41178": {
+    "source": "top_journal",
+    "title": "IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction"
   }
 }
