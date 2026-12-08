@@ -27922,5 +27922,125 @@
   "doi:10.1007/s00425-026-05243-0": {
     "source": "top_journal",
     "title": "How do biochar–microbial consortia enhance plant tolerance to heavy metal stress through molecular detoxification and stress adaptation?"
+  },
+  "doi:10.1109/lra.2026.3747591": {
+    "source": "top_journal",
+    "title": "DRG-SLAM: Dynamic-Aware Gaussian Splatting SLAM for RGB-D Scenes"
+  },
+  "arxiv:2612.10864v1": {
+    "source": "arxiv",
+    "title": "DMVA-GS: Depth-guided Generalizable 3D Gaussian Splatting with Multi-scale Voxel Attention Fusion"
+  },
+  "doi:10.1109/tiv.2026.3733707": {
+    "source": "top_journal",
+    "title": "A NeRF-Based Road-Surface Geometry Fusion Method for Camera-Only 3D Object Detection"
+  },
+  "arxiv:2612.02831": {
+    "source": "top_journal",
+    "title": "3D reconstruction and phenotyping of plants in field conditions using drone-based and 360-degree panoramic imaging"
+  },
+  "arxiv:2612.11255v1": {
+    "source": "arxiv",
+    "title": "RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations"
+  },
+  "arxiv:2612.10383v1": {
+    "source": "arxiv",
+    "title": "RoadSplat: Feed-forward Road Surface Reconstruction with Meshgrid Gaussian"
+  },
+  "arxiv:2612.10215v1": {
+    "source": "arxiv",
+    "title": "T-LRM: teporal-aware LRM for multi-view dynamic scene reconstruction"
+  },
+  "arxiv:2612.09874v1": {
+    "source": "arxiv",
+    "title": "3D Consistency Tokens: Explicit Geometric Anchors for Feedforward 3D Gaussian Splatting"
+  },
+  "doi:10.1109/lra.2026.3745009": {
+    "source": "top_journal",
+    "title": "3D Gaussian Digital Twins for View-Robust 3D Visuomotor Policy Learning on Articulated Objects"
+  },
+  "arxiv:2612.11498v1": {
+    "source": "arxiv",
+    "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World"
+  },
+  "arxiv:2612.10824v1": {
+    "source": "arxiv",
+    "title": "PMVSplat: Pyramidal Multi-View Stereo-Based Generalizable 3D Gaussian Splatting"
+  },
+  "arxiv:2612.10655v1": {
+    "source": "arxiv",
+    "title": "SparCity: Grounding 3D Generative Priors with Sparse Satellite Observations for Training-Free City-Scale Gaussian Splatting"
+  },
+  "arxiv:2612.09495v1": {
+    "source": "arxiv",
+    "title": "From Unified Scene Tokens to Adaptive Gaussians for Compact 3D Reconstruction and Understanding"
+  },
+  "arxiv:2612.08949v1": {
+    "source": "arxiv",
+    "title": "SplatStamp: Multi-View Visible Watermarking for Feed-Forward 3D Gaussian Splatting"
+  },
+  "arxiv:2612.08858v1": {
+    "source": "arxiv",
+    "title": "EgoLayout: Towards a Structured Human-Understandable Scene Representation from Egocentric Views"
+  },
+  "arxiv:2612.08438v1": {
+    "source": "arxiv",
+    "title": "GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion"
+  },
+  "arxiv:2612.08286v1": {
+    "source": "arxiv",
+    "title": "Triangulation-Guided and Adaptive Matching for 3DGS Surface Reconstruction"
+  },
+  "arxiv:2612.08176v1": {
+    "source": "arxiv",
+    "title": "Learning LiDAR-Derived Tree Geometry From RGB-D Toward Leaf Area Estimation"
+  },
+  "arxiv:2612.02807": {
+    "source": "top_journal",
+    "title": "RACE: Real-Time Adaptive Camera Calibration via Control Theory"
+  },
+  "arxiv:2612.11085v1": {
+    "source": "arxiv",
+    "title": "PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations"
+  },
+  "arxiv:2612.10200v1": {
+    "source": "arxiv",
+    "title": "Light Shouldn't Distort Geometry in Feed-Forward 3D Reconstruction"
+  },
+  "arxiv:2612.10095v1": {
+    "source": "arxiv",
+    "title": "Catching and Repairing Parallax Blindness in Feed-Forward 3D Reconstruction"
+  },
+  "arxiv:2612.09997v1": {
+    "source": "arxiv",
+    "title": "Uncertainty-Aware 3D Reconstruction of Planetary Surfaces from Descent-Phase Imagery"
+  },
+  "arxiv:2612.08790v1": {
+    "source": "arxiv",
+    "title": "PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting"
+  },
+  "arxiv:2612.10819v1": {
+    "source": "arxiv",
+    "title": "ROLLER: Unlocking 3D SLAM for Underwater Robots with a Rotating Forward Looking Sonar"
+  },
+  "arxiv:2612.09540v1": {
+    "source": "arxiv",
+    "title": "A Crop Is a Camera Change: Auditing Preprocessing-Induced Geometry Drift in Feed-Forward 3D Reconstruction"
+  },
+  "arxiv:2612.09386v1": {
+    "source": "arxiv",
+    "title": "EgoMax3D: Evidence-Guided Correction of High-Uncertainty Joints for Egocentric Full-Body 3D Reconstruction"
+  },
+  "arxiv:2612.07716v1": {
+    "source": "arxiv",
+    "title": "LExUS: LiDAR Outlier Exposure for 3D Unknown Segmentation in Autonomous Driving"
+  },
+  "doi:10.1109/lra.2026.3743758": {
+    "source": "top_journal",
+    "title": "Cube-Drone: A Hybrid Multi-Rotor Robotic Platform for 3D Mapping and Ultrasonic Inspection in Complex Structures"
+  },
+  "arxiv:2612.01640": {
+    "source": "top_journal",
+    "title": "AgroMap3D: Reliability-Aware Dense Mapping from Agricultural UAV Video"
   }
 }
