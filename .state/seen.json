@@ -28042,5 +28042,105 @@
   "arxiv:2612.01640": {
     "source": "top_journal",
     "title": "AgroMap3D: Reliability-Aware Dense Mapping from Agricultural UAV Video"
+  },
+  "doi:10.1111/1365-2745.70517": {
+    "source": "top_journal",
+    "title": "Multiple abiotic filtering pathways reveal residual N effects on biodiversity–multifunctionality relationships"
+  },
+  "doi:10.21273/hortsci19671-26": {
+    "source": "top_journal",
+    "title": "Long-term Effects of Partially Substituting Chemical Fertilizers with Different Organic Amendments"
+  },
+  "doi:10.1029/2025ef007197": {
+    "source": "top_journal",
+    "title": "Swapping Carbonate for Silicate in Agricultural Enhanced Rock Weathering"
+  },
+  "doi:10.1016/j.rhisph.2026.101501": {
+    "source": "top_journal",
+    "title": "Rhizosphere soil viral modulation of host microbial community structure and function under soil acidification affects tea plant growth"
+  },
+  "doi:10.54174/2dsbby44": {
+    "source": "top_journal",
+    "title": "Determining some leaching curves for saline soil using different tillage systems and organic matter levels"
+  },
+  "doi:10.21273/horttech05991-26": {
+    "source": "top_journal",
+    "title": "Slow-Release Organic and Conventional Fertilization of Containerized Blueberries in High Tunnel Production"
+  },
+  "doi:10.1111/1365-2664.70702": {
+    "source": "top_journal",
+    "title": "Influence of forest stand composition on deep soil carbon dynamics and microbial interactions"
+  },
+  "doi:10.1111/1750-3841.71665": {
+    "source": "top_journal",
+    "title": "Integrated Limestone-Sepiolite Amendment and Zinc Fertilization Strategy to Minimize Soil Cadmium Bioavailability and Rice Cadmium Accumulation: A 4-Year Field Experiment."
+  },
+  "doi:10.1016/j.eti.2026.105255": {
+    "source": "top_journal",
+    "title": "Straw incorporation lowers DGT-labile cadmium despite acidification in polyurethane microplastic-exposed soil"
+  },
+  "doi:10.1002/ps.71525": {
+    "source": "top_journal",
+    "title": "Mass balance and biocidal efficacy of a DMDS-metam sodium-chloropicrin fumigant mixture in contrasting agricultural soils: a systematic column evaluation."
+  },
+  "doi:10.1016/j.geoderma.2026.118149": {
+    "source": "top_journal",
+    "title": "Soil pH mapping in Denmark using a two-stage modelling approach with Vis-NIR latent variables and AlphaEarth Foundations embeddings"
+  },
+  "doi:10.11591/ijece.v16i6.pp3378-3388": {
+    "source": "top_journal",
+    "title": "A hybrid extended Kalman filter –random forest framework for sensor-based decision support using multisensor soil data"
+  },
+  "doi:10.1111/1758-2229.70466": {
+    "source": "top_journal",
+    "title": "Bacteria and Fungi Soil Microbial Community Diversity and Environmental Driving Factors in Alpine Farmlands"
+  },
+  "doi:10.1134/s1995425526700563": {
+    "source": "top_journal",
+    "title": "Spatial Differentiation Characteristics and Influencing Factors of Soil Organic Carbon and Inorganic Carbon in Farmland of a Typical Karst Region in Southwest China: A Case Study of Zhijin County, Guizhou Province"
+  },
+  "doi:10.11591/eei.v15i6.14348": {
+    "source": "top_journal",
+    "title": "Secure IoT rice field monitoring with AES-128 encryption and real-time Android notifications"
+  },
+  "doi:10.9734/arja/2026/v19i4947": {
+    "source": "top_journal",
+    "title": "Influence of Diverse Cropping Systems on Soil Bulk Density and Maximum Water-Holding Capacity at Different Soil Depths in a Semi-Arid Agroecosystem"
+  },
+  "doi:10.1016/j.apsoil.2026.107528": {
+    "source": "top_journal",
+    "title": "Agroecological desert truffle cultivation promotes soil conservation and functionality in semi-arid Mediterranean areas"
+  },
+  "doi:10.1021/acsomega.6c10017": {
+    "source": "top_journal",
+    "title": "Elemental Compositions\nand Geochemical Interpretation\nof Chinese Mesozoic–Cenozoic Coals"
+  },
+  "doi:10.1016/j.aca.2026.346300": {
+    "source": "top_journal",
+    "title": "A vacuum-compatible polymer coating for stabilizing nanoparticles and volatile compounds in vMALDI-MS analysis."
+  },
+  "doi:10.1016/j.cej.2026.182713": {
+    "source": "top_journal",
+    "title": "Deep reducing Cr(VI) and simultaneously removing total Cr from Cr(VI)-contaminated soil via thermally activated oxalic acid reduction: A novel soil remediation strategy inspired by nature"
+  },
+  "doi:10.1016/j.catena.2026.110556": {
+    "source": "top_journal",
+    "title": "Marine-continental influences on soil organic matter and antioxidant activity in an Arctic Coastal Catena (Barents Sea)"
+  },
+  "doi:10.21608/ejvs.2026.530956.4020": {
+    "source": "top_journal",
+    "title": "Soil Quality Assessment of Arsenic and Nickel in Marble-Coal Mining Areas of Duki and Loralai, Balochistan, Pakistan: A One Health Perspective with Modelled Veterinary Exposure Implications"
+  },
+  "doi:10.1007/s11270-026-10231-x": {
+    "source": "top_journal",
+    "title": "Distribution, Sources, and Ecological and Human Health Risk Assessment of Heavy Metals Within Surface Sediments of Rivers in UK and India"
+  },
+  "doi:10.1007/s11270-026-10230-y": {
+    "source": "top_journal",
+    "title": "Biostimulant-Assisted Phytoremediation of Heavy Metal-Contaminated Soils: Mechanisms, Synergies, and Future Perspectives"
+  },
+  "doi:10.30723/ijp.v24i4.1498": {
+    "source": "top_journal",
+    "title": "Soil Parameters, Rainfall, and Moisture Evaluation in the Optimal Selection of Agricultural Areas Using Remote Sensing Techniques, Wasit Province, Iraq"
   }
 }
