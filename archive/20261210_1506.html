@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Tracker</title>
+<style>:root{--acc:#16a34a}</style>
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--text:#0f172a;--muted:#667085;--border:#e5e7eb;--acc:#2563eb}
+:root[data-theme="dark"]{--bg:#0b0f17;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--border:#1f2937;--acc:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6}
+.container{max-width:900px;margin:0 auto;padding:18px}
+.header{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:8px 0 16px;flex-wrap:wrap}
+h1{font-size:22px;margin:0}
+.badge{font-size:12px;color:#111827;background:var(--acc);padding:2px 8px;border-radius:999px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.title{font-weight:700;margin:0 0 6px 0;font-size:18px}
+.meta-line{color:var(--muted);font-size:13px;margin:2px 0}
+.links a{color:var(--acc);text-decoration:none;margin-right:12px}
+.links a:hover{text-decoration:underline}
+.detail{margin-top:10px;background:rgba(2,6,23,.03);border:1px solid var(--border);border-radius:10px;padding:8px 10px}
+summary{cursor:pointer;color:var(--acc)}
+.mono{white-space:pre-wrap;background:rgba(2,6,23,.03);border:1px solid var(--border);padding:10px;border-radius:10px}
+.tier-badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px}
+.tier-core{background:#dbeafe;color:#1d4ed8}
+.tier-proxy{background:#fef3c7;color:#92400e}
+.tier-eco{background:#d1fae5;color:#065f46}
+.tier-noise{background:#f3f4f6;color:#6b7280}
+[data-theme="dark"] .tier-core{background:#1e3a5f;color:#93c5fd}
+[data-theme="dark"] .tier-proxy{background:#422006;color:#fbbf24}
+[data-theme="dark"] .tier-eco{background:#064e3b;color:#6ee7b7}
+[data-theme="dark"] .tier-noise{background:#374151;color:#9ca3af}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--border);background:var(--card);padding:6px 10px;border-radius:10px;cursor:pointer;color:var(--text)}
+.btn:hover{border-color:var(--acc)}
+.hr{height:1px;background:var(--border);margin:14px 0}
+.history-list a{display:block;color:var(--acc);text-decoration:none;margin:4px 0}
+.history-list a:hover{text-decoration:underline}
+.footer{color:var(--muted);font-size:13px;margin:20px 0 10px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>Paper Tracker</h1>
+<div style="display:flex;gap:10px;align-items:center">
+
+<div class="controls">
+  <button class="btn" onclick="__toggleTheme()">Theme: <span id="theme-label" style="margin-left:6px">AUTO</span></button>
+  <button class="btn" onclick="__expandAll(true)">Expand All</button>
+  <button class="btn" onclick="__expandAll(false)">Collapse All</button>
+</div>
+<span class="badge">2026-12-10 15:06 · Core 5 · Proxy 3 · Eco 11</span>
+</div>
+</div>
+<div class="hr"></div>
+<div class="row">
+<div class="card"><div class="title">Radial distribution of mineral elements in
+ 
+ Quercus mongolica
+ 
+ xylem: Environmental drivers and implications for timber origin tracing<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">6</span></div>
+<div class="meta-line">Authors: Tian-Xiao Li, Li-Chao Jiao, Ling-Yu Ma, Zhi-Cheng Chen, Chang Zheng...</div>
+<div class="meta-line">Venue: PLANTS, PEOPLE, PLANET</div>
+<div class="meta-line">Published: 2026-12-03</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/046993762f3c3ecabb6c6d03ff010e30015daf94">Abs</a> · <a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ppp3.70306">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ 
+ 
+ Illegal logging and unregulated timber trade threaten global forest ecosystems and biodiversity, particularly endangered species listed under the Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES). This study established the largest database to date for multielement‐based provenance tracing in CITES‐listed
+ 
+ Quercus mongolica
+ 
+ wood and confirmed that elemental fingerprinting can serve as a reliable tool for timber origin verification. This work not only provides a practical tool for strengthening international timber trade regulation and sustainable forest management but also safeguards the socio‐economic interests of local forest‐dependent communities, thereby directly linking ecology to global societal governance.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Xylem mineral elements serve as valuable geochemical fingerprints for timber origin tracing and ecological research, but their radial distribution patterns and combined soil‐climate drivers remain poorly understood, especially for temperate hardwood species. This study addresses these gaps using
+ 
+ Quercus mongolica
+ 
+ , a widely distributed CITES‐listed temperate tree species with significant ecological and economic value.
+ 
+ 
+ 
+ 
+ A total of 139 tree core samples collected from the main distribution areas of
+ 
+ Q. mongolica
+ 
+ in China were analyzed using ICP‐MS to quantify the radial distribution of 47 mineral elements in sapwood and heartwood, and their correlations with key soil properties and climatic factors were assessed.
+ 
+ 
+ 
+ 
+ Element concentrations (Cu, Zn, Ca, Mg, and P) were significantly higher in sapwood than in heartwood. Soil pH and cation exchange capacity, along with latitude and longitude, were identified as the primary drivers of xylem elemental concentration. Several elements (Nb, K, Mn, Y, Sn, Cu, Sm, B, Mg, and Ti) exhibited strong discriminatory power for geographic origin identification of
+ 
+ Q. mongolica
+ 
+ .
+ 
+ 
+ 
+ Xylem mineral element distribution is shaped by integrated soil‐climate effects. Wood elemental fingerprints provide a reliable basis for provenance determination. This study establishes a foundation for applying spatially resolved elemental analysis of wood in ecological monitoring and timber traceability, supporting future spatial modeling and cross‐species comparative research.
+ 
+ 
+ 
+</div></details>
+</div>
+<div class="card"><div class="title">Comparison of Vallerani Contour-Ridge Configurations for Soil Water Content and Shrub Performance in a Hyper-Arid Rangeland<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">4</span></div>
+<div class="meta-line">Authors: M. Gharaibeh, A. Albalasmeh, Abdulla Ali Abuali, Jafar Alwidyan, Ioannis Zafeiriou...</div>
+<div class="meta-line">Venue: Soil Systems</div>
+<div class="meta-line">Published: 2026-12-03</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/70e3a18e01eaceeb4cee4c7fd2b0f838b08c95da">Abs</a> · <a href="https://www.mdpi.com/2571-8789/10/12/157/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Rainwater harvesting is widely used to rehabilitate degraded drylands, yet responses to different micro-catchment configurations remain insufficiently understood. This non-randomized operational field assessment compared two mechanized Vallerani configurations: continuous contour ridges (VCCR) and contour ridges with intermittent micro-basins (VICR), at three spacings (8, 10, and 12 m) in a hyper-arid rangeland of northeastern Jordan. Gravimetric soil water content (SWC), soil organic matter (SOM), pH, and electrical conductivity (EC) were assessed at 0–20 and 20–40 cm depths, and the survival and growth of Atriplex halimus were evaluated during October 2017 and April 2018. SWC differed among configuration–spacing combinations, with responses dependent on soil depth and sampling campaign. In October 2017, VICR-12 had comparatively high SWC at 20–40 cm, whereas in April 2018 all six Vallerani configuration-spacing combinations had significantly higher SWC than the inter-ridge reference at both depths, with no significant differences detected among the six combinations at the subsurface layer; three significant pairwise differences occurred at ridge combinations at the surface layer. SOM also differed among configuration-spacing combinations and campaigns, with the pattern of differences among combinations varying between campaigns and soils depths. Soil pH varied with configuration–spacing combination and depth, whereas EC was significantly higher in October than in April, with treatment-related EC differences sensitive to the statistical approach. Shrub responses varied with the sampling campaign and spacing. No significant overall configuration effect was detected for plant height or canopy volume, although plant height showed a significant configuration × spacing interaction, while the relative survival response of VCCR and VICR depended on sampling campaign. For shrub survival, both the configuration × sampling campaign and spacing × sampling campaign interactions were significant, whereas the configuration × spacing interaction was not. Spacing was associated with shrub survival and canopy volume, but its effects were not consistent across campaigns or response variables. Overall, the findings indicate configuration-, spacing, and campaign-associated variation in soil and shrub responses during the investigated period rather than confirmed treatment-induced changes. The results provide site-specific evidence for considering ridge spacing in Vallerani design, while longer-term, spatially independent, and replicated monitoring is required to identify appropriate design conditions for hyper-arid rangeland rehabilitation.</div></details>
+</div>
+<div class="card"><div class="title">Long-term fertilization shapes contrasting mineral interfacial responses linked to Cd distribution and availability in two paddy soils.<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">4</span></div>
+<div class="meta-line">Authors: Qian Tian, Jiao-Zhu Gong, Zhong-Xiu Rao, Tian-Yi Yan, Dao-You Huang...</div>
+<div class="meta-line">Venue: Environmental pollution</div>
+<div class="meta-line">Published: 2026-12-03</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/e39c266e85b07654c80c032fcc4f9d3f58d89bc2">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Long-term fertilization alters soil properties and influences cadmium (Cd) behaviour, yet long-term Cd responses often differ among soils. Such differences are commonly interpreted in relation to soil pH, organic matter, and other bulk properties, whereas mineral interfacial characteristics receive less attention under long-term field conditions. Here, we investigated two paddy soil experiments established in 1986, comparing an alluvial sandy loam soil (ALS) and a purple alluvial silty clay soil (PAL) under long-term chemical and organic fertilizers. By integrating soil physicochemical analyses, mineral characterization, and Cd fractionation measurements, we examined relationships among bulk soil properties, mineral interfaces, and Cd behaviour. Treatment-associated differences in physicochemical and mineral interfacial characteristics were more evident in ALS, particularly under long-term organic fertilization, showing changes in mineral surface chemistry, localized surface coatings, and secondary Fe-bearing particles, coupled with increased DTPA-extractable Cd , and decreased Cd enrichment in the isolated colloid fraction. In contrast, PAL largely retained its layered mineral framework, with residual Cd remaining dominant and DTPA-extractable Cd showing limited variation among treatments. These findings highlight contrasting Cd fractionation and extractability patterns across paddy soils after long-term fertilization and demonstrate the value of mineral interfacial characterization as complementary solid-phase information for interpreting Cd behaviour.</div></details>
+</div>
+<div class="card"><div class="title">Soil Physicochemical Properties, Moisture and Temperature in Chickpea (Cicer arietinum L.) under Moisture Conservation and Weed Management Practices<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Atul Kumar, Shani Kumar, Meena Yadav, A. B. Singh, Anita Tilwari...</div>
+<div class="meta-line">Venue: International Journal of Plant &amp;amp; Soil Science</div>
+<div class="meta-line">Published: 2026-12-03</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/42717f3f46ffca6b2677f20129d932ff1c60214b">Abs</a> · <a href="https://doi.org/10.9734/ijpss/2026/v38i126471">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">A field experiment was conducted during the rabi season of 2025–26 at Sanjeev Agrawal Global Educational University, Bhopal, Madhya Pradesh, India, to investigate the effects of rice straw mulch and weed management on soil physicochemical properties, gravimetric moisture content and temperature in chickpea (Cicer arietinum L.). A 2 × 6 factorial randomised block design with three replications compared no mulch and rice straw mulch across six weed management practices: weedy check, hand picking, hand hoeing, pendimethalin, pendimethalin followed by hand picking and pendimethalin followed by hand hoeing. Mean post-harvest soil organic carbon (SOC) was 0.470% under straw mulch and 0.403% without mulch, with an approximate mulch × weed management interaction (p &lt; 0.001). Electrical conductivity was 0.431 and 0.412 dS m⁻¹, respectively, and pH differed by approximately 0.13 units. Rice straw mulch was associated with lower soil temperature by 0.93–1.00°C at the three observation stages, with no discernible weed management effect on temperature in the summary-based analysis. At 60 days after sowing (DAS), 7–15 cm soil moisture averaged 26.885% under mulch and 26.473% without mulch; at harvest, the 0–7 cm contrast was not statistically significant. Matching values across other moisture sampling stages precluded independent interpretation of those observations. The results indicate potential benefits of straw cover for the near-surface thermal environment and SOC concentration in chickpea, while temporal moisture responses and the superiority of specific integrated weed treatments remain unresolved.</div></details>
+</div>
+<div class="card"><div class="title">Effects of Long-Term Straw Return Practices on Microbial Communities in Different Soil Layers of Black Soil<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Lin Liu, Zi-Xuan Wang, Jiu-Ming Zhang, Ying-Xue Zhu, Di Zhu...</div>
+<div class="meta-line">Venue: Microorganisms</div>
+<div class="meta-line">Published: 2026-12-03</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/1fa4fbfaae506209cb31df1d5cf96dc1badd354d">Abs</a> · <a href="https://www.mdpi.com/2076-2607/14/12/2832/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Straw return is an important agricultural practice for enhancing soil carbon sequestration potential and promoting sustainable resource utilization. To investigate the effects of different straw return practices on soil microbial communities and clarify their differential responses to these practices, soil from a 7-year long-term maize straw return experiment was used as the study material. A high-throughput sequencing approach was adopted to examine the diversity, structural composition, and potential functions of soil bacterial and fungal communities in the 0–20 cm and 20–40 cm layers under three treatments: no straw return (CK), straw surface mulching (SSM), and deep straw incorporation (DSI). Soil nutrients and pH were also integrated to examine their relationships with microbial community structure. Relative to CK, straw return reduced the loss of soil organic matter (SOM) and available phosphorus (AP) in both soil layers. SOM under SSM was 17.3% and 17.6% higher than under DSI in the 0–20 and 20–40 cm layers, respectively, and AP was 22.8% higher in the surface layer. The fungal richness index increased significantly after straw return, whereas bacterial richness and diversity showed no significant changes. Analysis based on β-diversity community structure indicated that different straw return practices had a greater effect on fungal community structure than on bacterial community structure. As for community composition, the dominant microbial taxa were the same among the different straw return practices. In the surface soil, the relative abundances of microbial groups such as Bacillota and Cephalotrichum showed an increasing trend under straw mulching and deep straw incorporation, but the differences were not statistically significant. FAPROTAX-based predictions of bacterial functions indicated that straw return was associated with differences in the predicted potential for soil carbon and nitrogen metabolism. In terms of carbon cycling, the predicted potential for labile carbon (e.g., cellulose and xylan) decomposition in the surface soil was higher under SSM, whereas the predicted potential for recalcitrant carbon (e.g., lignin and hydrocarbons) degradation was higher under DSI. For nitrogen cycling, the predicted potentials for nitrogen fixation and nitrate reduction showed declining trends in the surface soil, whereas those for nitrogen fixation and denitrification showed increasing trends in the deeper soil. Ordination analyses indicated that alkali-hydrolyzable nitrogen (AN) and AP were the environmental factors most consistently associated with microbial community structure (q &lt; 0.05 in all four datasets), whereas SOM was associated only in the surface layer and pH only in the bacterial datasets. The db-RDA models explained 64.9–70.3% of the variation but none was significant after adjustment for the number of explanatory variables (R2adj = 0.06–0.21; p = 0.18–0.41). In summary, straw mulching was associated with a higher predicted potential for labile carbon decomposition in the surface soil, thereby favoring surface soil fertility and slowing the decline of SOM. In contrast, deep straw incorporation was associated with higher fungal richness than CK and with a higher predicted nitrogen-cycling potential in the deeper layer.</div></details>
+</div>
+<div class="card"><div class="title">Fine‐Scale Edaphic Variations Shape Woody Species Composition and Influence Stand and Stem Growth on Serpentine Soils in Central Japan<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Keigo Higuchi, Yoichi Watanabe, Shiho Yagi, T. Okada, K. Asahi...</div>
+<div class="meta-line">Venue: Ecological Research</div>
+<div class="meta-line">Published: 2026-12-03</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/b3f272616a508fa0ae16bb6459ad9fe735968fff">Abs</a> · <a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1440-1703.70160">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ Serpentine forests typically comprise open woodlands with sparse canopy trees. However, some serpentine areas support closed‐canopy forests, providing opportunities to examine how edaphic heterogeneity shapes woody community structure and growth. We conducted three consecutive censuses of all woody stems ≥ 1 cm in diameter at breast height in a 0.32‐ha serpentine forest in Tsugeno, central Japan, along with measurements of fine‐scale soil properties, light availability, and litter mass. Woody assemblages were classified, and relationships among community composition, environmental factors, and the annual relative growth rates of the stand and of stems of major species were evaluated. The censuses revealed a heterogeneous woody community whose species composition was largely structured by edaphic gradients, including soil pH, cation levels, and gravel content. Stand basal area (BA) increased during the study period, whereas stem density declined because mortality exceeded recruitment. In contrast, serpentine‐dependent shrubs declined in both stem density and BA, likely owing to competitive suppression under the low‐light conditions of the closed canopy. Growth rates of most major species were influenced primarily by physical soil properties, light availability, and stand BA rather than by soil chemical attributes. The Tsugeno forest appears to represent a transitional ecosystem in which soil development reduces serpentine stress, enabling the coexistence of serpentine‐dependent and common species. These findings highlight that factors influencing species composition and growth differ at fine spatial scales within woody communities on serpentine soils. Conservation efforts should therefore account for the effects of canopy closure and microhabitat heterogeneity on rare serpentine shrubs.</div></details>
+</div>
+<div class="card"><div class="title">Assessment of Soil Health Quality and Strategies for Soil Protection and Improvement in the Black Soil Region of Northeast China<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Hao-Yan Liu, Song-Min Wang, Li-Ming Jiang, Hao Wu, Li-Chang Wang...</div>
+<div class="meta-line">Venue: Agronomy</div>
+<div class="meta-line">Published: 2026-12-03</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/077240e2eb48fcd07be97da3284df3e233404c8b">Abs</a> · <a href="https://www.mdpi.com/2073-4395/16/23/2448/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">The Northeast China Black Soil Region is an important grain-producing area in China, but intensive cultivation and unsustainable management practices are accelerating the decline in soil health. In this study, we developed a soil health evaluation framework using principal component analysis and membership functions, identified the key influencing factors with a random forest model, and constructed a regression model. Soil samples from 75 sampling sites were used to develop the model. Combined with 2019 soil quality data, the model was used to calculate the soil health index (SHI) for more than 70,000 assessment units. The results showed that soil organic matter, pH, mean annual temperature, precipitation, elevation, and soil type were the main factors influencing soil health. Among the linear, quadratic polynomial, and square-root models, the linear model performed best (R2 = 0.592; mean deviation = 4.088%) and showed no multicollinearity. Soil health differed significantly across the six subregions. In the Greater and Lesser Khingan Mountains, healthy soils covered 26,030.98 km2, or 93.0% of the subregion, whereas in the Liaohe Plain, they covered only 77.62 km2, or 0.2%. Healthy soils accounted for 86.4%, 56.8%, 12.3%, and 24.0% of the Sanjiang Plain, Songnen Plain, western sandy area, and Changbai Mountains region, respectively. Overall, soil health varied markedly across the Northeast China Black Soil Region, calling for region-specific management. In the Greater and Lesser Khingan Mountains and the Sanjiang Plain, management should prioritize conservation-oriented land use and reduced tillage disturbance. In the Liaohe Plain and the central and southern Songnen Plain, straw return and soil-test-based fertilization should be strengthened in areas with low soil health. In the Changbai Mountains and eastern Liaoning, soil and water conservation measures such as contour farming should be adopted. In the western sandy area, wind erosion should be controlled through straw mulching and the maintenance of farmland shelterbelts.</div></details>
+</div>
+<div class="card"><div class="title">Hydrochemical Controls on Carboxylated Nanoplastic Transport in a Farmland-Derived Sandy Soil: Roles of Low-Molecular-Weight Organic Acids and Soil Surface Reactivity<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Shuang-Cheng Tang, Zheng-Han Yu, Lu-Jiang Xu, Yu-Qian Jin, Tao-Tao Lu</div>
+<div class="meta-line">Venue: Sustainability</div>
+<div class="meta-line">Published: 2026-12-03</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/20c8c30e9fad60f02d652fa9bdf680ebefbf285d">Abs</a> · <a href="https://www.mdpi.com/2071-1050/18/23/12379/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Plastic residues in protected cultivation may release nanoplastics into agricultural soils, where root-derived low-molecular-weight organic acids (LMWOAs) can alter particle mobility. Thus, the transport of carboxyl-modified polystyrene nanoplastics (PSNPs-COOH) was examined in saturated columns packed with a pretreated sandy fraction from farmland soil under varying LMWOAs, pH, ionic strength, and background anion conditions. Tartaric acid (TA), glycolic acid (GA), and formic acid (FA) were selected as representative LMWOAs with contrasting molecular structures. Breakthrough curves were interpreted using zeta potentials and Derjaguin–Landau–Verwey–Overbeek (DLVO) calculations. Raising pH from 4.0 to 7.0 enhanced transport by increasing the negative charge of both PSNPs-COOH and sandy soil, increasing the interaction-energy barrier, and weakening particle attachment. In contrast, increasing NaCl concentration from 3 to 5 mM suppressed transport by screening surface charges, compressing the electrical double layer, and increasing collector efficiency. Background-salt formulations also affected mobility, with transport generally following NaCl &gt; Na3PO4 &gt; Na2SO4 at the same salt concentration; this comparison reflects combined solution-chemistry and surface effects. Across hydrochemical conditions, LMWOAs promoted PSNPs-COOH transport in the order TA &gt; GA &gt; FA by strengthening negative surface charge and interfacial repulsion between nanoplastics and sandy soil. Thus, LMWOAs may promote nanoplastic mobility through both particle stabilization and modification of soil-derived collector surfaces. Validation in intact soils with living roots and weathered agricultural plastics is needed to determine implications for root-zone redistribution and leaching, and thus for the sustainable management of agricultural soils.</div></details>
+</div>
+<div class="card"><div class="title">Preparation and study of zeolitic nanoporous materials containing various cation-substituted nitrates<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: G. Tsintskaladze, M. Zautashvili, T. Sharashenidze, M. Dzagania, G. R. Antia...</div>
+<div class="meta-line">Venue: Himia, Fizika ta Tehnologia Poverhni</div>
+<div class="meta-line">Published: 2026-12-03</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/748fd090f910e09f8ed4390da48b58c2c9bc9e44">Abs</a> · <a href="https://cpts.com.ua/index.php/cpts/article/download/922/869">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">At all stages of growth and development, plants require nutrients, which are primarily supplied by organic and mineral fertilizers. However, the effectiveness of mineral fertilizers, especially nitrogen fertilizers, is low because, after application to the soil, a significant portion is washed away or evaporates, resulting in a low utilization rate. Added to this is the environmental factor, which manifests itself in the pollution of wastewater after fertilization.
+
+The main and important feature of the structure of zeolites is a system of intracrystalline pores and channels, where ion exchange, occlusion and release of small molecules easily occur. As a result, zeolite acquires high adsorption and desorption capacity.
+
+A new zeolite nanoporous material saturated with nitrate ions, obtained by an original method, is proposed. Its structure, composition and properties have been studied using physicochemical research methods. It has been found that the obtained nanoporous material retains its zeolite structure and represents a capsule into which ions of monovalent (NH4+, K+, Na+) cation-containing salts of nitric acid are introduced in the form of ions. The mechanism of nitrate ion release from the obtained zeolite nanoporous material was instified by IR-spectroscopy. Encapsulation of NH4+ and NO3– ions prevents their leaching and evaporation. This type of nanoporous material allows for the regulation of the gradual transfer of nitrates into the soil and minimises their loss; the introduction of such material into the soil ensures the supply of nitrogen to plants throughout the growing season. The use of such material minimises the negative impact of nitrogen fertilisers on the environment and maximises their utilisation rate.</div></details>
+</div>
+<div class="card"><div class="title">Effects of Ageratina adenophora Invasion on Soil Nutrients, Enzyme Activities, and Soil Microbial Community Composition and Function in the Karst Region of Central Guizhou<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Jia-Wei Wu, Jia-Guo Wang, Chun-Guang Ren, Qing-Xiong Yang</div>
+<div class="meta-line">Venue: Microorganisms</div>
+<div class="meta-line">Published: 2026-12-03</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/81bc252c545d025fe39f509d9f8819b737342c07">Abs</a> · <a href="https://www.mdpi.com/2076-2607/14/12/2831/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Karst ecosystems are fragile and vulnerable to plant invasion, yet how Ageratina adenophora invasion affects soil nutrient cycling and microbial communities, and the plant–soil–microbe feedback involved, remains poorly understood. We examined how invasion regulates soil nutrient cycling, enzyme activities, and microbial community composition and function in central Guizhou karst ecosystems, and whether the changes support a plant–soil–microbe feedback loop. Four invasion gradients were established in Guanling County (CK, uninvaded; L, 10–30% cover; M, 30–60%; H, 60–90%), and soil nutrients, enzyme activities, metagenomic profiles, and vegetative-organ nutrients of A. adenophora and native Artemisia argyi were analysed. Key results: (1) microbial composition, structure and diversity differed significantly between invaded and uninvaded soils, but not among L, M and H; (2) invaded soils had significantly higher SOC, TN, pH, sucrase and urease activities than CK; (3) Shannon diversity (H′) and Pielou evenness (J) were significantly lower, and Verrucomicrobia and Candidatus Eisenbacteria were significantly enriched; and (4) functional genes K13038 and K00639 correlated significantly with invasion intensity, carbohydrate metabolism genes GT10 and CBM4 were 1.5- and 1.7-fold more abundant, and stress resistance gene merG 2.3-fold more abundant. These changes collectively suggest that invasion increases SOC/TN and sucrase/urease activity, restructures microbial communities, and enriches carbohydrate metabolism- and stress resistance-related genes, patterns consistent with, but not confirming, a self-reinforcing feedback loop requiring experimental verification.</div></details>
+</div>
+<div class="card"><div class="title">Online Soil
+Column Chromatography Coupled with Mass
+Spectrometry for Studying Sorption of Per- and Polyfluoroalkyl Substances
+and Other Organic Contaminants<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Anh T. Ngoc Do, N. Fujitake, S. Endo</div>
+<div class="meta-line">Venue: Environmental Science &amp;amp;
+Technology Letters</div>
+<div class="meta-line">Published: 2026-12-03</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/f3277712708cbf087e8ddf621a99bdd8487417ab">Abs</a> · <a href="https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15008369/v3">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ Soil column chromatography (SCC) has been used to investigate the sorption of organic compounds in soils. However, its application has been restricted to compounds with UV or fluorescence activity, excluding many environmentally relevant compounds including numerous per- and polyfluoroalkyl substances (PFAS). Here, SCC was directly coupled with mass spectrometry (MS) to investigate the sorption of PFAS and other organic compounds. Using peat as model soil organic matter, the SCC–MS method demonstrated high repeatability and yielded organic carbon-normalized sorption coefficients (Koc) consistent with those obtained using UV detection. For neutral compounds and acids with high pKa, Koc values were minimally influenced by pH or electrolyte composition, indicating that SCC–MS with ammonium formate as the electrolyte can provide environmentally representative Koc data. In contrast, Koc of anionic compounds increased with decreasing pH and increasing ionic strength, consistent with enhanced charge screening and reduced electrostatic repulsion. For anionic PFAS, the Koc values measured here were lower than Koc values obtained with mineral soils and closer to those with peat in the literature. Together, these results demonstrate the applicability of SCC–MS as a tool for evaluating soil sorption, while highlighting the need to address limitations such as incompatibility with nonvolatile salts.</div></details>
+</div>
+<div class="card"><div class="title">Red Soil as an Effective Adsorbent for Cadmium (II) Ion: An Isothermal Equilibrium Study<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Manoj Dhouni, R. P. Goswami, Ritu Pathak</div>
+<div class="meta-line">Venue: Afinidad. Journal of Chemical Engineering Theoretical and Applied Chemistry</div>
+<div class="meta-line">Published: 2026-12-03</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/68114544f6b96878333eb76820e0684853744530">Abs</a> · <a href="https://raco.cat/index.php/afinidad/article/download/980000013893/553203">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Life cannot exist without water and the problem of water pollution continues to worsen with each passing day. Heavy metal ions in water are a serious concern today due to the growth of globalization and technological advancement. Given their harmful and potentially cancer-inducing characteristics, heavy metals are considered major hazardous substances, capable of causing long-term harm to the environment and biological systems. Protecting a healthy environment demands urgent measures to deal with this concern. In this research work examines the adsorption isotherms of cadmium (II) ions on red mineral soil. Red mineral soil has been used as an adsorbent for treating cadmium-contaminated synthetic wastewater. The adsorption and adsorption isotherm study has been conducted considering factors such as pH level, starting metal ion concentration, amount of dosage, contact period, and temperature. The equilibrium adsorption data were analyzed using Freundlich, Langmuir, and Temkin isotherm models. The Freundlich, Langmuir, and Temkin models exhibited regression coefficients (R²) of 0.856, 0.530, and 0.909, respectively. Among the investigated models, the Temkin isotherm demonstrated comparatively better agreement with the experimental adsorption data, suggesting the significance of adsorbate–adsorbent interactions during Cd(II) adsorption onto the heterogeneous surface of red soil.</div></details>
+</div>
+<div class="card"><div class="title">Soil quality dynamics across a landslide profile from intact slopes to displaced material and bedrock<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Gheorghe Roșian, R. Bălc, Roxana Moga, Ștefan Șfabu, Tudor Osiescu...</div>
+<div class="meta-line">Venue: SOIL</div>
+<div class="meta-line">Published: 2026-12-03</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/6c9e0de6f5497ef6076aba862302469077c79d15">Abs</a> · <a href="https://soil.copernicus.org/articles/12/1249/2026/soil-12-1249-2026.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ Landslides modify soil systems by disrupting pedogenic processes, altering physical structure, and redistributing chemical constituents. To assess these effects and address key knowledge gaps, this study examines soil quality dynamics along a geomorphological transect crossing intact slopes, displaced landslide material, and parent substrate in the Transylvanian Basin. A suite of physico-chemical, together with magnetic parameters, considered herein as a previously underutilized yet promising proxy for soil degradation, was analysed to identify the soil properties most affected by landsliding, test for statistically significant contrasts between disturbed and undisturbed soils, and determine the most reliable indicators of soil degradation. Magnetic properties showed the clearest diagnostic response: mass-specific and frequency-dependent susceptibility were markedly reduced within the landslide, reflecting the removal or mixing of magnetically enriched horizons. Landslide-affected soils exhibited higher median bulk density (BD), although the between-zone differences were not statistically significant after adjustment, together with significantly lower organic matter (OM) and magnetic susceptibility (MS) (
+ χ
+ lf) and significantly higher electrical conductivity (EC). Differences in pH and clay content were confined to the 40–60 cm interval. These results demonstrate that landslides profoundly alter soil composition and structure, and highlight magnetic susceptibility, organic matter, and electrical conductivity as robust indicators for assessing disturbance severity. The findings provide a comprehensive framework for evaluating soil degradation in landslide-prone environments.
+</div></details>
+</div>
+<div class="card"><div class="title">Anatomical and Morphological Adaptations of Paulownia Woodmax-8 Grown in Heavy Metal-Contaminated Soils of Southeastern Kazakhstan<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Zhanar Kaldybayeva, M. Kurmanbayeva, Takhmina Kurban, A. Aldibekova, N. Yerezhepova...</div>
+<div class="meta-line">Venue: International Journal of Plant Biology</div>
+<div class="meta-line">Published: 2026-12-03</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/1b4de0d2075f8bbcccb83c15c860183fe43ca55f">Abs</a> · <a href="https://www.mdpi.com/2037-0164/17/12/141/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">This study investigated the agrochemical properties of soil, heavy metal accumulation in root biomass, and structural/morphological adaptations of Paulownia Woodmax-8 cultivated under environmental conditions in southeastern Kazakhstan. The experimental soil exhibited an alkaline reaction (pH 8.45), organic matter (humus) content of 3.98%, and low total water-soluble salt concentrations (0.050%). Soil concentrations of Zn, Cu, Cd, and Pb were 228.0, 68.8, 1.20, and 4.40 mg/kg, respectively. Analysis of Paulownia Woodmax-8 root biomass revealed accumulation levels of 39.18 ± 0.47 mg/kg for Zn, 3.47 ± 0.04 mg/kg for Pb, 2.868 ± 0.03 mg/kg for Cu, and 1.04 ± 0.01 mg/kg for Cd. Anatomical evaluation of leaves, stems, and roots demonstrated that while Paulownia maintains a fully functional dorsiventral leaf structure and main transport tissues under soil stress, heavy metal exposure induces noticeable anatomical modifications. In particular, stem cross-sections under contaminated conditions showed statistically significant reductions in epidermal, cortical, vascular bundle, and central cylinder parenchymal thicknesses compared to the control group, accompanied by visually smaller cortical cells and xylem vessels. Statistical analysis of morphological traits indicated a normal distribution across measured parameters, with stem length strongly correlating with leaf production (r = 0.764, p = 0.0009) and leaf length showing an extremely strong correlation with leaf width (r = 0.991, p &lt; 0.001). These findings highlight the anatomical plasticity and physiological resilience of Paulownia Woodmax-8, supporting its suitability for cultivation and phytoremediation in multi-stress environments.</div></details>
+</div>
+<div class="card"><div class="title">The Cadmium Paradox: Why Do Mediterranean Organisms Accumulate Lower Cd Concentrations than Related Species from the Pristine Southern Ocean?<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: R. Bargagli, E. Rota</div>
+<div class="meta-line">Venue: Pollutants</div>
+<div class="meta-line">Published: 2026-12-03</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/7c8b4c22535d41cc63a0da6df4c774fc911294e4">Abs</a> · <a href="https://www.mdpi.com/2673-4672/6/4/82/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">The Mediterranean Sea is a semi-enclosed basin that has received large amounts of heavy metals from anthropogenic and natural sources since ancient times. Due to these inputs and the basin’s unique oceanographic and bio-ecological features, many commercial fish accumulate mercury (Hg) concentrations often exceeding regulatory limits. Conversely, the cadmium (Cd) content of Mediterranean organisms is generally moderate and much lower than that of related species from the Southern Ocean, which remains almost unaffected by atmospheric deposition or anthropogenic and continental Cd inputs. This paradox is mainly due to the Cd distribution in the marine environment and its nutrient-like behaviour. Unlike Antarctic waters, which in spring flow upward, making nitrogen (N), phosphorus (P) and Cd bioavailable for intense algal blooms, Mediterranean waters are stratified and have an anti-estuarine circulation, resulting in the transfer of much larger quantities of nutrients and Cd into the Atlantic Ocean than enter the basin with surface Atlantic waters. Coastal benthic invertebrates, such as sponges, molluscs and crustaceans, are among the most heavily exposed Mediterranean organisms to Cd uptake due to industrial, agricultural, and harbour runoff. However, their total body Cd content is always lower than that of related Antarctic species. Generally, Cd bioaccumulation does not increase in fish and other benthic or demersal predators because they can detoxify and store the metal in their liver and kidneys. Similarly, in Mediterranean offshore pelagic food webs, the total body Cd content in autotrophs, micro-heterotrophs and small copepods is usually higher than in macrozooplankton, fish and other vertebrate consumers.</div></details>
+</div>
+<div class="card"><div class="title">Spatial and seasonal variability in soil quality under the influence of open solid waste dumping in Northern India<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Urvashi Kashyap, Pooja Arora</div>
+<div class="meta-line">Venue: Environmental Monitoring and Assessment</div>
+<div class="meta-line">Published: 2026-12-03</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/18835de6b7618057ed53ad9906e1cab83244754c">Abs</a></div>
+</div>
+<div class="card"><div class="title">Physiological Responses of Soybean Rhizobial Isolates to Abiotic and Agrochemical Stresses in vitro in Cote d’Ivoire<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: K. Amani, I. Abe, A. Ouattara, Guy Fernand Yao, R. N. K. Guei...</div>
+<div class="meta-line">Venue: Journal of Pure and Applied Microbiology</div>
+<div class="meta-line">Published: 2026-12-03</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/ce11778c57335d9d0aadb70d2a5759e05d312433">Abs</a> · <a href="https://doi.org/10.22207/jpam.20.4.65">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Nitrogen-fixing bacteria play a crucial role in sustainable agriculture by improving soil fertility and reducing the dependence on chemical nitrogen fertilizers. However, the efficiency and survival of rhizobial strains are strongly influenced by environmental and agrochemical stresses. The present study aimed to evaluate in vitro the tolerance of local rhizobial strains isolated from soybean (Glycine max L. Merrill) in Cote d’Ivoire to several abiotic and agrochemical stresses in order to assess their potential suitability as biofertilizers. Sixteen local soybean symbionts were tested for their tolerance to different pH levels (4–10), temperatures (4–45 °C), salinity (0%–10% NaCl), heavy metals, and various pesticides, including herbicides, fungicides, and insecticides. Results showed that all tested bacteria tolerated a broad pH range (6–10), although tolerance decreased under highly acidic conditions; only 18.75% of bacteria were able to grow at pH 4. Most isolates exhibited optimal growth between 28 and 35 °C. Salinity significantly affected bacterial growth, although several isolates tolerated up to 5% NaCl, and a few even survived at 8 to 10%. Heavy metal tolerance varied across the isolates, with Cu and Zn showing strong inhibitory effects, and Pb being tolerated by all. Pesticide assays revealed that while Glyphosate, Mancozeb, and Propineb completely inhibited bacterial growth, moderate tolerance was observed for certain herbicides and insecticides. Overall, isolates RSC310, RSC312, and RSC413 demonstrated the highest tolerance to environmental and agrochemical stresses, suggesting their potential as promising candidates for biofertilizer development for soybean cultivation.</div></details>
+</div>
+<div class="card"><div class="title">Both vegetation types and spatial environmental factors regulate forest soil carbon composition and carbon stocks<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Zhu-Feng Shao, Chuan-Xiang Yao, Jia Chen, Si-Yu Hou, Yan Xu</div>
+<div class="meta-line">Venue: Frontiers in Ecology and Evolution</div>
+<div class="meta-line">Published: 2026-12-03</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/9db7a5077ad446c61bf1b9da82867b3daf5070a9">Abs</a> · <a href="https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2026.2016501/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ The spatial distribution of forest soil carbon stocks and their influencing factors are an important basis for assessing regional forest carbon sinks. This study focused on the Langxiang Nature Reserve in China. Based on 214 soil samples collected in autumn 2024 and spring 2025, we measured soil total organic carbon (TOC), dissolved organic carbon (DOC) and related physicochemical indicators to analyze the differences and spatial distribution of soil carbon components under different forest vegetation types and tree species, estimate the soil organic carbon stock in the 0–40 cm soil layer of the study area. The results showed that the average TOC and DOC were 92,496.11 mg·kg
+ -1
+ and 143.02 mg·kg
+ -1
+ , respectively, with DOC being more variable than TOC. Both TOC and DOC showed significant spatial differences within the reserve, with high content areas mainly near the Dongzhelenghe Forest Farm in the central part of the reserve. TOC differed significantly among forest types, with mixed coniferous-broadleaf forests and deciduous broadleaf forests having significantly higher TOC than coniferous forests (P&lt;0.05). Multifactor analysis indicated that tree species composition and nitrogen were key factors explaining changes in TOC and DOC. Also, redundancy analysis showed that tree species, DN and TN had relatively high independent explanatory power. Random forest further indicated that DN and TN were the main variables affecting TOC and DOC content. The 0–40 cm soil organic carbon stock of the reserve was estimated at 10.06 Tg, with the Xibeicha Forest Farm having the highest carbon stock of 2.92 Tg. Overall, the soil carbon stock in the Langxiang Nature Reserve shows obvious spatial differences, with tree species composition and soil nitrogen status being the main factors affecting TOC and DOC changes, different carbon components responding differently to environmental conditions. These results can provide a theoretical basis for assessing soil carbon stocks in temperate natural forests in Northeast China and for managing regional forest carbon sinks.
+</div></details>
+</div>
+<div class="card"><div class="title">Dirty Play<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Alexia Barrable</div>
+<div class="meta-line">Venue: Nature</div>
+<div class="meta-line">Published: 2026-12-03</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/cc9d8a585764741939f4beeb6ae068e57cb84eb4">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Mud, muck and microbes are not hazards to be scrubbed from childhood; they can be some of its most powerful ingredients.
+
+Dirty Play makes the scientific case for letting children get gloriously, beneficially dirty. Coined by the author and microbial ecologist Jake Robinson, ‘dirty play’ is intuitive, unstructured, sensory-rich engagement with soil, mud, plants and the microbially diverse environments of the living world. Bringing together the science of play, the latest in microbiome research and the psychology of child development, this book shows that such instinctive, messy behaviour is not a problem to be managed but in fact a developmental necessity.
+
+In a hyper-clean, screen-saturated and increasingly urban world, children spend less time outdoors and far less time in contact with soil, plants and the microbes that help train their developing immune systems. Dirty Play reframes dirt as a developmental necessity rather than a danger, with consequences for immune regulation, cognitive growth, emotional resilience and a lasting connection to nature. At a moment when over-sanitisation, germophobia and biodiversity loss are reshaping both childhood and the planet, it argues that reconnecting children with nature (and its microbes) is at once a public-health opportunity and an ordinary pleasure within every family’s reach.
+
+The book ranges widely across disciplines and different parts of the animal kingdom. It travels from the play of bonobos, elephants, ravens and even bumblebees to the evolutionary journey that carried our own species out of the African savanna and into the sterile ‘urban jungle’. It follows the microbiome as it is seeded from before birth in the womb, through the birth canal and breast milk; visits the Finnish experiment in which spreading forest soil across a city nursery radically enhanced children’s immune systems within a month; and explains how a single molecule, geosmin, can embed the scent of rain and soil straight into our deepest memories.
+
+Along the way, Dirty Play traces the cultural story of dirt itself – from miasma and the four humours, to germ theory and the rise of modern germophobia – and the deep human affinity for the living world that E. O. Wilson called biophilia. It closes with a hopeful, practical vision for rewilding childhood: biophilic design, microbe-rich green spaces and school grounds, and towns and cities planned with children and their invisible companions in mind.
+
+This book is for:
+ • Parents and caregivers seeking evidence-based guidance
+ • Early childhood educators and forest school practitioners
+ • Readers of popular science curious about play, immunity, and ecology
+ • Health professionals and policymakers interested in child wellbeing
+ • Advocates of nature-based learning and sustainability</div></details>
+</div>
+</div>
+<details style="margin-top:16px" class="detail"><summary>History</summary>
+<div class="history-list">
+
+</div>
+</details>
+<div class="footer">Generated by article_tracker</div>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  function apply(t){
+    if(t==='dark')root.setAttribute('data-theme','dark');
+    else if(t==='light')root.removeAttribute('data-theme');
+    else{
+      if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)
+        root.setAttribute('data-theme','dark');
+      else root.removeAttribute('data-theme');
+    }
+  }
+  var t=localStorage.getItem('theme')||'light';
+  if(!['light','dark','auto'].includes(t))t='light';
+  apply(t);
+  window.__toggleTheme=function(){
+    var cur=localStorage.getItem('theme')||'light';
+    if(cur==='light')cur='dark';
+    else if(cur==='dark')cur='auto';
+    else cur='light';
+    localStorage.setItem('theme',cur);apply(cur);
+    var el=document.getElementById('theme-label');
+    if(el)el.textContent=cur.toUpperCase();
+  };
+  window.__expandAll=function(open){
+    document.querySelectorAll('details').forEach(function(d){d.open=!!open});
+  };
+})();
+</script>
+</body>
+</html>
