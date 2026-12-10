@@ -28334,5 +28334,125 @@
   "doi:10.1080/15226514.2026.2770696": {
     "source": "top_journal",
     "title": "An integrative machine learning framework revealing biogeochemical drivers and predicting metal uptake by Helianthus annuus under organic amendments in contaminated soils."
+  },
+  "arxiv:2612.04927": {
+    "source": "top_journal",
+    "title": "Geometry-Aware Neural Rendering for High-Resolution Novel View Synthesis"
+  },
+  "arxiv:2612.06255": {
+    "source": "top_journal",
+    "title": "Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes"
+  },
+  "arxiv:2612.15426v1": {
+    "source": "arxiv",
+    "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting"
+  },
+  "arxiv:2612.13496v2": {
+    "source": "arxiv",
+    "title": "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions"
+  },
+  "arxiv:2612.08286v2": {
+    "source": "arxiv",
+    "title": "Triangulation-Guided and Adaptive Matching for 3DGS Surface Reconstruction"
+  },
+  "arxiv:2612.06591": {
+    "source": "top_journal",
+    "title": "Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data"
+  },
+  "arxiv:2612.14477v1": {
+    "source": "arxiv",
+    "title": "HeteroGS : Heterogeneous GPU-DLA Acceleration for Real-Time 3D Gaussian Splatting on Edge Devices"
+  },
+  "arxiv:2612.08790v3": {
+    "source": "arxiv",
+    "title": "PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting"
+  },
+  "arxiv:2612.15485v1": {
+    "source": "arxiv",
+    "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion"
+  },
+  "arxiv:2612.15179v1": {
+    "source": "arxiv",
+    "title": "AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction"
+  },
+  "arxiv:2612.14568v1": {
+    "source": "arxiv",
+    "title": "Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos"
+  },
+  "arxiv:2612.14400v1": {
+    "source": "arxiv",
+    "title": "Pictorial Bias in Two-View Feed-Forward 3D Reconstruction"
+  },
+  "arxiv:2612.14077v1": {
+    "source": "arxiv",
+    "title": "Tartan*: Scaling Multimodal Perception with 100h of Radar, Thermal, and Event Data"
+  },
+  "arxiv:2612.13812v1": {
+    "source": "arxiv",
+    "title": "C-WARP: Confidence-Aware World-Action-Reward Prediction for Long-Range Visual Servoing on Nonholonomic Robots"
+  },
+  "arxiv:2612.09386v2": {
+    "source": "arxiv",
+    "title": "EgoMax3D: Evidence-Guided Correction of High-Uncertainty Joints for Egocentric Full-Body 3D Reconstruction"
+  },
+  "arxiv:2612.15172v1": {
+    "source": "arxiv",
+    "title": "Adaptive Spatial Reasoning with Evolving Visual Expert Selection"
+  },
+  "arxiv:2612.14907v1": {
+    "source": "arxiv",
+    "title": "RectifiedSF: Mamba-Fused Rectified Flow for Point Cloud Scene Flow Estimation"
+  },
+  "arxiv:2612.14862v1": {
+    "source": "arxiv",
+    "title": "$π^2$: A Simple Framework for 2D-to-3D Registration"
+  },
+  "arxiv:2612.14840v1": {
+    "source": "arxiv",
+    "title": "DUO: Detailing Unknown Objects via Active Mapping on Online Semantic Gaussian Splatting"
+  },
+  "arxiv:2612.14184v1": {
+    "source": "arxiv",
+    "title": "PUG: Prior-Guided Anisotropy for Expressive 3D Gaussian Human Avatars"
+  },
+  "doi:10.5194/isprs-archives-l-m-1-2026-491-2026": {
+    "source": "top_journal",
+    "title": "3D Reconstruction and Point Cloud Classification of Urban Low Vegetation Using Multi-Elevation Terrestrial Imagery and Deep Learning"
+  },
+  "doi:10.1117/12.3134756": {
+    "source": "top_journal",
+    "title": "Intelligent sea ice detection method based on the fusion of ship‑borne active and passive optical data"
+  },
+  "doi:10.1117/12.3121625": {
+    "source": "top_journal",
+    "title": "An adaptive sensor fusion strategy for space object classification under asynchronous inputs and modality over-reliance"
+  },
+  "doi:10.1117/12.3121626": {
+    "source": "top_journal",
+    "title": "Efficient LiDAR-radar fusion for space object classification via geometry-aware state space models"
+  },
+  "arxiv:2612.04915": {
+    "source": "top_journal",
+    "title": "Wayfarer: Expanding Explorable 3D Worlds via Consistency-Driven Image Generation"
+  },
+  "arxiv:2612.15409v1": {
+    "source": "arxiv",
+    "title": "Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time"
+  },
+  "arxiv:2612.15210v1": {
+    "source": "arxiv",
+    "title": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs"
+  },
+  "arxiv:2612.15134v1": {
+    "source": "arxiv",
+    "title": "Scorer-Constrained Residual Feature Adaptation for LiDAR Out-of-Distribution Detection"
+  },
+  "arxiv:2612.14377v1": {
+    "source": "arxiv",
+    "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation"
+  },
+  "arxiv:2612.14275v1": {
+    "source": "arxiv",
+    "title": "R2V-LiDARGen: Cross-Embodiment LiDAR Generation from Roadside Infrastructure to Vehicles"
   }
 }
