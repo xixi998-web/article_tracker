@@ -28650,5 +28650,37 @@
   "arxiv:2612.12609v1": {
     "source": "arxiv",
     "title": "HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning"
+  },
+  "doi:10.3390/agriculture16232683": {
+    "source": "top_journal",
+    "title": "Yellow Phosphorus Slag-Based Combined Amendments Alleviate Constraints in Acidic Red Soil and Improve Soil Quality: Field Evidence from Three Consecutive Cropping Seasons"
+  },
+  "doi:10.1088/2515-7620/aeca92": {
+    "source": "top_journal",
+    "title": "Impact of Liming on Soil Carbon Dioxide Fluxes from Oil Palm Cultivation in Tropical Peatland"
+  },
+  "doi:10.1111/gcbb.70206": {
+    "source": "top_journal",
+    "title": "Effects of Combined Biochar and Basanite Application on Short‐Term Glucose‐Priming and Long‐Term Soil Carbon Stability"
+  },
+  "doi:10.1007/s10705-026-10546-5": {
+    "source": "top_journal",
+    "title": "Editorial: enhanced rock weathering in agroecosystems"
+  },
+  "doi:10.3390/agronomy16232458": {
+    "source": "top_journal",
+    "title": "Effects of Biochar Application Rate on Soil Water Retention and Hydraulic Properties in a Kentucky Silt Loam"
+  },
+  "doi:10.1002/tox.70218": {
+    "source": "top_journal",
+    "title": "Based on the Nematode Community Structure, Soil Food Web Condition and Function Remain Stable and Well-Structured in Cacao Farms Regardless of Chemical Applications."
+  },
+  "doi:10.1016/j.jhazmat.2026.144399": {
+    "source": "top_journal",
+    "title": "Pre-associated fulvic acid enhances arsenate retention by ferrihydrite but weakens arsenic immobilization in flooded paddy soil."
+  },
+  "doi:10.1007/s10653-026-03553-6": {
+    "source": "top_journal",
+    "title": "Lithological controls on heavy metal vertical distribution and inter-element coupling in Dabie Mountain soil profiles"
   }
 }
