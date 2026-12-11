@@ -28530,5 +28530,125 @@
   "doi:10.53061/nrzt9916": {
     "source": "top_journal",
     "title": "Dirty Play"
+  },
+  "arxiv:2612.17335v1": {
+    "source": "arxiv",
+    "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval"
+  },
+  "doi:10.1117/12.3132971": {
+    "source": "top_journal",
+    "title": "Continuous velocity field networks for dynamic 3D reconstruction"
+  },
+  "arxiv:2612.07129": {
+    "source": "top_journal",
+    "title": "LiV3R: Unified Feed-Forward Transformer for Universal Registration Across LiDAR and Vision"
+  },
+  "arxiv:2612.07916": {
+    "source": "top_journal",
+    "title": "SDFer: A Feed Forward Signed Distance Function Model"
+  },
+  "doi:10.1109/lra.2026.3754361": {
+    "source": "top_journal",
+    "title": "Learning LiDAR-Derived Tree Geometry From RGB-D Toward Leaf Area Estimation"
+  },
+  "arxiv:2612.16838v1": {
+    "source": "arxiv",
+    "title": "TimeResGS: Temporally Resamplable 4D Gaussian Splatting for Volumetric Video"
+  },
+  "arxiv:2612.16209v1": {
+    "source": "arxiv",
+    "title": "Splat2View: Learning Viewpoint Utility Fields for 3D Gaussian Splatting"
+  },
+  "arxiv:2612.16139v1": {
+    "source": "arxiv",
+    "title": "MirR3R: Enabling Mirror Reflection Understanding in Feed-Forward 3D Reconstruction"
+  },
+  "arxiv:2612.17098v1": {
+    "source": "arxiv",
+    "title": "INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins"
+  },
+  "arxiv:2612.16999v1": {
+    "source": "arxiv",
+    "title": "Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision"
+  },
+  "arxiv:2612.16948v1": {
+    "source": "arxiv",
+    "title": "MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing"
+  },
+  "arxiv:2612.16687v1": {
+    "source": "arxiv",
+    "title": "Lifting 2D Stylizers to 3D: Plug-and-Play Style Transfer for Gaussian Splatting"
+  },
+  "arxiv:2612.16671v1": {
+    "source": "arxiv",
+    "title": "BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion"
+  },
+  "arxiv:2612.16144v1": {
+    "source": "arxiv",
+    "title": "Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning"
+  },
+  "arxiv:2612.17126v1": {
+    "source": "arxiv",
+    "title": "Boosting Driving World Models with LiDAR Supervision"
+  },
+  "arxiv:2612.15134v2": {
+    "source": "arxiv",
+    "title": "Scorer-Constrained Residual Feature Adaptation for LiDAR Out-of-Distribution Detection"
+  },
+  "arxiv:2612.14275v2": {
+    "source": "arxiv",
+    "title": "R2V-LiDARGen: Cross-Embodiment LiDAR Generation from Roadside Infrastructure to Vehicles"
+  },
+  "arxiv:2612.17096v1": {
+    "source": "arxiv",
+    "title": "Quantised GBP: Information Theoretic Compression For Multi-Robot Communication"
+  },
+  "arxiv:2612.16913v1": {
+    "source": "arxiv",
+    "title": "SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes"
+  },
+  "arxiv:2612.16721v1": {
+    "source": "arxiv",
+    "title": "NeuSOGA2.5D: Multi-View Neuro-Symbolic Implicit Geometric Abstraction"
+  },
+  "arxiv:2612.16541v1": {
+    "source": "arxiv",
+    "title": "LEO-Gaussian: Structure-First Lagrangian-Eulerian Radiative Gaussian Splatting for Continuous-Time Tomographic Reconstruction"
+  },
+  "arxiv:2612.15805v1": {
+    "source": "arxiv",
+    "title": "UDH: Uncertainty-driven Depth Hypotheses for Sparse-View Gaussian Splatting"
+  },
+  "arxiv:2612.15486v1": {
+    "source": "arxiv",
+    "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction"
+  },
+  "arxiv:2612.14409v1": {
+    "source": "arxiv",
+    "title": "MapLift: Multi-View Pointmap Prediction from Orthorectified Satellite Imagery"
+  },
+  "arxiv:2612.14392v1": {
+    "source": "arxiv",
+    "title": "SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM"
+  },
+  "arxiv:2612.14082v1": {
+    "source": "arxiv",
+    "title": "Fused LiDAR-Altimeter Hazard Segmentation for Europa Landing Under Radiation-Degraded Sensing Conditions"
+  },
+  "arxiv:2612.14063v1": {
+    "source": "arxiv",
+    "title": "Learn from Color, Deploy without it: Open-Vocabulary LiDAR Segmentation across Sensors"
+  },
+  "arxiv:2612.13794v1": {
+    "source": "arxiv",
+    "title": "2D Gaussian Splatting for Semantic Segmentation via Discrete-to-Continuous Representation toward Boundary-Preserving Feature Upsampling"
+  },
+  "arxiv:2612.12714v1": {
+    "source": "arxiv",
+    "title": "Journey Dataset: Connecting Scenes and Motion Along a 400km Walk"
+  },
+  "arxiv:2612.12609v1": {
+    "source": "arxiv",
+    "title": "HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning"
   }
 }
