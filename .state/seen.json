@@ -28802,5 +28802,41 @@
   "doi:10.1145/3828611.3845652": {
     "source": "top_journal",
     "title": "SplitCAD: A Split-2D/3D CAD Program for Rapid Design of 3D-Printed Mechanical Parts by Novice Users"
+  },
+  "doi:10.1016/j.jenvman.2026.131498": {
+    "source": "top_journal",
+    "title": "Hydrogel-templated nutrient-rich biochar enabled by superheated steam carbonization for saline-alkali soil remediation."
+  },
+  "doi:10.3390/agronomy16232469": {
+    "source": "top_journal",
+    "title": "Effects of Tillage Practices and Biochar Application Rates on Soil Properties and Greenhouse Gas Emissions in Black Soil Farmland of the Northern Songnen Plain, Northeast China"
+  },
+  "doi:10.1117/12.3120852": {
+    "source": "top_journal",
+    "title": "Carbon farming practices in cereal crops: effects of compost and straw application on soil health"
+  },
+  "doi:10.3390/agronomy16232470": {
+    "source": "top_journal",
+    "title": "Effects of Paenibacillus mucilaginosus Inoculation on Maize Growth, Soil Properties, and Rhizosphere Bacterial Community"
+  },
+  "doi:10.36462/h.biosci.202606": {
+    "source": "top_journal",
+    "title": "Soil properties, culturable bacterial abundance and RAPD- based microbial diversity under three cropping patterns in Tada-U Township, Mandalay Region, Myanmar"
+  },
+  "doi:10.1007/s11104-026-09242-8": {
+    "source": "top_journal",
+    "title": "Trichoderma enhances salt tolerance in Paeonia ostii ‘Fengdan’ by regulating the rhizosphere soil environment and physiological mechanisms"
+  },
+  "doi:10.15294/sji.v13i4.64229": {
+    "source": "top_journal",
+    "title": "Model Selection or More Data? A Factorial Simulation Study of Machine Learning Classifiers for Crop Disease Prediction Under Data Scarcity"
+  },
+  "doi:10.48175/ijarsct-41380": {
+    "source": "top_journal",
+    "title": "KRUSHI MITRA AI"
+  },
+  "doi:10.3390/su182312441": {
+    "source": "top_journal",
+    "title": "Geospatial Risk Assessment of Potentially Toxic Elements in Arid Agricultural Soils Using PXRF and Random Forest"
   }
 }
