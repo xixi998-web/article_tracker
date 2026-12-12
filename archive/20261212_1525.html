@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Tracker</title>
+<style>:root{--acc:#16a34a}</style>
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--text:#0f172a;--muted:#667085;--border:#e5e7eb;--acc:#2563eb}
+:root[data-theme="dark"]{--bg:#0b0f17;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--border:#1f2937;--acc:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6}
+.container{max-width:900px;margin:0 auto;padding:18px}
+.header{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:8px 0 16px;flex-wrap:wrap}
+h1{font-size:22px;margin:0}
+.badge{font-size:12px;color:#111827;background:var(--acc);padding:2px 8px;border-radius:999px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.title{font-weight:700;margin:0 0 6px 0;font-size:18px}
+.meta-line{color:var(--muted);font-size:13px;margin:2px 0}
+.links a{color:var(--acc);text-decoration:none;margin-right:12px}
+.links a:hover{text-decoration:underline}
+.detail{margin-top:10px;background:rgba(2,6,23,.03);border:1px solid var(--border);border-radius:10px;padding:8px 10px}
+summary{cursor:pointer;color:var(--acc)}
+.mono{white-space:pre-wrap;background:rgba(2,6,23,.03);border:1px solid var(--border);padding:10px;border-radius:10px}
+.tier-badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px}
+.tier-core{background:#dbeafe;color:#1d4ed8}
+.tier-proxy{background:#fef3c7;color:#92400e}
+.tier-eco{background:#d1fae5;color:#065f46}
+.tier-noise{background:#f3f4f6;color:#6b7280}
+[data-theme="dark"] .tier-core{background:#1e3a5f;color:#93c5fd}
+[data-theme="dark"] .tier-proxy{background:#422006;color:#fbbf24}
+[data-theme="dark"] .tier-eco{background:#064e3b;color:#6ee7b7}
+[data-theme="dark"] .tier-noise{background:#374151;color:#9ca3af}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--border);background:var(--card);padding:6px 10px;border-radius:10px;cursor:pointer;color:var(--text)}
+.btn:hover{border-color:var(--acc)}
+.hr{height:1px;background:var(--border);margin:14px 0}
+.history-list a{display:block;color:var(--acc);text-decoration:none;margin:4px 0}
+.history-list a:hover{text-decoration:underline}
+.footer{color:var(--muted);font-size:13px;margin:20px 0 10px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>Paper Tracker</h1>
+<div style="display:flex;gap:10px;align-items:center">
+
+<div class="controls">
+  <button class="btn" onclick="__toggleTheme()">Theme: <span id="theme-label" style="margin-left:6px">AUTO</span></button>
+  <button class="btn" onclick="__expandAll(true)">Expand All</button>
+  <button class="btn" onclick="__expandAll(false)">Collapse All</button>
+</div>
+<span class="badge">2026-12-12 15:25 · Core 8 · Proxy 0 · Eco 1</span>
+</div>
+</div>
+<div class="hr"></div>
+<div class="row">
+<div class="card"><div class="title">Hydrogel-templated nutrient-rich biochar enabled by superheated steam carbonization for saline-alkali soil remediation.<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">7</span></div>
+<div class="meta-line">Authors: Mei Liu, Chao-Zhen Xu, Peng-Hao Sun, He Liu, Xu Xu...</div>
+<div class="meta-line">Venue: Journal of environmental management</div>
+<div class="meta-line">Published: 2026-12-05</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/04321e398d3d302e878c80c7afeb3f80fd76505f">Abs</a> · <a href="https://doi.org/10.2139/ssrn.6962542">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">The growing demand for sustainable agriculture necessitates effective strategies for simultaneous desalination and nutrient regulation in saline-alkali soils. Herein, a hydrogel-templated superheated steam carbonization (HTSSC) strategy was developed to fabricate nutrient-enriched porous biochar under relatively mild thermal conditions (240 °C). During HTSSC, the poly(acrylic acid) (PAA) hydrogel retained moisture around the biomass and facilitated the formation of a superheated steam atmosphere. The obtained biochar (HTBC) exhibited a well-developed interconnected porous structure and abundant oxygen-containing functional groups, as confirmed by SEM and FTIR analyses. Following the incorporation of NH4Cl, KH2PO4, and KCl, the biochar (NPK-HTBC) achieved a high nutrient loading of 22.29 g kg-1 N, 11.48 g kg-1 P, and 90.43 g kg-1 K. Following 10 cycles of leaching in the soil columns, the incorporation of NPK-HTBC, cooperatively with the Ca2+-primed leaching process, effectively reduced soil pH from 10.35 to 8.84 and exchangeable sodium percentage (ESP) from 24.82% to 0.58%. Moreover, its hierarchical porous structure significantly improves soil water retention, significantly increasing the alfalfa seed germination rate to 68.75%, whereas no germination was observed in the untreated saline-alkali soil. Overall, this work demonstrates that HTSSC is a promising strategy for producing multifunctional biochar for saline-alkali soil remediation.</div></details>
+</div>
+<div class="card"><div class="title">Effects of Tillage Practices and Biochar Application Rates on Soil Properties and Greenhouse Gas Emissions in Black Soil Farmland of the Northern Songnen Plain, Northeast China<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">4</span></div>
+<div class="meta-line">Authors: Fan-Xiang Meng, Xin-Ru Li, Tian-Xiao Li, Gang Li, Mo Li...</div>
+<div class="meta-line">Venue: Agronomy</div>
+<div class="meta-line">Published: 2026-12-05</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/32747342239db5b0b05dd40f166105754866467a">Abs</a> · <a href="https://doi.org/10.3390/agronomy16232469">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">The combined effects of tillage and biochar on soil properties and greenhouse gas (GHG) emissions in cold black soils remain unclear. A one-year field experiment in the northern Songnen Plain, Northeast China, tested three tillage systems (rotary tillage with stubble breaking, RS; rotary tillage, RT; stubble-breaking tillage, ST) and four biochar rates (0, 1, 2, 3 t ha−1). We assessed soil physical (moisture, temperature) and chemical variables (pH, total nitrogen [TN], nitrate [NO3−-N] and ammonium [NH4+-N] nitrogen), CO2, N2O and CH4 fluxes and global warming potential (GWP) and ranked treatments by combination-weighted technique for order preference by similarity to ideal solution (TOPSIS). Biochar increased moisture by 4.63–14.25% and temperature by 2.35–11.95%; raised pH by 0.20 units at 3 t ha−1; and increased TN, NO3−-N and NH4+-N by 14.74–106.72%. At the same rate, RT had the highest moisture; ST had the highest temperature; and TN/NO3−-N, and RS had the highest NH4+-N. Biochar stimulated CO2, reduced N2O by 7.96–36.52% and enhanced CH4 uptake; GWP closely tracked N2O and CH4. TOPSIS ranked ST3 (Ci = 15.6%) &gt; RT3 (15.5%) &gt; RS3 (15.2%). Thus, ST with 3 t ha−1 biochar is the priority practice for improving soil properties and mitigating GHG emissions in this region.</div></details>
+</div>
+<div class="card"><div class="title">Carbon farming practices in cereal crops: effects of compost and straw application on soil health<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">4</span></div>
+<div class="meta-line">Authors: S. Dimitriadi, M. Prantsidou, M. Christoforou, S. Efstathiou, D. Hadjimitsis...</div>
+<div class="meta-line">Venue: Twelfth International Conference on Remote Sensing and Geoinformation of the Environment (RSCy2026)</div>
+<div class="meta-line">Published: 2026-12-05</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/6d97c5064140bf71f00b70e77a00f4c804c50a5b">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">According to the European climate law, the European Union is required to transition to a climate-neutral economy by 2050. Approximately 30% of global greenhouse gas emissions are produced by the agricultural sector. Carbon Farming (CF) practices can enhance carbon sequestration in the soil, contributing to CO2 reduction. The CARBONICA project evaluates and promotes CF practices in three CF ecosystems in Cyprus, Greece, and North Macedonia. Within the Cyprus ecosystem, five crops of high economical value are currently evaluated: cereals, potato, olive, vine and citrus. This abstract presents the first results of the evaluation of CF practices in cereals. In Cyprus, cereals are cultivated in 25 ha, of which wheat is the most widespread crop with 14 ha, followed by barley with 9.5 ha. For the present study a durum wheat variety called “Ourania” (Triticum turgidum L. ssp. durum) was selected, a commonly cultivated and recommended variety due to its adaptability under the agroclimatic conditions of the island of Cyprus. The examined CF practices are compost application and straw incorporation into the soil. The effects of these practices were evaluated during the first growing season using in-situ soil measurements, including topsoil CO₂ flux, water infiltration, pH, temperature, soil moisture, and electrical conductivity (EC). These field measurements are complemented by laboratory analyses of key soil physicochemical properties, including granulometric composition, pH, EC, total nitrogen (TN), and total organic carbon (TOC). The results of this study aim to support the adoption of CF practices by farmers, with the objective of reducing the agricultural sector’s carbon footprint while improving soil health.</div></details>
+</div>
+<div class="card"><div class="title">Effects of Paenibacillus mucilaginosus Inoculation on Maize Growth, Soil Properties, and Rhizosphere Bacterial Community<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">4</span></div>
+<div class="meta-line">Authors: Wen Zhang, Feng-Fan Wang, Qiao-Ling Zhao, Heng-Yu Zhang, Yue-Hua Liu...</div>
+<div class="meta-line">Venue: Agronomy</div>
+<div class="meta-line">Published: 2026-12-05</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/2ce67edb2c9448767d76f6ced13e849c576e770c">Abs</a> · <a href="https://www.mdpi.com/2073-4395/16/23/2470/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Maize (Zea mays L.) is a globally important food crop. Paenibacillus mucilaginosus is a recognized plant growth-promoting rhizobacterium (PGPR), yet its rhizosphere ecological effects remain poorly characterized. Here, maize was grown in soils amended with three doses of P. mucilaginosus (1 × 105, 1 × 106, and 1 × 107 CFU g−1 soil) to assess the effects on maize growth, soil physicochemical properties, and rhizosphere bacterial communities. P. mucilaginosus inoculation significantly increased plant growth, leaf antioxidant enzyme activities (CAT, catalase; POD, peroxidase; SOD, superoxide dismutase), and soil nutrient concentrations (SOM, soil organic matter; AN, alkaline hydrolyzable nitrogen; AP, available phosphorus; AK, available potassium), but reduced leaf malondialdehyde (MDA) content. Inoculation decreased alpha diversity and altered the beta diversity of the rhizosphere bacterial community. LEfSe (linear discriminant analysis effect size) analysis indicated that sequences assigned to P. mucilaginosus were enriched in the inoculated treatments. Functional prediction using PICRUSt2 (Phylogenetic Investigation of Communities by Reconstruction of Unobserved States 2) revealed enrichment of pathways associated with amino acid metabolism, antibiotic biosynthesis and protein export. The predicted abundances of these pathways were positively correlated with maize growth and antioxidant parameters, and negatively correlated with MDA content. Collectively, P. mucilaginosus inoculation promoted maize growth and enhanced host antioxidant capacity, accompanied by shifts in rhizosphere bacterial community composition and predicted microbial functions. This study supports optimizing field application of P. mucilaginosus as a biofertilizer.</div></details>
+</div>
+<div class="card"><div class="title">Soil properties, culturable bacterial abundance and RAPD- based microbial diversity under three cropping patterns in Tada-U Township, Mandalay Region, Myanmar<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Myo Thura Kyaw, Kyu Kyu San, Mie-Mie Wai, Htwe Htwe Ei, T. M. Lynn...</div>
+<div class="meta-line">Venue: Highlights in BioScience</div>
+<div class="meta-line">Published: 2026-12-05</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/d86e1f2d3350b4504053268965044e47bee8b99e">Abs</a> · <a href="https://highlightsin.org/index.php/bioscience/article/download/313/bs202606">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Cropping systems and management practices affect soil physicochemical properties and the abundance and diversity of soil microorganisms. This study compared soil properties, culturable bacterial abundance and microbial community DNA profiles in three fields under different cropping patterns (groundnut, chickpea–sorghum rotation and rice) in Kutoetseik Village, Tada-U Township, Mandalay Region, Myanmar. Physicochemical properties were measured on three composite subsamples per field, whereas bacterial counts and RAPD profiles were obtained from one composite sample per field. Soil pH, electrical conductivity (EC), ammonium (NH4+), available phosphorus (P), exchangeable potassium (K) and organic matter (OM) were measured; total bacteria, nitrogen-fixing bacteria and bacteria growing on phosphate-solubilizing and potassium-decomposing media were counted; and community DNA was profiled with 10 RAPD primers. The chickpea–sorghum soil (S2) had the highest OM and pH. The groundnut soil (S1) had the highest available P and the highest counts of all bacterial groups. The rice soil (S3) had the highest EC, K and RAPD-based diversity (82 bands; Nei’s gene diversity 0.492). S2 and S3 shared more RAPD bands (12.7%) than S1 and S2 (7.3%) or S1 and S3 (5.5%). Because each cropping pattern was represented by only one field, these differences are site-specific and cannot be attributed to the cropping pattern alone. The results provide baseline data on soils under common cropping patterns in the Central Dry Zone of Myanmar and hypotheses for replicated field studies.</div></details>
+</div>
+<div class="card"><div class="title">Trichoderma enhances salt tolerance in Paeonia ostii ‘Fengdan’ by regulating the rhizosphere soil environment and physiological mechanisms<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Dai-Ru Jiang, Shi-Xin Guan, Xue-Ning Kang, Ayimukezi Maimaitizunong, Zhong Chen...</div>
+<div class="meta-line">Venue: Plant and Soil</div>
+<div class="meta-line">Published: 2026-12-05</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/6265af13de9cea3833a643b270ca36278a68c2a9">Abs</a> · <a href="https://www.researchsquare.com/article/rs-8707138/latest.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Salt stress severely constrains the yield of oil peony. Although plant growth-promoting fungi alleviate abiotic stress, the specific mechanisms by which they synergistically enhance salt tolerance through rhizosphere remodeling and physiological regulation remain unclear. We evaluated the efficacy of Trichoderma inoculation on Paeonia ostii ‘Fengdan’ under varying NaCl concentrations (0, 100, 200, and 300 mM) via pot experiments. We comprehensively analyzed plant growth phenotypes, physiological indices, anatomical structures, and rhizosphere soil properties. Trichoderma inoculation markedly mitigated salt-induced damage, evidenced by increased biomass, optimized root system architecture (RSA), and enhanced photosynthetic capacity. Physiologically, Trichoderma reduced malondialdehyde (MDA) and ROS content by upregulating antioxidant enzymes and inducing osmolyte accumulation. Anatomically, inoculation maintained the integrity of vascular bundle structures in both roots and stems. Furthermore, Trichoderma colonization significantly improved the rhizosphere microenvironment by decreasing soil pH and electrical conductivity (EC) while stimulating urease, phosphatase, invertase, and dehydrogenase activities, thereby increasing nutrient bioavailability. Collectively, Trichoderma confers salt tolerance to P. ostii ‘Fengdan’ through a synergistic mechanism involving the improvement of rhizosphere physicochemical properties, the remodeling of plant anatomical structures, and the activation of physiological metabolism. These findings provide a theoretical basis for cultivating P. ostii ‘Fengdan’ in saline-alkali lands and validate Trichoderma as a high-efficiency bio-inoculant for sustainable agriculture.</div></details>
+</div>
+<div class="card"><div class="title">Model Selection or More Data? A Factorial Simulation Study of Machine Learning Classifiers for Crop Disease Prediction Under Data Scarcity<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Anggit Suryopratomo, Fadhil Rozi Hendrawan</div>
+<div class="meta-line">Venue: Scientific Journal of Informatics</div>
+<div class="meta-line">Published: 2026-12-05</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/f50ab86e6ed5bd04a71c956a3f1ce7facf14d308">Abs</a> · <a href="https://journal.unnes.ac.id/journals/sji/article/download/64229/12432">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Purpose: Limited labeled data constrains crop disease prediction systems in developing regions. Earlier comparisons, including the authors&#x27; preliminary study, concluded that algorithm choice matters more than data volume, but they relied on one sample size and one small test split, leaving the claim untested. This study quantifies the relative contribution of model selection and training sample size.
+Methods: A full factorial simulation generated eight leaf-disease classes from temperature, humidity, and soil pH using two data-generating mechanisms (Gaussian and multimodal), two class-overlap levels, and five training sizes (80–1,200), each replicated 30 times. Logistic Regression, K-Nearest Neighbors, Decision Tree, Random Forest, and Support Vector Machine were tuned by cross-validated grid search and evaluated on 4,000 independent test samples. Two-way ANOVA effect sizes and Friedman–Nemenyi tests were applied.
+Result: With all five models, model choice explained more accuracy variance than sample size (η² 0.39–0.69 vs. 0.18–0.40), but only because the single Decision Tree lagged far behind. Excluding it, sample size explained about twice as much variance (η² 0.45–0.58 vs. 0.17–0.25). Logistic Regression led on Gaussian data, whereas Support Vector Machine led on multimodal data, with its advantage over Logistic Regression widening from 1.3 to 5.3 percentage points as data grew.
+Novelty: This study directly tests, and partly overturns, the claim that model selection outweighs data volume, showing that model selection mainly serves to avoid weak learners while additional data remains the main lever among competitive models. Because the data are simulated from stylized class centroids, the findings describe controlled conditions and require validation on field data before practical use.</div></details>
+</div>
+<div class="card"><div class="title">KRUSHI MITRA AI<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Mayur Jotiram Suryawanshi, Roshan Mahadev Suryawan, V. Deokate</div>
+<div class="meta-line">Venue: International Journal of Advanced Research in Science Communication and Technology</div>
+<div class="meta-line">Published: 2026-12-05</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/d9d1a4e326ec739b3fdaa637f5d58cd466cb3251">Abs</a> · <a href="https://doi.org/10.48175/ijarsct-41380">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Agriculture is one of the most important sectors in India. Farmers face several challenges such as crop diseases, improper fertilizer usage, lack of soil information, and unpredictable weather conditions. These problems may reduce crop productivity and cause financial losses.
+KRUSHI MITRA AI is an Artificial Intelligence-based smart farming system developed to help farmers make better agricultural decisions. The system provides features such as crop recommendation, crop disease detection, fertilizer recommendation, weather information, and irrigation guidance. The system uses Machine Learning algorithms to analyze soil parameters such as Nitrogen (N), Phosphorus (P), Potassium (K), soil pH, temperature, humidity, and rainfall to recommend suitable crops. It also uses image processing and Deep Learning techniques to detect possible crop diseases from uploaded leaf images.
+The project is developed using HTML, CSS, JavaScript, Python Flask, and MySQL. Machine Learning techniques are integrated to provide intelligent and user-friendly agricultural solutions.The main objective of KRUSHI MITRA AI is to support farmers through modern technology, improve crop productivity, reduce agricultural losses, and promote smart and sustainable farming practices</div></details>
+</div>
+<div class="card"><div class="title">Geospatial Risk Assessment of Potentially Toxic Elements in Arid Agricultural Soils Using PXRF and Random Forest<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Omnia H. Salama, M. Fadl, Mohamed Hassan, F. Farag, S. Nawar</div>
+<div class="meta-line">Venue: Sustainability</div>
+<div class="meta-line">Published: 2026-12-05</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/3245fab28a014c7f82a0d306efc85b2d76119a4d">Abs</a> · <a href="https://www.mdpi.com/2071-1050/18/23/12441/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Intensive agricultural practices, including excessive fertilizer and pesticide application and the use of untreated wastewater, can promote the accumulation of potentially toxic elements (PTEs) in agricultural soils, posing risks to soil quality, environmental sustainability, and human health. Rapid and reliable monitoring approaches are therefore essential for assessing soil contamination and supporting sustainable agricultural management. This study evaluated portable X-ray fluorescence spectroscopy (PXRF), combined with the random forest (RF) algorithm, as a rapid proximal soil sensing approach for assessing the concentrations and spatial distribution of lead (Pb), chromium (Cr), zinc (Zn), and manganese (Mn) in agricultural soils. Surface soil samples (n = 137) were collected from Port Said Governorate, Egypt. The concentrations of the target PTEs were determined using inductively coupled plasma mass spectrometry (ICP-MS) and PXRF. Spectral data of PXRF measurements were combined with the RF method (PXRF-RF) to predict PTE concentrations, and the performance was evaluated with a validation set (30%) of the samples. The RF models achieved high predictive performance, with validation coefficients of determination (R2p) ranging from 0.94 to 0.97. The predicted PTE concentrations were used to produce spatial distribution maps with inverse distance weighting (IDW) then compared with corresponding maps derived from laboratory measurements. The pollution index (PI), geo-accumulation index (Igeo), enrichment factor (EF), pollution load index (PLI), potential ecological risk index (RI), and hazard index (HI) for adults and children were calculated. The mean PI values followed the order Zn &gt; Mn &gt; Cr &gt; Pb. PLI values greater than 1 indicated an overall deterioration in soil quality. The Igeo values ranged from unpolluted to heavily polluted conditions, while EF values indicated enrichment ranging from background levels to significant enrichment. The predictive performance of the PXRF-RF models demonstrates the potential of an integrated approach for rapid and cost-effective assessment of PTE contamination. The findings support the application of PXRF-RF combined with RF for monitoring PTEs and health risk assessment in agricultural systems.</div></details>
+</div>
+</div>
+<details style="margin-top:16px" class="detail"><summary>History</summary>
+<div class="history-list">
+
+</div>
+</details>
+<div class="footer">Generated by article_tracker</div>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  function apply(t){
+    if(t==='dark')root.setAttribute('data-theme','dark');
+    else if(t==='light')root.removeAttribute('data-theme');
+    else{
+      if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)
+        root.setAttribute('data-theme','dark');
+      else root.removeAttribute('data-theme');
+    }
+  }
+  var t=localStorage.getItem('theme')||'light';
+  if(!['light','dark','auto'].includes(t))t='light';
+  apply(t);
+  window.__toggleTheme=function(){
+    var cur=localStorage.getItem('theme')||'light';
+    if(cur==='light')cur='dark';
+    else if(cur==='dark')cur='auto';
+    else cur='light';
+    localStorage.setItem('theme',cur);apply(cur);
+    var el=document.getElementById('theme-label');
+    if(el)el.textContent=cur.toUpperCase();
+  };
+  window.__expandAll=function(open){
+    document.querySelectorAll('details').forEach(function(d){d.open=!!open});
+  };
+})();
+</script>
+</body>
+</html>
