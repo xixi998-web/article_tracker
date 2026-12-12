@@ -28682,5 +28682,125 @@
   "doi:10.1007/s10653-026-03553-6": {
     "source": "top_journal",
     "title": "Lithological controls on heavy metal vertical distribution and inter-element coupling in Dabie Mountain soil profiles"
+  },
+  "arxiv:2612.08858": {
+    "source": "top_journal",
+    "title": "EgoLayout: Towards a Structured Human-Understandable Scene Representation from Egocentric Views"
+  },
+  "arxiv:2612.08949": {
+    "source": "top_journal",
+    "title": "SplatStamp: Multi-View Visible Watermarking for Feed-Forward 3D Gaussian Splatting"
+  },
+  "arxiv:2612.12579v1": {
+    "source": "arxiv",
+    "title": "Spatiotemporal Synchronisation of an Onboard Multisensor System for Railway Perception and Mapping"
+  },
+  "arxiv:2612.12474v1": {
+    "source": "arxiv",
+    "title": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation"
+  },
+  "arxiv:2612.12248v1": {
+    "source": "arxiv",
+    "title": "Grassmannian Splatting 2: A Needle Tracker Based on $\\Gr(2,4)$ Geometric Rendering"
+  },
+  "arxiv:2612.11968v1": {
+    "source": "arxiv",
+    "title": "The Lunar Underground eXplorer (LUX) Mission Concept"
+  },
+  "arxiv:2612.11717v1": {
+    "source": "arxiv",
+    "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction"
+  },
+  "arxiv:2612.11715v2": {
+    "source": "arxiv",
+    "title": "LoopViM: Looped Visual Memory Transformer"
+  },
+  "arxiv:2612.11564v1": {
+    "source": "arxiv",
+    "title": "GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation"
+  },
+  "arxiv:2612.11369v1": {
+    "source": "arxiv",
+    "title": "FootAnchor: Gait-Grounded Metric Scale Refinement for Online 3D Mesh Recovery"
+  },
+  "arxiv:2612.11273v1": {
+    "source": "arxiv",
+    "title": "MVC-EM: Adapting Semantic Segmentation for Multi-View Consistency via LiDAR Geometry and Cross-View Self-Training"
+  },
+  "arxiv:2612.11025v2": {
+    "source": "arxiv",
+    "title": "SPARE: Learning Safety-Aware Shared Control of Quadrotors"
+  },
+  "arxiv:2612.10865v1": {
+    "source": "arxiv",
+    "title": "Structure-from-Motion by Looping a Feedforward Transformer"
+  },
+  "arxiv:2612.10841v1": {
+    "source": "arxiv",
+    "title": "A2CFlow: Range-Aware Rectified Flow for Efficient Adverse-Weather LiDAR Restoration"
+  },
+  "arxiv:2612.10783v1": {
+    "source": "arxiv",
+    "title": "D2-OGM: Dual-Domain Occupancy Grid Mapping"
+  },
+  "arxiv:2612.10270v1": {
+    "source": "arxiv",
+    "title": "IntrinsicGrid: Fast Material-Aware 3D Intrinsic Decomposition and Editing on Sparse Voxel Grids"
+  },
+  "arxiv:2612.09755v1": {
+    "source": "arxiv",
+    "title": "CityLoop: Sandbox for Tool-Grounded Urban Navigation"
+  },
+  "arxiv:2612.09739v1": {
+    "source": "arxiv",
+    "title": "CryoSHARP: A Unified Gaussian Splatting Framework for Homogeneous and Heterogeneous Cryo-EM Reconstruction"
+  },
+  "arxiv:2612.09524v1": {
+    "source": "arxiv",
+    "title": "ParS3R: Feed-Forward Part-Aware Hierarchical Semantic 3D Scene Reconstruction"
+  },
+  "arxiv:2612.09481v1": {
+    "source": "arxiv",
+    "title": "Rack-to-Bin Hierarchical Localization and Visual Refinement for Autonomous UAV Warehouse Inspection"
+  },
+  "arxiv:2612.09178v1": {
+    "source": "arxiv",
+    "title": "Echocabulary: Label-Free Text-Queried Localization in Raw Radar"
+  },
+  "arxiv:2612.09018v1": {
+    "source": "arxiv",
+    "title": "SpaDAG: Planning and Learning with Checkable Task Graphs for Spatial Reasoning"
+  },
+  "doi:10.1117/12.3125233": {
+    "source": "top_journal",
+    "title": "Animatable 3D reconstruction of sturgeon based on multi-video neural implicit modeling with batch-level soft-IoU silhouette optimization"
+  },
+  "doi:10.3390/electronics15235727": {
+    "source": "top_journal",
+    "title": "QCS-VGGT: Image Selection for 3D Reconstruction with Quality and Coverage Awareness"
+  },
+  "doi:10.1117/12.3122118": {
+    "source": "top_journal",
+    "title": "Single-shot fringe-frequency calibration method for structured-light 3D reconstruction based on active laser focusing"
+  },
+  "arxiv:2612.15166v1": {
+    "source": "arxiv",
+    "title": "Chord: Unifying Gaussian Splat and Point Cloud Pretraining via Semantics and Instance Grouping"
+  },
+  "arxiv:2612.08944": {
+    "source": "top_journal",
+    "title": "VisNet: Projective Geometry-View Fusion for Point Cloud Visibility"
+  },
+  "doi:10.3390/electronics15235734": {
+    "source": "top_journal",
+    "title": "Stereoscopic Halftoning Based on Left-View Depth Estimation and Pixel-by-Pixel Forward Projection"
+  },
+  "doi:10.1117/12.3121763": {
+    "source": "top_journal",
+    "title": "Physics-guided neural thermal-radiance-field reconstruction for sparse-view infrared optoelectronic imaging"
+  },
+  "doi:10.1145/3828611.3845652": {
+    "source": "top_journal",
+    "title": "SplitCAD: A Split-2D/3D CAD Program for Rapid Design of 3D-Printed Mechanical Parts by Novice Users"
   }
 }
