@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Tracker</title>
+<style>:root{--acc:#2563eb}</style>
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--text:#0f172a;--muted:#667085;--border:#e5e7eb;--acc:#2563eb}
+:root[data-theme="dark"]{--bg:#0b0f17;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--border:#1f2937;--acc:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6}
+.container{max-width:900px;margin:0 auto;padding:18px}
+.header{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:8px 0 16px;flex-wrap:wrap}
+h1{font-size:22px;margin:0}
+.badge{font-size:12px;color:#111827;background:var(--acc);padding:2px 8px;border-radius:999px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.title{font-weight:700;margin:0 0 6px 0;font-size:18px}
+.meta-line{color:var(--muted);font-size:13px;margin:2px 0}
+.links a{color:var(--acc);text-decoration:none;margin-right:12px}
+.links a:hover{text-decoration:underline}
+.detail{margin-top:10px;background:rgba(2,6,23,.03);border:1px solid var(--border);border-radius:10px;padding:8px 10px}
+summary{cursor:pointer;color:var(--acc)}
+.mono{white-space:pre-wrap;background:rgba(2,6,23,.03);border:1px solid var(--border);padding:10px;border-radius:10px}
+.tier-badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px}
+.tier-core{background:#dbeafe;color:#1d4ed8}
+.tier-proxy{background:#fef3c7;color:#92400e}
+.tier-eco{background:#d1fae5;color:#065f46}
+.tier-noise{background:#f3f4f6;color:#6b7280}
+[data-theme="dark"] .tier-core{background:#1e3a5f;color:#93c5fd}
+[data-theme="dark"] .tier-proxy{background:#422006;color:#fbbf24}
+[data-theme="dark"] .tier-eco{background:#064e3b;color:#6ee7b7}
+[data-theme="dark"] .tier-noise{background:#374151;color:#9ca3af}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--border);background:var(--card);padding:6px 10px;border-radius:10px;cursor:pointer;color:var(--text)}
+.btn:hover{border-color:var(--acc)}
+.hr{height:1px;background:var(--border);margin:14px 0}
+.history-list a{display:block;color:var(--acc);text-decoration:none;margin:4px 0}
+.history-list a:hover{text-decoration:underline}
+.footer{color:var(--muted);font-size:13px;margin:20px 0 10px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>Paper Tracker</h1>
+<div style="display:flex;gap:10px;align-items:center">
+
+<div class="controls">
+  <button class="btn" onclick="__toggleTheme()">Theme: <span id="theme-label" style="margin-left:6px">AUTO</span></button>
+  <button class="btn" onclick="__expandAll(true)">Expand All</button>
+  <button class="btn" onclick="__expandAll(false)">Collapse All</button>
+</div>
+<span class="badge">2026-12-13 09:58 · Core 2 · Proxy 1 · Eco 1</span>
+</div>
+</div>
+<div class="hr"></div>
+<div class="row">
+<div class="card"><div class="title">EgoMax3D: Evidence-Guided Correction of High-Uncertainty Joints for Egocentric Full-Body 3D Reconstruction<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">6</span></div>
+<div class="meta-line">Authors: Lu Dong, Jun-Wen Wang, Ling Bao, Qin Zhao, Xiao Wang...</div>
+<div class="meta-line">Venue: Science Robotics</div>
+<div class="meta-line">Published: 2026-12-06</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/ffb72eeec3fbc6a5bc60e6c21c38b3c47fa770ac">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Egocentric full-body 3D reconstruction from head-mounted multi-view fisheye cameras is key to scalable robot learning from human demonstrations, yet remains challenging due to severe self-occlusion, strong foreshortening, and existing datasets dominated by standing and walking, which leave rare postures under-represented. Prior methods either regress the pose and never revisit its errors, or release uncertain joints to a motion prior that makes them plausible but not necessarily correct. We propose EgoMax3D, a coarse-to-fine framework that repairs a regressed pose with independent evidence, concentrating the correction on the joints the regressor is uncertain about. The first stage regresses the full-body pose, a posture class, and per-joint uncertainty from native fisheye images, with posture-aware resampling so that rare postures are learned. The second stage inverts this estimate to a shallow noise level with a flow-matching prior and re-samples it under the guidance of 2D joint detections and a SLAM gravity-aligned floor, while a keep term protects what was already accurate, followed by a short temporal optimization. We also contribute MaxFullBody, a real-world egocentric dataset of 2.89M frames from two types of head-mounted rigs, covering diverse daily postures such as sitting, with ten-class posture labels, motion-capture SMPL-X body ground truth, and zero-floor SLAM. On MaxFullBody, EgoMax3D consistently outperforms existing methods across multiple metrics, and experiments on EMHI further validate the effectiveness of this design.</div></details>
+</div>
+<div class="card"><div class="title">Integrating UAV Photogrammetry and MLS for Hybrid 3D Geometric Reconstruction of Complex Historic Architectural Monuments<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">5</span></div>
+<div class="meta-line">Authors: Ana Sasu, A. Loghin, L. Crenganiș, Emanuele Hagiu, Maximilian Diac</div>
+<div class="meta-line">Venue: Remote Sensing</div>
+<div class="meta-line">Published: 2026-12-06</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/a18e7690c89ab6834fae5d1428103d792524ea44">Abs</a> · <a href="https://doi.org/10.3390/rs18234225">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Accurate three-dimensional (3D) documentation of cultural heritage sites often requires the integration of complementary sensing technologies to overcome individual acquisition limitations. This study investigates the geometric quality and performance of a hybrid point cloud and parametrized 3D Model generated through the fusion of handheld Mobile Laser Scanning (MLS) and Unmanned Aerial Vehicle (UAV) photogrammetric data for the main church of the Cetățuia Monastery in Iași, Romania. The handheld SLAM-based MLS dataset provides high-resolution and geometrically reliable observations of vertical façades and ground-level structures, while the UAV-derived point cloud ensures full spatial coverage of roofs, domes and elevated architectural elements. Following an initial co-registration using the Iterative Closest Point (ICP) algorithm, a rule-based fusion strategy was implemented, exploiting surface normal orientation and elevation thresholds to selectively retain the most reliable observations from each sensor. Vertical surfaces were primarily extracted from the MLS data, whereas horizontal and elevated structures were supplemented from the UAV dataset. Cloud-to-Cloud (C2C) distance analysis demonstrated a high level of inter-sensor agreement, yielding a mean distance of 4.6cm and a standard deviation of 3.3cm. The absolute positions of both clouds were checked against 28 check points taken from a cadastral plan (3D RMSE 14.3cm for UAV and 10.8cm for MLS, including the error of the cadastral reference). The geometric fitting fidelity of the parametric 3D model to the fused point cloud resulted in a Cloud-to-Mesh (C2M) MAE of 2.87cm, an RMSE of 3.88cm, and a mean signed bias of +2.04mm (points with |d|≤0.10m), whereas distances measured on the point cloud differed from field measurements by 0.5–1.8cm. The results confirm that the proposed automated workflow effectively eliminates spatial data occlusions, delivering a clean, georeferenced hybrid point cloud optimized for 1:100 scale architectural drawing extraction and LOD200–300 Heritage Building Information Modeling (HBIM).</div></details>
+</div>
+<div class="card"><div class="title">Optimizing Crime Scene Documentation: A Preliminary Comparative Evaluation of Inter-Method Agreement Between Manual Sketching and AI-Assisted 3D Modeling<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Maysaa Fakhro, Ali Alabdallah, Roua Halabi, Yasmine Harb</div>
+<div class="meta-line">Venue: Forensic Sciences</div>
+<div class="meta-line">Published: 2026-12-06</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/29098e9547acafdabbd91fdb53aba271d8293f2b">Abs</a> · <a href="https://doi.org/10.3390/forensicsci6040113">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Background/Objectives: Manual crime scene sketching can be time-consuming and may inadequately represent complex spatial relationships. This preliminary study compared conventional manual sketching with artificial intelligence (AI)-assisted crime scene reconstruction mapping (CRM) in a controlled simulated environment. Methods: Ten participants with forensic science backgrounds independently documented a simulated bathroom containing 26 evidence items. CRM employed YOLOv8 object detection, MiDaS monocular depth estimation, and Iterative Closest Point registration. Documentation-generation time, inter-method measurement agreement, processing variability, and parameter sensitivity were evaluated. Results: Manual sketching required 105–249 min (mean = 176.9 min), whereas CRM reconstruction-stage processing required 15–20 min using a CPU and approximately 4 min with GPU acceleration. However, different workflow stages were timed. Across 50 paired distances from 25 evidence items, the mean absolute inter-method difference was 3.2 cm (4.1%), representing descriptive agreement rather than validated measurement accuracy. One ceiling-positioned item was excluded from paired-distance analysis. Ten repeated CRM processing runs yielded a reported mean combined measurement-variability index of 1.4 cm. Exploratory sensitivity analysis indicated that object-detection confidence thresholds influenced missed detections and false-positive identifications. Conclusions: AI-assisted CRM may complement conventional crime scene documentation by facilitating three-dimensional visualization and reducing reconstruction-stage processing time. However, the single-scene design, differences in the timed workflow stages, and absence of an independently validated spatial reference standard limit interpretation and generalizability. Further validation is necessary to establish measurement accuracy, reliability, and forensic applicability.</div></details>
+</div>
+<div class="card"><div class="title">PatchSRGAN-3D: Toward Physically Consistent Validation of Super-Resolved Micro-CT Images for Pore-Scale Transport Analysis<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Ifeanyi Nwankwo, Frank Male, Z. Karpyn</div>
+<div class="meta-line">Venue: Transport in Porous Media</div>
+<div class="meta-line">Published: 2026-12-06</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/570f13f924b68d206db89d8167c339a2341d3f7f">Abs</a> · <a href="https://link.springer.com/content/pdf/10.1007/s11242-026-02378-2.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Pore-scale transport analysis relies on high-resolution three-dimensional X-ray micro-computed tomography (micro-CT) images that accurately resolve pore geometry and connectivity. In practice, voxel resolutions sufficient for pore-scale characterization are typically achievable only for millimeter-scale subcores with limited field of view (FOV), whereas imaging centimeter-scale samples required to capture a representative elemental volume (REV) necessitates substantially coarser spatial resolution to maintain a sufficiently large FOV. Deep-learning-based super-resolution methods offer a pathway to mitigate this resolution–FOV trade-off by enhancing low-resolution micro-CT images beyond physical acquisition limits. However, a critical challenge remains in establishing physically grounded validation frameworks to determine whether super-resolved volumes preserve pore geometry and flow-relevant properties, particularly for large resolution enhancements. In this study, we evaluate the physical consistency of super-resolved micro-CT volumes reconstructed using a patch-based super-resolution generative adversarial network (PatchSRGAN). High-resolution three-dimensional volumes (2563, ~ 2.20 µm/voxel) are reconstructed from low-resolution inputs (323, ~ 17.58 µm/voxel), corresponding to an 8 × resolution enhancement. We compare two reconstruction strategies: direct volumetric 3D super-resolution and a computationally efficient pseudo-3D approach based on stacking independently super-resolved 2D slices. Reconstruction fidelity is assessed using pore-scale geometric and transport metrics, including total and connected porosity, two-point correlation functions, pore sphericity, the Euler characteristic, specific surface area, directional tortuosity, and absolute permeability from pore-scale flow simulations. We find that reconstructions with similar visual quality can preserve flow-relevant pore structures to substantially different degrees. These results underscore the necessity of physics-informed validation beyond image-based metrics alone. PatchSRGAN-3D generates 8 × super-resolved high-fidelity 3D micro-CT volumes. Model validation and analysis workflow are anchored on pore geometry and flow property preservation. Model accuracy is strongly influenced by sample geology. PatchSRGAN-3D generates 8 × super-resolved high-fidelity 3D micro-CT volumes. Model validation and analysis workflow are anchored on pore geometry and flow property preservation. Model accuracy is strongly influenced by sample geology.</div></details>
+</div>
+</div>
+<details style="margin-top:16px" class="detail"><summary>History</summary>
+<div class="history-list">
+
+</div>
+</details>
+<div class="footer">Generated by article_tracker</div>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  function apply(t){
+    if(t==='dark')root.setAttribute('data-theme','dark');
+    else if(t==='light')root.removeAttribute('data-theme');
+    else{
+      if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)
+        root.setAttribute('data-theme','dark');
+      else root.removeAttribute('data-theme');
+    }
+  }
+  var t=localStorage.getItem('theme')||'light';
+  if(!['light','dark','auto'].includes(t))t='light';
+  apply(t);
+  window.__toggleTheme=function(){
+    var cur=localStorage.getItem('theme')||'light';
+    if(cur==='light')cur='dark';
+    else if(cur==='dark')cur='auto';
+    else cur='light';
+    localStorage.setItem('theme',cur);apply(cur);
+    var el=document.getElementById('theme-label');
+    if(el)el.textContent=cur.toUpperCase();
+  };
+  window.__expandAll=function(open){
+    document.querySelectorAll('details').forEach(function(d){d.open=!!open});
+  };
+})();
+</script>
+</body>
+</html>
