@@ -28838,5 +28838,21 @@
   "doi:10.3390/su182312441": {
     "source": "top_journal",
     "title": "Geospatial Risk Assessment of Potentially Toxic Elements in Arid Agricultural Soils Using PXRF and Random Forest"
+  },
+  "arxiv:2612.09386": {
+    "source": "top_journal",
+    "title": "EgoMax3D: Evidence-Guided Correction of High-Uncertainty Joints for Egocentric Full-Body 3D Reconstruction"
+  },
+  "doi:10.3390/rs18234225": {
+    "source": "top_journal",
+    "title": "Integrating UAV Photogrammetry and MLS for Hybrid 3D Geometric Reconstruction of Complex Historic Architectural Monuments"
+  },
+  "doi:10.3390/forensicsci6040113": {
+    "source": "top_journal",
+    "title": "Optimizing Crime Scene Documentation: A Preliminary Comparative Evaluation of Inter-Method Agreement Between Manual Sketching and AI-Assisted 3D Modeling"
+  },
+  "doi:10.1007/s11242-026-02378-2": {
+    "source": "top_journal",
+    "title": "PatchSRGAN-3D: Toward Physically Consistent Validation of Super-Resolved Micro-CT Images for Pore-Scale Transport Analysis"
   }
 }
