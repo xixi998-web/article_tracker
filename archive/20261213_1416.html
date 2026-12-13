@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Tracker</title>
+<style>:root{--acc:#16a34a}</style>
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--text:#0f172a;--muted:#667085;--border:#e5e7eb;--acc:#2563eb}
+:root[data-theme="dark"]{--bg:#0b0f17;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--border:#1f2937;--acc:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6}
+.container{max-width:900px;margin:0 auto;padding:18px}
+.header{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:8px 0 16px;flex-wrap:wrap}
+h1{font-size:22px;margin:0}
+.badge{font-size:12px;color:#111827;background:var(--acc);padding:2px 8px;border-radius:999px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.title{font-weight:700;margin:0 0 6px 0;font-size:18px}
+.meta-line{color:var(--muted);font-size:13px;margin:2px 0}
+.links a{color:var(--acc);text-decoration:none;margin-right:12px}
+.links a:hover{text-decoration:underline}
+.detail{margin-top:10px;background:rgba(2,6,23,.03);border:1px solid var(--border);border-radius:10px;padding:8px 10px}
+summary{cursor:pointer;color:var(--acc)}
+.mono{white-space:pre-wrap;background:rgba(2,6,23,.03);border:1px solid var(--border);padding:10px;border-radius:10px}
+.tier-badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px}
+.tier-core{background:#dbeafe;color:#1d4ed8}
+.tier-proxy{background:#fef3c7;color:#92400e}
+.tier-eco{background:#d1fae5;color:#065f46}
+.tier-noise{background:#f3f4f6;color:#6b7280}
+[data-theme="dark"] .tier-core{background:#1e3a5f;color:#93c5fd}
+[data-theme="dark"] .tier-proxy{background:#422006;color:#fbbf24}
+[data-theme="dark"] .tier-eco{background:#064e3b;color:#6ee7b7}
+[data-theme="dark"] .tier-noise{background:#374151;color:#9ca3af}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--border);background:var(--card);padding:6px 10px;border-radius:10px;cursor:pointer;color:var(--text)}
+.btn:hover{border-color:var(--acc)}
+.hr{height:1px;background:var(--border);margin:14px 0}
+.history-list a{display:block;color:var(--acc);text-decoration:none;margin:4px 0}
+.history-list a:hover{text-decoration:underline}
+.footer{color:var(--muted);font-size:13px;margin:20px 0 10px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>Paper Tracker</h1>
+<div style="display:flex;gap:10px;align-items:center">
+
+<div class="controls">
+  <button class="btn" onclick="__toggleTheme()">Theme: <span id="theme-label" style="margin-left:6px">AUTO</span></button>
+  <button class="btn" onclick="__expandAll(true)">Expand All</button>
+  <button class="btn" onclick="__expandAll(false)">Collapse All</button>
+</div>
+<span class="badge">2026-12-13 14:16 · Core 3 · Proxy 0 · Eco 2</span>
+</div>
+</div>
+<div class="hr"></div>
+<div class="row">
+<div class="card"><div class="title">Digital Mapping of Some Soil Characteristics of Kirkuk Governorate, Iraq.<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">6</span></div>
+<div class="meta-line">Authors: F. Abdulazeez, D. R. Azeez</div>
+<div class="meta-line">Venue: Kirkuk University Journal For Agricultural Sciences</div>
+<div class="meta-line">Published: 2026-12-06</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/a2341e10b4cab9a3c7bfa65568798ec3a14d120f">Abs</a> · <a href="https://kujas.uokirkuk.edu.iq/article_196355_675c6142d161af0a21987a2fa22535b6.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">The study aims to create digital maps of some soil characteristics in Kirkuk Governorate, Iraq. The study area lies between longitudes 43°16&#x27;37.6&quot;-44°43&#x27;58.6&quot; east and latitudes 34°41&#x27;42.05&quot;-35°51&#x27;49.34&quot; north within an area of about 10000 km2. 280 surface soil samples were analyzed to assess selected physical and chemical properties. The spatial database of the study area characteristics was established using ArcGIS 10.8. The results indicated that the largest spatial proportions of the studied soil properties within the study area were distributed as follows: the silt loam texture was dominant covering 44.06% of the area, Bulk density ranged between 1.6–1.71 g·cm⁻³ representing 57.1% of the area, Soil pH values ranged from 7.51 to 7.9 accounting for 59.02% of the area, while electrical conductivity within the range of 0.61–1.2 dS·m⁻¹ constituted 58.27% of the area, Organic matter content ranged from 9.7–18.7 g·kg⁻¹ covered 73.08% of the study area, whereas calcium carbonate content ranged between 257.1–312 g·kg⁻¹ representing 70.5% of the area, Cation exchange capacity (CEC) varied from 19.4–23.7 cmol(+)/kg accounted for 40.61% of the study area, As for the soluble cations and anions calcium (Ca²⁺) concentrations ranged 5–6.3 meq·L⁻¹ (29.31%), magnesium (Mg²⁺) from 3.5–4.6 meq·L⁻¹ (37.62%), sodium (Na⁺) from 0.2–1.2 meq·L⁻¹ (81.03%), potassium (K⁺) 0.36–0.56 meq·L⁻¹ (58.17%), bicarbonate (HCO₃⁻) 1.7–2.1 meq·L⁻¹ (41.78%), and sulfate (SO₄²⁻) 2.5–4.1 meq·L⁻¹ (31.86%). The elevations (&lt;238) m above sea level accounted for 55.49% of the study area, while slopes (&lt;2%) were accounted (52.84%) of the stud. As for the lithological composition the fluvial sediments represented the largest proportion accounting for (64.37%) of the study area.</div></details>
+</div>
+<div class="card"><div class="title">Effects of Oil Spill-Induced Soil Degradation on Agricultural Productivity and Agricultural Livelihoods in Ogbodo-Isiokpo Community, Ikwerre Local Government Area, Rivers State, Nigeria<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">6</span></div>
+<div class="meta-line">Authors: Anizoba Valentine Nnaemeka, A. T. Ogah, S. A. Ekpo, A. Ogah, I. M. Sagir</div>
+<div class="meta-line">Venue: Journal of Agricultural and Environmental Science Research</div>
+<div class="meta-line">Published: 2026-12-06</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/417f5b1545465b4dd7de56f9c240a2dc2b6df5d0">Abs</a> · <a href="https://hummingbirdjournals.com/jaesr/article/download/808/767">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Oil spill-induced soil degradation constitutes a major environmental and socio-economic challenge to agricultural communities in the Niger Delta region of Nigeria. This study examined the effects of oil spill-induced soil degradation on agricultural productivity and agricultural livelihoods in Ogbodo-Isiokpo Community, Ikwerre Local Government Area, Rivers State, Nigeria. The study specifically investigated the effects of oil contamination on crop yields, identified the crops most affected, assessed changes in agricultural productivity, and examined the implications of declining soil quality for farming household livelihoods. A mixed-methods research approach was adopted, combining laboratory analysis of soil samples with structured questionnaires administered to 120 farming households. Descriptive statistical techniques, including frequencies, percentages, means, and standard deviations, were used to analyse the collected data. Findings revealed that 72.5% of respondents experienced severe or very severe reductions in crop yields following oil spill incidents, while cassava was identified as the most affected crop, accounting for 37.5% of responses. The mean ratings further demonstrated that oil contamination had significantly reduced soil fertility (Mean = 4.61), negatively affected food production (Mean = 4.54), and increased farmers&#x27; expenditure on fertilizers and soil treatment (Mean = 4.38). Oil-spill-affected farmlands were also perceived to be substantially less productive than uncontaminated farmlands (Mean = 4.66). The overall grand mean of 4.55 indicated strong agreement among respondents regarding the adverse effects of oil contamination on agricultural productivity. Laboratory findings provided further evidence of soil degradation, with oil-contaminated soils recording lower levels of soil pH, organic matter, nitrogen, phosphorus, and potassium compared with control sites. The study concludes that oil spill-induced soil degradation has substantially weakened agricultural productivity and increased livelihood vulnerability among farming households in Ogbodo-Isiokpo. It recommends effective soil remediation, improved oil spill prevention and monitoring, agricultural extension support, and livelihood restoration interventions to strengthen agricultural sustainability in the study area.</div></details>
+</div>
+<div class="card"><div class="title">Linking Soil Heavy Metal Contamination to Crop Accumulation and Food Safety in Mining-Impacted Agricultural Areas<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">5</span></div>
+<div class="meta-line">Authors: Jing-Jing Yu, Ping Du, Fa-Sheng Li, Bin Yang, Fei Gao</div>
+<div class="meta-line">Venue: Sustainability</div>
+<div class="meta-line">Published: 2026-12-06</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/0b5bb692875dfb406a528b768dd705f856653070">Abs</a> · <a href="https://www.mdpi.com/2071-1050/18/23/12469/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Mining activities can lead to heavy metal accumulation in agricultural soils, posing potential risks to crop safety and human health. However, the extent to which soil contamination reflects heavy metal accumulation in agricultural products remains poorly understood. This study investigated 97 paired soil–crop samples from a mining-impacted agricultural area to characterize soil contamination, crop-specific metal accumulation, and soil–crop relationships. Eight heavy metals (Cd, Pb, Cr, Ni, Cu, Zn, As, and Hg) were analyzed in soils, while Cd, Pb, and Cr were determined in five agricultural products. Soil contamination was characterized using single-factor pollution indices, and crop accumulation was assessed using bioaccumulation factors (BAFs). Correlation analysis and Ridge regression were further employed to evaluate soil–crop relationships and the predictive performance of soil metal indicators. Soil heavy metal concentrations exhibited pronounced spatial heterogeneity, with Cd showing the highest exceedance rate of agricultural soil screening values, followed by Cu and Pb. Considerable differences in crop contamination were observed, with pepper exhibiting the highest exceedance rates for Cr (38.5%, 5/13) and Cd (23.1%, 3/13), while edamame showed an elevated Cd exceedance rate (18.2%, 6/33). Soil–crop relationships varied substantially among metals and crop types. Ridge regression achieved higher predictive performance for crop Cd (cross-validated R2 = 0.465–0.475) than for Pb (0.071–0.096) and Cr (0.093–0.122), while incorporating available metal concentrations and soil pH provided no consistent improvement. These findings reveal the metal- and crop-specific nature of heavy metal accumulation in agricultural products and demonstrate that soil contamination levels alone may not adequately characterize crop contamination. Integrating soil assessments with crop-specific monitoring is therefore essential for more reliable food safety evaluation in mining-impacted agricultural areas.</div></details>
+</div>
+<div class="card"><div class="title">Indirect Effects of Deer‐Induced Understory Disappearance on Soil Microbial Activity in Southern‐Limit Beech Forests<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Mimori Oyamada, Erika Kawakami, Kazushige Uemori, Ryuji Ichihashi, T. Hishi...</div>
+<div class="meta-line">Venue: Ecological Research</div>
+<div class="meta-line">Published: 2026-12-06</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/1720e498352cfd456c3fd5dfd1bd89608aed3b0d">Abs</a> · <a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1440-1703.70164">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ 
+ The increase in deer populations has caused substantial losses of understory vegetation; however, their regional‐scale impacts on soil ecosystem functions and its legacy effects remain elusive. This study examined the effects of the disappearance of dwarf bamboo (
+ Sasa
+ spp.) induced by deer browsing on soil properties and microbial activity, focusing on the time elapsed since
+ Sasa
+ disappearance across six mountainous beech (
+ Fagus crenata
+ ) forests in central Kyushu, Japan. We compared sites where
+ Sasa
+ remained intact (
+ Sasa
+ sites) with those where it had disappeared (No‐
+ Sasa
+ sites). Our results showed considerable degradation of soil properties at the No‐
+ Sasa
+ sites: soil bulk density and pH were higher, whereas soil organic matter (SOM) content, total carbon, total nitrogen, and O‐layer thickness were lower than those at the
+ Sasa
+ sites. The number of years since the disappearance of
+ Sasa
+ had a significant negative effect on SOM content, although basal respiration was not directly affected. Structural equation modeling demonstrated that
+ Sasa
+ disappearance did not directly influence soil basal respiration but indirectly affected it through a decrease in SOM content. Thus, the disappearance of understory vegetation may trigger a cascading effect that impairs soil biological activity by changing the physical and chemical environment of the soil. This suggests that soil microbial activity, as reflected by basal respiration, may be relatively more resilient than soil properties. Conservation efforts should prioritize early interventions, such as deer exclosures, in areas where understory vegetation is still present, to prevent further degradation of soil ecosystem functions in vulnerable southern‐limit forests.
+</div></details>
+</div>
+<div class="card"><div class="title">Synthesis and adsorption performance of rice‐husk‐ash‐derived zeolite
+ NaX
+ for cation‐exchange Pb(
+ II
+ ) removal<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Hoang Pham, Nguyen-Phap-Tri Le, Duy-Khoi Nguyen, Lam Van Tan, P. Hong...</div>
+<div class="meta-line">Venue: Journal of Chemical Technology &amp;amp; Biotechnology</div>
+<div class="meta-line">Published: 2026-12-06</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/5b9cd970ee11c07fb5994394b4a6c4bb050ab06a">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ 
+ 
+ NaX zeolite, characterized by its high surface area and large pore size, shows great potential for the removal of heavy metal ions from aqueous solutions. In this study, we optimized factors affecting the synthesis of NaX zeolite from Vietnamese rice husk byproducts.
+ 
+ 
+ 
+ 
+ The synthesized NaX zeolite (molar ratio SiO
+ 2
+ /Al
+ 2
+ O
+ 3
+  = 4.0, aged for 48 h at room temperature, and hydrothermal treatment for 36 h at 100 °C) exhibited a surface area of 708 m
+ 2
+ /g, with an external surface area of 15 m
+ 2
+ /g and a pore volume of 0.32 cm
+ 3
+ /g. The Pb(II) uptake of NaX zeolite was investigated under varying pH values (2.0–5.0), adsorption times (5–75 min), Pb(II) concentrations (500–1000 mg/L), adsorbent weights (0.05–0.15 g), and KCl ionic strengths (0.05–0.25 M) to determine the optimal adsorption conditions. The nature of the adsorption process was evaluated using analytical methods (XRD, FTIR, SEM–EDX mapping, BET‐BJH), in conjunction with kinetic and isotherm models. Under optimal experimental conditions (pH 5.0, temperature of 307 K, and an adsorbent dosage of 1 g/L), the adsorption process achieved rapid thermodynamic equilibrium within just 55 min. The maximum monolayer adsorption capacity derived from the Langmuir isotherm model reached an exceptional (465.27 mg/g), representing a &gt;87% absolute removal efficiency from highly concentrated heavy metal solutions.
+ 
+ 
+ 
+ 
+ The findings in this study suggest that utilizing byproducts to synthesize NaX zeolite for heavy metal removal in water has significant scientific and practical implications, particularly for real‐world wastewater treatment applications and for reducing environmental burdens. © 2026 Society of Chemical Industry (SCI).
+</div></details>
+</div>
+</div>
+<details style="margin-top:16px" class="detail"><summary>History</summary>
+<div class="history-list">
+
+</div>
+</details>
+<div class="footer">Generated by article_tracker</div>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  function apply(t){
+    if(t==='dark')root.setAttribute('data-theme','dark');
+    else if(t==='light')root.removeAttribute('data-theme');
+    else{
+      if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)
+        root.setAttribute('data-theme','dark');
+      else root.removeAttribute('data-theme');
+    }
+  }
+  var t=localStorage.getItem('theme')||'light';
+  if(!['light','dark','auto'].includes(t))t='light';
+  apply(t);
+  window.__toggleTheme=function(){
+    var cur=localStorage.getItem('theme')||'light';
+    if(cur==='light')cur='dark';
+    else if(cur==='dark')cur='auto';
+    else cur='light';
+    localStorage.setItem('theme',cur);apply(cur);
+    var el=document.getElementById('theme-label');
+    if(el)el.textContent=cur.toUpperCase();
+  };
+  window.__expandAll=function(open){
+    document.querySelectorAll('details').forEach(function(d){d.open=!!open});
+  };
+})();
+</script>
+</body>
+</html>
