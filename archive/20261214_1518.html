@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Tracker</title>
+<style>:root{--acc:#16a34a}</style>
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--text:#0f172a;--muted:#667085;--border:#e5e7eb;--acc:#2563eb}
+:root[data-theme="dark"]{--bg:#0b0f17;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--border:#1f2937;--acc:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6}
+.container{max-width:900px;margin:0 auto;padding:18px}
+.header{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:8px 0 16px;flex-wrap:wrap}
+h1{font-size:22px;margin:0}
+.badge{font-size:12px;color:#111827;background:var(--acc);padding:2px 8px;border-radius:999px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.title{font-weight:700;margin:0 0 6px 0;font-size:18px}
+.meta-line{color:var(--muted);font-size:13px;margin:2px 0}
+.links a{color:var(--acc);text-decoration:none;margin-right:12px}
+.links a:hover{text-decoration:underline}
+.detail{margin-top:10px;background:rgba(2,6,23,.03);border:1px solid var(--border);border-radius:10px;padding:8px 10px}
+summary{cursor:pointer;color:var(--acc)}
+.mono{white-space:pre-wrap;background:rgba(2,6,23,.03);border:1px solid var(--border);padding:10px;border-radius:10px}
+.tier-badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px}
+.tier-core{background:#dbeafe;color:#1d4ed8}
+.tier-proxy{background:#fef3c7;color:#92400e}
+.tier-eco{background:#d1fae5;color:#065f46}
+.tier-noise{background:#f3f4f6;color:#6b7280}
+[data-theme="dark"] .tier-core{background:#1e3a5f;color:#93c5fd}
+[data-theme="dark"] .tier-proxy{background:#422006;color:#fbbf24}
+[data-theme="dark"] .tier-eco{background:#064e3b;color:#6ee7b7}
+[data-theme="dark"] .tier-noise{background:#374151;color:#9ca3af}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--border);background:var(--card);padding:6px 10px;border-radius:10px;cursor:pointer;color:var(--text)}
+.btn:hover{border-color:var(--acc)}
+.hr{height:1px;background:var(--border);margin:14px 0}
+.history-list a{display:block;color:var(--acc);text-decoration:none;margin:4px 0}
+.history-list a:hover{text-decoration:underline}
+.footer{color:var(--muted);font-size:13px;margin:20px 0 10px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>Paper Tracker</h1>
+<div style="display:flex;gap:10px;align-items:center">
+
+<div class="controls">
+  <button class="btn" onclick="__toggleTheme()">Theme: <span id="theme-label" style="margin-left:6px">AUTO</span></button>
+  <button class="btn" onclick="__expandAll(true)">Expand All</button>
+  <button class="btn" onclick="__expandAll(false)">Collapse All</button>
+</div>
+<span class="badge">2026-12-14 15:18 · Core 9 · Proxy 4 · Eco 3</span>
+</div>
+</div>
+<div class="hr"></div>
+<div class="row">
+<div class="card"><div class="title">Rice Uptake of Per- and Polyfluoroalkyl Substances in Nitric Acid-Induced Acidified Paddy Fields: External-Internal Contributions of Rice Rhizospheric Soils and Roots.<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">7</span></div>
+<div class="meta-line">Authors: Jian-Yi Wu, Wen-Hui Zhao, Wu-Xia Bi, Zhi-Hua Wang, Xin-Lin Huang...</div>
+<div class="meta-line">Venue: Journal of agricultural and food chemistry</div>
+<div class="meta-line">Published: 2026-12-07</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/59b5c5229969f1ec96a3adfa6b9f121ce51df505">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Soil acidification affects the rice plant bioavailability of per- and polyfluoroalkyl substances (PFAS) in paddy soil ecosystems. This study uncovered the soil-plant migration of PFAS in fallow and cultivated paddy fields undergoing soil acidification. In fallow soils, 19 PFAS compounds in soil solution decreased from 21.48-98.02 to 1.57-17.51% after soil acidification, while PFAS in soil microbes increased from 0.01-2.53 to 14.92-64.71%, and they were mainly associated with soil viral radD (relative contribution, 28.10%), rtpR (22.48%), and queE (18.60%) genes. During the seedling and tillering stage of rice cultivation, soil acidification (pH = 5.5-6.0) enhanced PFAS phytoenrichment. This enhancement was attributed to both the external rhizospheric soil metabolic conversion of phosphatidyl-glycerol to cardiolipin (bacteria) and DNA replication (archaea), and the internal metabolisms of root plant hormone signal transduction (IAA-aspartate, salicylic acid, 1-O-indol-3-ylacetylglucose, and indole-3-lactic acid; seedling stage) and glutathione metabolism (glutathione, glutamic acid, and glutamine; tillering stage).</div></details>
+</div>
+<div class="card"><div class="title">Field Evaluation of γ-Polyglutamic Acid Application in Newly Reclaimed Farmland: Soil Properties, Rhizosphere Microbiome, Metabolite Profiles, and Wheat Productivity<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">5</span></div>
+<div class="meta-line">Authors: K. Du, Qing-Yi Sun, Shi-Heng Tu, Yong Xu, Xue Lei...</div>
+<div class="meta-line">Venue: Microorganisms</div>
+<div class="meta-line">Published: 2026-12-07</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/5dd3f51542e39fdea8870de1fa8aeac3d83b94e3">Abs</a> · <a href="https://www.mdpi.com/2076-2607/14/12/2871/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Newly reclaimed farmland suffers from fragile soil structure, low nutrient availability and immature soil ecological functions, severely limiting agricultural productivity restoration. As a green and efficient soil amendment, γ-polyglutamic acid (γ-PGA) has great potential for soil improvement, whereas its microbial regulation mechanisms and metabolic responses in reclaimed soil remain poorly clarified. In this study, a full-season field experiment was conducted in newly reclaimed farmland of Chengdu, China. Combined analyses of soil physicochemical properties, 16S rRNA high-throughput sequencing and untargeted metabolomics were performed to systematically explore the regulatory effects of γ-PGA. The results showed that γ-PGA application significantly promoted macroaggregate formation (up to 84.61% increase), raised soil particle fractal dimension by 2.30–3.95%, reduced cumulative water infiltration by 6.01–15.28%, and increased urease, sucrase and alkaline phosphatase activities by up to 25.40%, 130.97% and 124.06%, respectively. Importantly, γ-PGA effectively reshaped rhizosphere bacterial communities. At maturity, it increased bacterial richness (Ace, Chao1) and Shannon diversity by over 100% and 19.92%, respectively, while enriching core functional microorganisms such as Proteobacteria, Bacteroidota and Cyanobacteria involved in soil nutrient cycling and ecological maintenance. Soil metabolomic analysis demonstrated that γ-PGA predominantly regulated carbohydrate and polysaccharide metabolic pathways, with 83 out of 93 differential metabolites upregulated, thereby reconstructing the soil metabolic network. Notably, γ-PGA amendment was associated with improved wheat yield components and higher grain yield, alongside increases in grain protein and starch contents. These findings provide independent field evidence supporting the potential of γ-PGA to improve soil quality and agricultural productivity in newly constructed reclaimed terraces and highlight its prospects for ecological restoration and sustainable utilization of newly reclaimed farmland.</div></details>
+</div>
+<div class="card"><div class="title">Biochar Promotes the Recovery of Rice Yields in Soda–Saline–Alkali Soil by Enhancing Potassium Supply Rather than Alleviating Sodicity<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">4</span></div>
+<div class="meta-line">Authors: Ying-Hao Song, Shuang-Shuang Yan, C. Bao, Chao Yan, Xiaochen Lyu...</div>
+<div class="meta-line">Venue: Agronomy</div>
+<div class="meta-line">Published: 2026-12-07</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/096f9d1451ecae5bcaef596dfbb70962b4061830">Abs</a> · <a href="https://doi.org/10.3390/agronomy16232482">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Soda–saline–alkali soils constrain crop production through high pH, sodium accumulation, and low nutrient availability, yet whether biochar can drive their ecological recovery, and at what rate, remains unresolved. Using a long-term paddy soil (N) and a soda–saline–alkali soil (S) as controls and four biochar rates (0.25%, 0.50%, 1.00%, and 5.00%; SC1, SC2, SC4, and SC20), we measured soil physicochemical properties, bacterial and fungal communities, functional predictions, and rice physiology and yield. Biochar did not lower total salinity but restructured ion composition: pH fell from 9.65 in S to 8.77–9.04, exchangeable K+ under 5.00% biochar reached 291.84 mg kg−1 (2.8 times that of S), and yield rose from 19.59 to 44.11 g per hill. Yield correlated strongly with exchangeable and available K+ but not with ESP (r = 0.060), indicating that potassium supply rather than sodicity alleviation drove recovery. Bacteria responded as a whole community (22 of 24 Mantel factors significant), whereas fungi responded through few taxa (5), and available phosphorus explained most variance in RDA. Stress-adaptation functions responded at low doses, while MBC, MBN, and SOC recovered only at 5.00%. Biochar thus restores the soil–microbial–plant system by restructuring the ionic environment, improving resource supply and alleviating PSII damage during tillering.</div></details>
+</div>
+<div class="card"><div class="title">The Trade-Off Between Methane and Nitrous Oxide Emissions from a Paddy Soil Triggered by the Interactive Effects of Acetate and Nitrate<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">4</span></div>
+<div class="meta-line">Authors: Xiao-Qing Liu, Bian-Xia Wang, Peng Xu, Imran Khan, Xin-Rui Li...</div>
+<div class="meta-line">Venue: Agronomy</div>
+<div class="meta-line">Published: 2026-12-07</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/1353b028deeb31be3283ff09a53fb2b8db9ffac0">Abs</a> · <a href="https://www.mdpi.com/2073-4395/16/23/2478/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Methane (CH4) and nitrous oxide (N2O) emissions from flooded paddy soils are influenced by acetate and nitrate availability, but their combined effects remain insufficiently understood. Therefore, understanding how acetate and nitrate availability jointly regulate CH4 and N2O emissions is important for identifying strategies to reduce the greenhouse gas trade-off in flooded paddy soils. Ultimately, labile carbon (C) compounds and nitrogen (N) fertilization are the main drivers of these CH4 and N2O emissions. A 42-day laboratory incubation experiment was conducted using a 3 × 3 factorial design with three independent biological replicates per treatment. Acetate-C was applied at 0, 10, and 20 mg C kg−1 dry soil, and nitrate was applied at 0, 150, and 300 mg kg−1 dry soil, resulting in nine treatment combinations. Acetate addition increased cumulative CH4 emissions by 12.1- and 23.4-fold at the low and high acetate levels, respectively, whereas nitrate addition reduced cumulative CH4 emissions by 58.2% and 65.2% at the low and high nitrate levels, respectively. In contrast to acetate addition alone, nitrate-containing treatments exhibited higher soil microbial biomass carbon (MBC) contents. The addition of different NO3− concentrations with acetate levels reduced soil acetate content, pH values, and CH4 emissions. This suggests that nitrate addition may have suppressed CH4 emissions through competition for electron donors, although this mechanism was not directly verified. Acetate addition increased cumulative N2O emissions by 2.16- and 2.69-fold, whereas nitrate addition increased cumulative N2O emissions by 11.79- and 20.01-fold at the low and high addition levels, respectively. In conclusion, the relative reduction in CH4 and N2O emission was a function of NO3− in paddy soil. Overall, the results revealed that the turnover of labile C compounds significantly increased dissolved organic carbon (DOC) contents of the soils, which further facilitated CH4 emissions from rice paddies soils. In contrast, NO3− application offered a probable means to mitigate CH4 emission from rice paddies. Moreover, increased NO3− availability promoted higher NO3− concentrations, and their further consumption facilitated both nitrification and denitrification and increased N2O emissions from rice paddies. Overall, nitrate addition reduced CH4 emissions but increased N2O emissions, indicating a greenhouse gas trade-off under flooded conditions. Based on the combined GWP of CH4 and N2O, the N1 treatment exhibited the lowest mean GWP among the nine treatments, although it was not significantly different from the control and N2 treatments. In summary, the present study provides a scientific basis for exploring the important scientific and technological issues relevant to GHG emissions and coupled cycling of C and N in rice paddy ecosystems.</div></details>
+</div>
+<div class="card"><div class="title">Geospatial machine learning framework for digital soil functionality assessment using remote sensing and GIS data in arid environments in Saudi Arabia<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">4</span></div>
+<div class="meta-line">Authors: H. Ibrahim, A. Al-Huqail, A. Alomran, A. El-Shafei, Abdullah M. Alhajoj...</div>
+<div class="meta-line">Venue: Frontiers in Environmental Science</div>
+<div class="meta-line">Published: 2026-12-07</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/de68849189a9abe4b4279132a100f10566e3c146">Abs</a> · <a href="https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2026.1988905/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ Soil degradation and declining ecosystem function are major challenges in arid and semi-arid regions, especially under increasing climate variability and land-use pressure. Traditional soil quality assessment methods are limited because they rely on static indicators and cannot capture complex nonlinear relationships between soil properties, vegetation, climate variability, and geomorphology. This study proposes a reproducible geospatial machine learning framework for digital soil functionality assessment by integrating field soil measurements, remote sensing, GIS, and machine learning techniques. A GIS-based stratified grid sampling design was used to collect 350 composite soil samples from 175 geographic sampling locations across two soil depths in the Huraymila and Qasim study regions. A multi-source geodatabase was developed using Sentinel-2 Normalized Difference Vegetation Index (NDVI), Landsat land surface temperature (LST), Soil Moisture, climate variables, and topographic features. A spatially explicit Soil Functionality Index (SFI) was developed using a weighted additive model, and three machine learning models (Random Forest (RF), XGBoost, and Support Vector Regression (SVR)) were comparatively evaluated. Feature selection and model interpretation using RF and permutation importance identified salinity-related indicators, organic matter (OM), and cation exchange capacity (CEC) as the most influential drivers of the SFI across both regions, highlighting their key roles in soil fertility and ecosystem functioning. The XGBoost model achieved the highest accuracy (R
+ 2
+ = 0.89), followed by RF (R
+ 2
+ = 0.87), demonstrating the effectiveness of ensemble learning in capturing nonlinear environmental relationships. Results showed that Huraymila exhibits greater spatial variability in soil functionality, while Qasim shows more persistent structural limitations, and comparatively lower spatial variability. Based on the adopted SFI classification, 18.8% of Huraymila and 64.3% of Qasim fell within the very-low and low SFI classes. These percentages indicate areas of relatively low soil functionality according to the proposed index and should not be interpreted as estimates of confirmed soil degradation. Degraded areas were characterized by high salinity, sandy texture, low water-holding capacity, and reduced nutrient retention. Overall, the proposed reproducible geospatial machine learning framework provides a robust, transparent, and spatially explicit approach for digital soil functionality assessment by integrating remote sensing, GIS, and field observations. The framework provides a transferable decision-support workflow for climate-smart agriculture, desertification mitigation, and sustainable land management in Saudi Arabia and other dryland ecosystems.
+</div></details>
+</div>
+<div class="card"><div class="title">Variation in Soil pH and Available Nutrients Across 20 Panchayats in Sri Ganganagar North Block, Rajasthan, India<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Rakesh Singh, N. K. Yadav, Satdev, Pradeep Kumar, Vijendra...</div>
+<div class="meta-line">Venue: International Journal of Plant &amp;amp; Soil Science</div>
+<div class="meta-line">Published: 2026-12-07</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/37324e0f43fbd5b0dc5947dcbfe7126058a740d0">Abs</a> · <a href="https://doi.org/10.9734/ijpss/2026/v38i126479">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Understanding spatial variations in soil fertility is essential for developing location-specific nutrient management strategies in arid agricultural regions. This study assessed variations in soil pH and available macronutrients across 20 panchayats in Sri Ganganagar North Block, Rajasthan, India, during 2025–2026. Forty surface soil samples (0–15 cm depth) were collected from cultivable areas and analysed for pH, electrical conductivity (EC), organic carbon (OC), and available nitrogen, phosphorus and potassium. Descriptive statistics and Pearson’s correlation analysis were employed to evaluate variability and relationships among the measured soil properties. Soil pH ranged from 8.145 to 8.725, with a mean of 8.523 and a coefficient of variation (CV) of 1.89%, indicating consistently alkaline conditions. Phosphorus exhibited the highest relative variability (CV = 54.63%), followed by EC (41.74%), potassium (34.41%), OC (28.13%) and nitrogen (24.92%). The phosphorus distribution was strongly positively skewed owing to a high value recorded at Hindumalcot. Electrical conductivity showed a significant positive correlation with available potassium (r = 0.519, p = 0.019) and a significant negative correlation with available nitrogen (r = −0.487, p = 0.029). The remaining pairwise correlations were statistically non-significant. These findings demonstrate differences in nutrient availability despite relatively uniform soil pH and highlight the importance of localised soil fertility assessments. The results provide baseline information for further soil investigations and the development of site-specific nutrient management strategies in the study area.</div></details>
+</div>
+<div class="card"><div class="title">Freeze-Thaw Cycles Increase CO₂ Emissions and Alter Soil Organic Carbon Stability in the Greater Khingan Permafrost Region<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Zhi-Chao Cheng, Yun-Bing Jiang, Si-Yuan Liu, Hong Pan, Li-Bin Yang</div>
+<div class="meta-line">Venue: Microbial Ecology</div>
+<div class="meta-line">Published: 2026-12-07</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/e5ec18b6609ee420972f9182628a9eec37ffc398">Abs</a> · <a href="https://doi.org/10.1007/s00248-026-02938-5">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ 
+ Climate warming can alter freeze–thaw cycles, thereby influencing soil CO₂ emissions and the composition of soil organic carbon (SOC) fractions. However, the responses of organic carbon fractions and CO₂ emissions in deeper soils of permafrost regions remain insufficiently understood. In this study, a laboratory freeze–thaw experiment was conducted using soils from the shallow (0–20 cm) and deeper (40–70 cm) layers of the Greater Khingan Mountains, with nine freeze–thaw cycles under low-intensity (− 5 to 5 °C) and high-intensity (− 10 to 10 °C) treatments. CO₂ emissions were measured using gas chromatography, SOC fractions were determined by particle-size fractionation, microbial biomass and community composition were characterized using phospholipid fatty acid (PLFA) analysis, and microbial necromass carbon was quantified using amino sugar analysis. The results showed that freeze–thaw cycles significantly increased CO₂ emissions, with cumulative emissions significantly higher in the shallow soil layer than in the deeper soil layer (
+ P
+  &lt; 0.05). Freeze–thaw treatments generally decreased soil total nitrogen (TN) content and pH while increasing dissolved organic carbon (DOC), with significant changes depending on soil depth and treatment conditions (
+ P
+  &lt; 0.05). In both soil layers, mineral-associated organic carbon (MAOC) content decreased significantly, whereas particulate organic carbon (POC) content and its contribution to SOC increased significantly (
+ P
+  &lt; 0.05), despite no significant change in total SOC (
+ P
+  &gt; 0.05). Microbial biomass was generally higher in the shallow soil layer, while individual PLFA groups exhibited different responses to freeze–thaw treatments. Microbial alpha diversity also changed significantly in the deeper soil layer (
+ P
+  &lt; 0.05). Bacterial, fungal, and total microbial necromass carbon decreased significantly in both soil layers, whereas the relative contribution of bacterial necromass carbon increased significantly (
+ P
+  &lt; 0.05). Redundancy analysis (RDA) identified TN, DOC, and pH as significant variables associated with microbial community composition, with SOC also showing a significant association in the shallow soil layer (
+ P
+  &lt; 0.05). Exploratory partial least squares path modeling (PLS-PM) indicated that CO₂ emissions were positively associated with organic carbon fractions in both soil layers, whereas soil physicochemical properties and microbial characteristics exhibited different associations with CO₂ emissions between the two layers (
+ P
+  &lt; 0.05 for the reported significant paths). Overall, freeze–thaw cycles enhanced CO₂ emissions and shifted SOC composition toward a greater relative contribution of potentially labile carbon fractions, without a significant reduction in total SOC.
+</div></details>
+</div>
+<div class="card"><div class="title">Human Perturbation of Global Biogeochemical Cycles: Greenhouse-Gas Trends and Ecosystem Consequences<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Tao Luo, Ru-Yi Yin, Yang Guo</div>
+<div class="meta-line">Venue: Global Decarbonisation</div>
+<div class="meta-line">Published: 2026-12-07</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/7340af50cb1fd554db8c4d5cd426dc3aaa975e29">Abs</a> · <a href="https://caravelpress.com/journals/gd/articles/2026.020/gd.2026.020.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Human activities alter carbon, nitrogen, phosphorus, and sulfur transfers among Earth’s reservoirs. This study combines a literature synthesis of these four cycles with NOAA greenhouse-gas records and NASA GISTEMP v4 temperature anomalies downloaded on 2 December 2026. Mauna Loa monthly CO₂ increased from 315.71 ppm in March 1958 to 426.69 ppm in October 2026 (linear trend = 1.672 ppm yr⁻¹; R² = .976). Global marine-surface CH₄ increased from 1,625.96 ppb in July 1983 to 1,936.37 ppb in August 2026 (5.894 ppb yr⁻¹; R² = .946), and N₂O increased from 316.30 to 340.02 ppb between January 2001 and August 2026 (.956 ppb yr⁻¹; R² = .993). Annual CO₂ and temperature anomalies were strongly correlated over 1979–2025 (r = .951; n = 47). The correlation weakened after first differencing (r = .283; n = 46; nominal p = .057). Exploratory ARIMA filtering yielded a residual correlation of .496 (n = 41; nominal p = .000986), showing sensitivity to temporal treatment. Decadal and seasonal analyses characterize atmospheric accumulation and variability. The literature synthesis connects carbon accumulation with warming and ocean acidification, reactive nitrogen and phosphorus with nutrient pollution, and sulfur emissions with acid deposition and aerosol effects. The combined evidence supports coordinated climate mitigation, nutrient management, pollution control, and ecosystem restoration.</div></details>
+</div>
+<div class="card"><div class="title">Limited integration of user-provided soil physical data in commercial precision agriculture platforms: an empirical usability assessment<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Hanna Radziuk, M. Świtoniak</div>
+<div class="meta-line">Venue: Precision Agriculture</div>
+<div class="meta-line">Published: 2026-12-07</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/1ba25d44eb169918c30e33ccfbe31f94f0c14000">Abs</a> · <a href="https://link.springer.com/content/pdf/10.1007/s11119-026-10488-6.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Farmers increasingly possess field-verified soil physical data from laboratories and public programs. Soil physical properties — including texture, bulk density, and soil structure parameters — represent persistent constraints on root development, water retention, and crop productivity that recur across years regardless of management practices. This study empirically evaluated whether commercial precision agriculture (PA) platforms in their free-to-use functionality can provide technical pathways for farmers and agronomists to import, visualize, and incorporate such data into management workflows. User-experience testing was conducted on nine commercial PA platforms. Using a standardized test dataset from an erosion-prone field in Poland (66 georeferenced sampling points; particle-size distribution, soil organic carbon, soil erodibility), data upload was attempted in three standard formats (CSV, Shapefile, GeoTIFF), and import success, visualization capability, and the existence of a technical pathway from data upload to decision-support functions were assessed. Three platforms were inaccessible due to dealer-dependency or ecosystem restrictions. Four platforms failed at data import due to format incompatibility or paywall restrictions. Two platforms achieved partial visualization but misclassified soil physical properties through inappropriate semantic categories. None provided a functional pathway from data upload to diagnostic or decision-support management. None of the directly accessible workflows provided native, operational support for incorporating user-provided soil physical data into decision-support functions. Current PA infrastructure prioritizes operational yield data over soil physical properties, creating barriers for farmers seeking to incorporate field-verified soil knowledge into management workflows. This structural limitation has direct implications for the implementation of emerging EU soil monitoring policy objectives.</div></details>
+</div>
+<div class="card"><div class="title">Synergistic Effect of Vermicompost, Egyptian Rock Phosphate and Consortium of Plant Growth- Promoting Rhizobacteria on Yield, Quality and Salinity Tolerance of Coriander (Coriandrum sativum L.)<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Venue: The future of Horticulture</div>
+<div class="meta-line">Published: 2026-12-07</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/08bef7ae850cd1cd3b144e8e1ec8277ab32bb45b">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Salinity is a major constraint to sustainable agriculture in Egypt, especially in newly reclaimed areas. This study therefore explores alternative strategies to reduce soil salinity stress and enhance coriander (Coriandrum sativum L.) yield in sandy loam soils. To explore sustainable approaches to mitigate salinity stress, we conducted two factorial split-plot experiments during the two successive growing seasons of 2024/2025 and 2025/2026 at the Farm of Soils, Water, and Environ. Res. Inst., Agric., Res. Center in Sahl El-Tina Agric. Res. Station (North of Egypt) to investigate the effects of Pseudomonas fluorescens, Bacillus polymyxa, and Bacillus megatherium var. Phosphaticum as Phosphate-Solubilizing Bacteria (PSB) alone or with Egyptian rock phosphate (ERP) at (150 kg/fed) with four levels of Vermicompost (VC) (0, 2, 4, 6 ton/fed) and their interactions under saline-sodic soil conditions on growth, seed yield, essential oil %, essential oil yield and its components, and chemical composition of coriander plant and properties of soil. Gradual and significant increases in plant height (cm), number of branches and umbels per plant, fresh and dry weights per plant (g), weight of 100 fruits (g), fruit yield per plant (g), essential oil percentage in fruits, and essential oil yield per plant (ml), as well as (myrcene, linalool, and geraniol) percentages, were recorded in the plants treated with the combination treatment of (ERP) and (PSB) under (VC) at 4 ton/fed. In addition, the chemical analysis of Total chlorophyll, total carbohydrates, N, P, and K percentages in leaves and nitrogenase and dehydrogenase activities of the soil were recorded to increase with the tested treatments, especially the combination treatment of (ERP) and (PSB) under (VC) at 4 ton/fed, followed by the treatment of (ERP) and (PSB) under (VC) at 6 ton/fed. While these treatments decreased proline content in fresh leaves, all tested treatments increased N percentage, soil pH, and EC, which was reflected in the quality and quantity of coriander plants. Conclusion: Based on the obtained results, the integration of Phosphate-Solubilizing Bacteria (PSB) and Egyptian rock phosphate (ERP) treatment under Vermicompost (VC) at (4 ton/fed) can be recommended as a sustainable agronomic practice to improve vegetative growth, essential oil composition, and nutritional quality of coriander plants under saline-sodic soil conditions.</div></details>
+</div>
+<div class="card"><div class="title">Measurement report: Year-long spatially distributed ammonia measurements at poultry, pig and dairy farms in Sweden<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: S. Hellsten, Sofie Petersson, M. Tigli, Audric Vigier, Cristina Martín Hernández...</div>
+<div class="meta-line">Venue: Atmospheric Chemistry and Physics</div>
+<div class="meta-line">Published: 2026-12-07</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/7a349095517030a0fa6e02180f63d2098e8714e1">Abs</a> · <a href="https://acp.copernicus.org/articles/26/17421/2026/acp-26-17421-2026.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ Ammonia (NH
+ 3
+ ) emissions from agriculture contribute significantly to air pollution and nitrogen deposition, with implications for human health and sensitive ecosystems. However, long-term, spatially resolved field observations comparing NH
+ 3
+ concentration patterns among different livestock production systems in northern Europe remain limited. This study provides a year-long assessment of temporal and spatial NH
+ 3
+ variability around three Swedish farms, pig, poultry, and dairy, and examines how temperature, farm management practices, and distance from emission sources shape observed concentration patterns. Monthly average NH
+ 3
+ concentrations were recorded from June 2023 to May 2024 across nine sampling locations around each farm. Annual mean concentrations ranged from 1.8–17.0 (poultry), 4.9–22.5 (pig), and 4.3–23.7 µg m
+ −3
+ (dairy), substantially exceeding nearby background concentrations of 0.44–0.45 µg m
+ −3
+ and exceeded the 1 µg m
+ −3
+ critical level for lichens and mosses at all sampling sites. Concentrations generally decreased with distance from livestock housing and were positively correlated with ambient temperature at all three farms. Temporal variability was most pronounced at the pig and dairy farms, reflecting manure handling, housing conditions, and other management activities. A distinct April peak at the pig farm was likely related to slurry spreading. These findings show that both continuous housing emissions and episodic manure application elevate NH
+ 3
+ concentrations near farms. The findings provide a robust observational basis for refining agricultural NH
+ 3
+ emission inventories and supporting mitigation efforts under national and European air quality and environmental policies.
+</div></details>
+</div>
+<div class="card"><div class="title">Contrasting effects of river and erosion-derived inputs on Arctic Ocean acidification<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Helene A. L. Hollitzer, L. Bopp, J. Terhaar</div>
+<div class="meta-line">Venue: Biogeosciences</div>
+<div class="meta-line">Published: 2026-12-07</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/b7f7756889365141a5151463863474ca7bb212af">Abs</a> · <a href="https://bg.copernicus.org/articles/23/8803/2026/bg-23-8803-2026.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ Although the Arctic Ocean is relatively small in volume, its extensive coastline delivers large quantities of terrigenous material from rivers and coastal erosion. As a result, the Arctic Ocean is impacted more strongly by terrigenous material than most other parts of the global ocean. Yet the effect of this material on carbon cycling and ocean acidification remains poorly quantified. In this study, we use an ocean biogeochemical model driven by observation-based estimates of terrigenous carbon, alkalinity, and nutrients to evaluate their contribution to the mean state, depth pattern, and seasonal cycle of ocean acidification, as measured by the aragonite saturation state. Riverine alkalinity generally mitigates acidification, whereas organic carbon from coastal erosion intensifies it. Nutrients from both sources mitigate ocean acidification at the surface by stimulating primary production, but intensify it at depth through subsequent remineralisation. Together, riverine and erosion-derived inputs account for about 20 %–40 % of the seasonal amplitude of the saturation state in the Arctic surface ocean. This amplification is primarily driven by higher summertime saturation state values. Terrigenous inputs also reduce the Arctic Ocean&#x27;s capacity to absorb atmospheric CO
+ 2
+ by 17 %–25 %. We further test how recently revised, lower estimates of erosion-derived inputs would affect our results, bringing the simulated Arctic CO
+ 2
+ sink closer to observation-based estimates. Accurately representing carbon and nutrient inputs from rivers and coastal erosion in biogeochemical models is therefore important for reliable assessments of ocean acidification, ecosystem health, and carbon budgets in the Arctic Ocean.
+</div></details>
+</div>
+<div class="card"><div class="title">ISOLATION AND STRUCTURAL CHARACTERIZATION OF APIGENIN FROM IRAQI OCIMUM BASILICUM L. AND EVALUATION OF ANTIOXIDANT ACTIVITY<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Zahraa M. Saleh, A. A. Tawfeeq</div>
+<div class="meta-line">Venue: Asian Journal of Pharmaceutical and Clinical Research</div>
+<div class="meta-line">Published: 2026-12-07</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/a5a724775aae08fe6f23edd3855f5c5115570829">Abs</a> · <a href="https://journals.innovareacademics.in/index.php/ajpcr/article/download/61773/34863">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Objectives: Isolation and characterization of apigenin from leaves of Ocimum basilicum L. from Iraq, evaluation of the antioxidant activities of the ethyl acetate fraction using, 2,2-diphenyl-1-picrylhydrazyl (DPPH), 2,2′-azino-bis(3-ethylbenzothiazoline-6-sulfonic acid) (ABTS), and Ferric reducing antioxidant power assay (FRAP) assays.
+Methods: Leaves were defatted with n-hexane and extracted with 85% methanol through Soxhlet extraction, followed by chloroform and ethyl acetate fractions. Apigenin was isolated chromatographically and characterized with thin-layer chromatography, high-performance liquid chromatography (LC) retention time (Rt) matching, co-injection, LC-mass spectrometry (LC-MS), Fourier transform infrared spectroscopy (FTIR), and proton nuclear magnetic resonance (¹H-NMR). Antioxidant activities were assessed at concentrations of 25–200 μg/mL, where ascorbic acid was used as reference. IC₅₀/EC₅₀ values were obtained through non-linear regression analysis using GraphPad Prism 9.4 while statistical analysis was done using two-way analysis of variance followed by Šídák’s test using the Statistical Package for the Social Sciences 16.0.
+Results: The ethyl acetate fraction gave an apigenin-like peak at Rt 9.05 min compared with Rt 9.07 min of the authentic standard. The isolated compound gave a dominant peak at Rt 9.05 min, while co-injection resulted in a single peak at Rt 9.09 min. LC-MS revealed an ion at m/z 271.7, while FTIR and ¹H-NMR further validated apigenin identity. DPPH and ABTS IC₅₀ values were 31.32±10.99 and 32.54±2.35 μg/mL, respectively, compared with 16.34±2.86 and 20.88±1.09 μg/mL for ascorbic acid. FRAP EC₅₀ values were 29.24±3.31 and 11.21±2.38 μg/mL, respectively.
+Conclusion: The combination of analytical methods revealed apigenin identity. The ethyl acetate fraction exhibited concentration-dependent antioxidant activities but lower than those of ascorbic acid.</div></details>
+</div>
+<div class="card"><div class="title">Simultaneous immobilization of Cd and As in paddy soils amended with FeSi@biochar: Unraveling abiotic-biotic coupling mechanisms.<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Han Wu, Li-Na Liu, Yi-Zi Hua, Bao-Xin Zhang, Hong-Tao Liu...</div>
+<div class="meta-line">Venue: Environmental research</div>
+<div class="meta-line">Published: 2026-12-07</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/4215afe3be4420241e49c82e5b5d0007d0756241">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Co-contamination of cadmium (Cd) and arsenic (As) in paddy soils poses severe remediation challenges due to their conflicting biogeochemical behaviors. Here, Fe- and Si-loaded biochar (FeSi@biochar) was synthesized and integrated with sequential extraction, spectroscopy, and metagenomics to gain insights into the abiotic-biotic mechanisms associated with Cd and As immobilization. Physicochemical analyses revealed that soluble silicate release potentially precipitated free Cd, decreasing exchangeable Cd by 42.09% and 37.03%, and increasing the residual fraction by 109% and 42.76%, under high pollution conditions with biochar amendments of 3.5 mg g-1 (HPS1) and 10 mg g-1 (HPS2), respectively (p &lt; 0.05). Conversely, As immobilization was more complex: although elevated pH increased As mobility, Fe and Si enhanced amorphous Fe oxide stability, while silicate co-precipitation promoted As transformation into stable residual fractions, increasing amorphous Fe/Al hydroxide-associated As by 17.51% (HPS2) and residual As by 35.48% (HPS1) and 30.86% (HPS2). Metagenomic analysis revealed the concurrent enrichment of Fe-reductase (mtrC) and As-oxidation genes (axoA), suggesting the potential occurrence of coupled Fe reduction and As oxidation processes. The decrease in exchangeable As(III) coupled with the increase in amorphous Fe oxide-associated As indicates that As re-oxidation and subsequent re-fixation potentially occurred. Exploratory PLS-SEM indicated that abiotic silicate precipitation was more strongly associated with Cd immobilization, whereas As stability showed closer association with the microbially mediated redox equilibrium. Random Forest analysis predicted total silicon and humification index as key predictors for stable As fractions. Collectively, this work suggests that the immobilization of Cd and As by FeSi@biochar is driven by abiotic and biotic processes, pointing to a chemo-biological mechanism that goes beyond simple adsorption.</div></details>
+</div>
+<div class="card"><div class="title">Deep-Learning-Assisted Optical Fiber Sensing for Ion Classification in Single-Ion Solutions<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Shen Lin, Yin Zhang</div>
+<div class="meta-line">Venue: Photonics</div>
+<div class="meta-line">Published: 2026-12-07</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/d01ef2777626aed02891a20f0535b05e9ece9e9a">Abs</a> · <a href="https://www.mdpi.com/2304-6732/13/12/1165/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">To address the increasingly severe problem of heavy metal pollution in water, we propose a deep-learning-assisted optical fiber sensing system for classifying four heavy metal ion species in single-ion solutions. The tapered single-mode fiber Mach–Zehnder interferometer (MZI) introduces a chitosan/polyacrylic acid (CS/PAA) composite coating on the tapered region to enhance the specific adsorption of Cu2+ ions. The ion adsorption process causes a local refractive index change, leading to a significant interference dip red shift. The sensitivity of this optical sensor for detecting copper ions (Cu2+) can reach up to 0.08457 nm/(µg/mL), with excellent detection performance and stability. Integrating optical fiber sensing technology with a one-dimensional convolutional neural network (CNN) enables automatic classification of four heavy metal ion species in single-ion solutions, achieving an overall classification accuracy of 97.29% and showing excellent potential for real-time environmental monitoring. This intelligent detection strategy integrates the high sensitivity of optical fiber sensing with the adaptive learning ability of deep learning, providing an approach for automated ion classification in single-ion solutions.</div></details>
+</div>
+<div class="card"><div class="title">Random forest gap-filling and prediction of N2O and CO2 fluxes in potato fields<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Matt Ball, G. Hernandez-Ramirez</div>
+<div class="meta-line">Venue: Nutrient Cycling in Agroecosystems</div>
+<div class="meta-line">Published: 2026-12-07</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/2abacb162ce308fa9a7252c00d34d9df60ffae75">Abs</a> · <a href="https://link.springer.com/content/pdf/10.1007/s10705-026-10545-6.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">This study investigates the use of random forest modelling to predict and analyse daily nitrous oxide (N2O) and carbon dioxide (CO2) fluxes in potato (Solanum tuberosum) fields, by focusing on daily flux prediction, gap-filling of missing daily flux data and the assessment of the relative importance of predictor variables for daily fluxes. Overall, this research addresses the critical need to balance agricultural productivity with environmental sustainability by examining greenhouse gas flux dynamics in crop production systems. To the best of our knowledge, this is the first study to apply random forest modelling to daily N2O and CO2 fluxes, with a separate model for each gas, in a potato production system across all three of these tasks (prediction, gap-filling and identification of important predictors) using field-specific soil and management data. The underlying measured N2O and CO2 fluxes are from a three-year field experiment conducted in potato fields at the Lethbridge Polytechnic Irrigation Demo Farm in Alberta, Canada. Random forest models and linear interpolation were both used to predict held-out daily N2O and CO2 fluxes and to gap-fill unsampled days, with the ultimate aim of generating complete flux data records over the measurement period. Performance of random forest versus linear interpolation was assessed on held-out observations using normalised root mean square error (nRMSE) and the index of agreement (d). The random forest models achieved nRMSE values of 7.28% (N2O) and 11.48% (CO2) and d values of 0.666 and 0.751, compared with nRMSE values of 11.21% and 16.21% and d values of 0.274 and 0.581 for linear interpolation of the same observations. Following the training of the random forest models, predictor variable importance analysis – using mean decrease impurity (MDI) – was also implemented. This analysis identified days after planting, soil temperature and soil moisture as the most important predictors of both N2O and CO2 fluxes in the fitted models. The findings highlight the potential of random forest modelling to improve greenhouse gas flux prediction and gap-filling within a field site, while also indicating which soil and management variables are most informative for flux prediction.</div></details>
+</div>
+</div>
+<details style="margin-top:16px" class="detail"><summary>History</summary>
+<div class="history-list">
+
+</div>
+</details>
+<div class="footer">Generated by article_tracker</div>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  function apply(t){
+    if(t==='dark')root.setAttribute('data-theme','dark');
+    else if(t==='light')root.removeAttribute('data-theme');
+    else{
+      if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)
+        root.setAttribute('data-theme','dark');
+      else root.removeAttribute('data-theme');
+    }
+  }
+  var t=localStorage.getItem('theme')||'light';
+  if(!['light','dark','auto'].includes(t))t='light';
+  apply(t);
+  window.__toggleTheme=function(){
+    var cur=localStorage.getItem('theme')||'light';
+    if(cur==='light')cur='dark';
+    else if(cur==='dark')cur='auto';
+    else cur='light';
+    localStorage.setItem('theme',cur);apply(cur);
+    var el=document.getElementById('theme-label');
+    if(el)el.textContent=cur.toUpperCase();
+  };
+  window.__expandAll=function(open){
+    document.querySelectorAll('details').forEach(function(d){d.open=!!open});
+  };
+})();
+</script>
+</body>
+</html>
