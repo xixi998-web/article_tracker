@@ -28874,5 +28874,125 @@
   "doi:10.1002/jctb.70318": {
     "source": "top_journal",
     "title": "Synthesis and adsorption performance of rice‐husk‐ash‐derived zeolite\n NaX\n for cation‐exchange Pb(\n II\n ) removal"
+  },
+  "arxiv:2612.10864": {
+    "source": "top_journal",
+    "title": "DMVA-GS: Depth-guided Generalizable 3D Gaussian Splatting with Multi-scale Voxel Attention Fusion"
+  },
+  "arxiv:2612.18033v1": {
+    "source": "arxiv",
+    "title": "3D-GIFs: 3D Gaussian Infrared Fields for Multisensory Scene Reconstruction"
+  },
+  "arxiv:2612.10215": {
+    "source": "top_journal",
+    "title": "T-LRM: teporal-aware LRM for multi-view dynamic scene reconstruction"
+  },
+  "doi:10.3390/sym18122065": {
+    "source": "top_journal",
+    "title": "Keyframe Selection and Symmetry-Aware ORB-GMS Matching for Fast 3D Reconstruction"
+  },
+  "arxiv:2612.17894v1": {
+    "source": "arxiv",
+    "title": "RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation"
+  },
+  "arxiv:2612.17922v1": {
+    "source": "arxiv",
+    "title": "Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification"
+  },
+  "arxiv:2612.12180": {
+    "source": "top_journal",
+    "title": "TAP3R: Temporal Annealing of Pacing for Recurrent 3D Reconstruction"
+  },
+  "doi:10.1109/tro.2026.3760662": {
+    "source": "top_journal",
+    "title": "ROLLER: Unlocking 3D SLAM for Underwater Robots With a Rotating Forward Looking Sonar"
+  },
+  "arxiv:2612.18550v1": {
+    "source": "arxiv",
+    "title": "EmbodiChain: Generative Simulation and Model Learning for Physical AI"
+  },
+  "arxiv:2612.18392v1": {
+    "source": "arxiv",
+    "title": "Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework"
+  },
+  "arxiv:2612.18343v1": {
+    "source": "arxiv",
+    "title": "RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures"
+  },
+  "arxiv:2612.18148v1": {
+    "source": "arxiv",
+    "title": "PolySplat: Workload-Regime-Aware Rasterization for 3D Gaussian Splatting"
+  },
+  "arxiv:2612.17828v1": {
+    "source": "arxiv",
+    "title": "Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting"
+  },
+  "arxiv:2612.18889v1": {
+    "source": "arxiv",
+    "title": "MALiBU3D: A Multitask Aerial LiDAR Benchmark for Large-Scale 3D Scene Understanding"
+  },
+  "arxiv:2612.18122v1": {
+    "source": "arxiv",
+    "title": "Probabilistic Projection for Adaptive Camera Optimization in Gaussian Splatting"
+  },
+  "arxiv:2612.18174v1": {
+    "source": "arxiv",
+    "title": "ZETA-NAV: Zero-Shot Traversability-Aware Navigation for Uncertain Off-Road Environments"
+  },
+  "arxiv:2612.18155v1": {
+    "source": "arxiv",
+    "title": "NAVSIMv2+: When Does LiDAR Help End-to-End Driving?"
+  },
+  "arxiv:2612.17737v1": {
+    "source": "arxiv",
+    "title": "Alpaca: An Interactive Platform for Social Robot Navigation"
+  },
+  "arxiv:2612.17694v1": {
+    "source": "arxiv",
+    "title": "Active Scene Graphs in CORTEX: a probabilistic cognitive architecture designed around active inference"
+  },
+  "arxiv:2612.16913v2": {
+    "source": "arxiv",
+    "title": "SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes"
+  },
+  "doi:10.65971/pis.2026.2.5": {
+    "source": "top_journal",
+    "title": "Time-series 3D reconstruction of tomato plants using a mobile rotary multi-camera imaging system: effects of angular image subsampling on SfM reconstruction performance"
+  },
+  "arxiv:2612.10865": {
+    "source": "top_journal",
+    "title": "Structure-from-Motion by Looping a Feedforward Transformer"
+  },
+  "arxiv:2612.11715": {
+    "source": "top_journal",
+    "title": "LoopViM: Looped Visual Memory Transformer"
+  },
+  "doi:10.1186/s12880-026-03122-4": {
+    "source": "top_journal",
+    "title": "Application of a combined low-dose, reduced-iodine 60 kVp whole-aorta CTA protocol with Karl-3D reconstruction: image quality and radiation dose in patients with BMI ≤ 26 kg/m²"
+  },
+  "doi:10.1145/3828644.3856997": {
+    "source": "top_journal",
+    "title": "From Geometry to Typology: Counterfactual Editability for Ancient Architecture 3D Reconstruction and Generation"
+  },
+  "arxiv:2612.11717": {
+    "source": "top_journal",
+    "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction"
+  },
+  "arxiv:2612.11564": {
+    "source": "top_journal",
+    "title": "GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation"
+  },
+  "arxiv:2612.10359": {
+    "source": "top_journal",
+    "title": "OVSQA: No-Reference Quality Assessment for Novel View Synthesis via Hierarchical Object-View-Scene Modeling"
+  },
+  "arxiv:2612.10413": {
+    "source": "top_journal",
+    "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics"
+  },
+  "doi:10.3390/bioengineering13121498": {
+    "source": "top_journal",
+    "title": "MARGT-3D: Reliability-Guided Feature Interaction for Semi-Supervised 3D Medical Image Segmentation"
   }
 }
