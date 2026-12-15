@@ -29178,5 +29178,57 @@
   "arxiv:2612.19636v1": {
     "source": "arxiv",
     "title": "LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting"
+  },
+  "doi:10.1021/acs.jafc.6c12420": {
+    "source": "top_journal",
+    "title": "Long-Term Rice Cultivation Improves Saline-Alkali Soil Quality in Association with Microbial Succession and Metabolic Reorganization."
+  },
+  "doi:10.25259/jksus_705_2026": {
+    "source": "top_journal",
+    "title": "Different crops and soil health: Effects on physicochemical properties and microbial communities"
+  },
+  "doi:10.1002/jpln.70147": {
+    "source": "top_journal",
+    "title": "Soil Property Controls on Initial Lability, Aging Kinetics, and Long‐Term Persistence of Mercury in Soils"
+  },
+  "doi:10.1371/journal.pone.0351376": {
+    "source": "top_journal",
+    "title": "Soil quality assessment in young and mature citrus orchards: Depth-dependent variations and comparison of total and minimum data set approaches"
+  },
+  "doi:10.1007/s12145-026-02338-w": {
+    "source": "top_journal",
+    "title": "Spatial prediction and digital mapping of soil pH using remote sensing and artificial neural network: a case study of Tehran Province"
+  },
+  "doi:10.65085/2507-7961.2281": {
+    "source": "top_journal",
+    "title": "Soil Fertility Status in Hass Avocado Orchards of Njombe District, Tanzania"
+  },
+  "doi:10.1002/oik.12378": {
+    "source": "top_journal",
+    "title": "Ants buffer seasonal variability in soil properties across contrasting habitats"
+  },
+  "doi:10.3390/plants15243879": {
+    "source": "top_journal",
+    "title": "Identification of Chalcone Synthase Gene Family in Soybean and Functional Verification of GmCHS22 Under Aluminum Toxicity Stress in Arabidopsis thaliana"
+  },
+  "doi:10.3986/hacq-2027-0006": {
+    "source": "top_journal",
+    "title": "Floristic and ecological characteristics and distribution of some forest fringe and related tall herb-rich thermophilous vegetation in Bulgaria and Romania"
+  },
+  "doi:10.1016/j.envres.2026.126370": {
+    "source": "top_journal",
+    "title": "Core microorganisms enhance soil multifunctionality resistance by regulating network resistance after six years of nitrogen addition in artificial grasslands."
+  },
+  "doi:10.1149/1945-7111/aecbab": {
+    "source": "top_journal",
+    "title": "Investigation of Lithium Chloride Water-in-Salt Electrolytes for Rhenium Electrodeposition"
+  },
+  "doi:10.1139/cgj-2026-0319": {
+    "source": "top_journal",
+    "title": "Innovative research infrastructure to investigate the migration of contaminants in porous media under Canadian climate conditions: A proof-of-concept study"
+  },
+  "doi:10.1016/j.envpol.2026.129722": {
+    "source": "top_journal",
+    "title": "Multi-Isotopic Fingerprinting (Pb, Cd, Zn) of Trace Metal Contamination at a Formal E-Waste Processing Facility."
   }
 }
