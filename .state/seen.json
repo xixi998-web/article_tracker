@@ -29058,5 +29058,125 @@
   "doi:10.1007/s10705-026-10545-6": {
     "source": "top_journal",
     "title": "Random forest gap-filling and prediction of N2O and CO2 fluxes in potato fields"
+  },
+  "arxiv:2612.22444v1": {
+    "source": "arxiv",
+    "title": "MambaSplat-4D: Rotation-Invariant 4D Classification of Gaussian Splatting Sequences"
+  },
+  "arxiv:2612.22924v1": {
+    "source": "arxiv",
+    "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning"
+  },
+  "arxiv:2612.22667v1": {
+    "source": "arxiv",
+    "title": "TTRG-Planner: A Robust Multi-Story Global Path Planner"
+  },
+  "arxiv:2612.21270v1": {
+    "source": "arxiv",
+    "title": "SensitiveSplat: Feed-Forward Controllable 3D Gaussian Splatting via Rendering Sensitivity and Self Distillation"
+  },
+  "arxiv:2612.20292v1": {
+    "source": "arxiv",
+    "title": "Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR"
+  },
+  "arxiv:2612.13496": {
+    "source": "top_journal",
+    "title": "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions"
+  },
+  "arxiv:2612.22925v1": {
+    "source": "arxiv",
+    "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors"
+  },
+  "arxiv:2612.21736v1": {
+    "source": "arxiv",
+    "title": "RefSift-GS: Reference Sifting in 3D Gaussian Splatting for Novel View Synthesis Under Challenging Illumination"
+  },
+  "arxiv:2612.21400v1": {
+    "source": "arxiv",
+    "title": "Better Starts, Better Splats: Rethinking Initialization during 3D Gaussian Densification"
+  },
+  "arxiv:2612.20893v1": {
+    "source": "arxiv",
+    "title": "SynHMR: Synergistic Joint-Mesh Modeling for LiDAR-based Human Mesh Reconstruction"
+  },
+  "arxiv:2612.22103v1": {
+    "source": "arxiv",
+    "title": "VGGM-Nexus: Unified Visual Geometry-Grounded Model"
+  },
+  "arxiv:2612.20533v1": {
+    "source": "arxiv",
+    "title": "VoxWeave: Watertight Mesh Reconstruction via Differentiable Parametric Surfaces"
+  },
+  "arxiv:2612.19778v1": {
+    "source": "arxiv",
+    "title": "Observation-Supported Geometry for Visual Localization with 3D Gaussian Splatting"
+  },
+  "arxiv:2612.19402v1": {
+    "source": "arxiv",
+    "title": "VIREO: Visual-Inertial-based Reconstruction with Euclidean-Distance Optimization"
+  },
+  "arxiv:2612.22742v1": {
+    "source": "arxiv",
+    "title": "HGS-Former: Hodge-Filtered Simplicial Reasoning and 2D Gaussian Splatting for Single-Image Deraining"
+  },
+  "arxiv:2612.22321v1": {
+    "source": "arxiv",
+    "title": "DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting"
+  },
+  "arxiv:2612.21741v1": {
+    "source": "arxiv",
+    "title": "OS-Omni: Optimal Selection of Geometric Features for Unsupervised Omnidirectional Stereo Matching"
+  },
+  "arxiv:2612.21626v1": {
+    "source": "arxiv",
+    "title": "RCGOcc: Scale-Adaptive Gaussian Splatting for Radar-Camera 3D Occupancy Prediction"
+  },
+  "arxiv:2612.21286v1": {
+    "source": "arxiv",
+    "title": "CC-GS: Low-Memory 3D Gaussian Splatting Training via CPU-GPU Block-Wise Context Compositing"
+  },
+  "arxiv:2612.21135v1": {
+    "source": "arxiv",
+    "title": "StereoHOI: Metric 3D Hand-Object Interaction Recovery from Egocentric Stereo Videos"
+  },
+  "arxiv:2612.20481v1": {
+    "source": "arxiv",
+    "title": "Standards-Guided Agentic AI for Work-Zone Inspection Using Connected Vehicle Data"
+  },
+  "arxiv:2612.16687v2": {
+    "source": "arxiv",
+    "title": "Lifting 2D Stylizers to 3D: Plug-and-Play Style Transfer for Gaussian Splatting"
+  },
+  "arxiv:2612.22840v1": {
+    "source": "arxiv",
+    "title": "Reins: Agentic Autonomous Driving"
+  },
+  "arxiv:2612.22525v1": {
+    "source": "arxiv",
+    "title": "EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos"
+  },
+  "arxiv:2612.22300v1": {
+    "source": "arxiv",
+    "title": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering"
+  },
+  "arxiv:2612.22227v1": {
+    "source": "arxiv",
+    "title": "GeoPilot: Pretrained Geometry Transformers as Endpoint Predictors for Iterative 3D Reconstruction"
+  },
+  "arxiv:2612.20349v1": {
+    "source": "arxiv",
+    "title": "UniDriveDreamer2: Geometry-Guided Dual-Stream Diffusion for Joint Driving Video and LiDAR Generation"
+  },
+  "arxiv:2612.20116v1": {
+    "source": "arxiv",
+    "title": "Cone-LIO: Cone Casting for Dynamic Point Removal in LiDAR-Inertial Odometry in Urban Environments"
+  },
+  "arxiv:2612.20007v1": {
+    "source": "arxiv",
+    "title": "ROS-EVS: Reliable Off-Trajectory Supervision for Extrapolative View Synthesis for Autonomous Driving"
+  },
+  "arxiv:2612.19636v1": {
+    "source": "arxiv",
+    "title": "LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting"
   }
 }
