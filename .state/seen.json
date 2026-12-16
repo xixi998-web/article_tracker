@@ -29230,5 +29230,125 @@
   "doi:10.1016/j.envpol.2026.129722": {
     "source": "top_journal",
     "title": "Multi-Isotopic Fingerprinting (Pb, Cd, Zn) of Trace Metal Contamination at a Formal E-Waste Processing Facility."
+  },
+  "arxiv:2612.23577v1": {
+    "source": "arxiv",
+    "title": "PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views"
+  },
+  "arxiv:2612.24727v1": {
+    "source": "arxiv",
+    "title": "LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation"
+  },
+  "arxiv:2612.24119v1": {
+    "source": "arxiv",
+    "title": "Magnifier3R: A Feed-Forward 3R Framework for Ultra High-Resolution Aerial Imagery"
+  },
+  "doi:10.3390/app162412189": {
+    "source": "top_journal",
+    "title": "Structure-Aware Keypoint-Centered Point Cloud Refinement for Monocular RGB-Based Human Back Reconstruction"
+  },
+  "arxiv:2612.24753v1": {
+    "source": "arxiv",
+    "title": "Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle"
+  },
+  "arxiv:2612.24299v1": {
+    "source": "arxiv",
+    "title": "CountRnG: Make Every Training Sample Count in Unified 3D Reconstruction"
+  },
+  "arxiv:2612.19402v2": {
+    "source": "arxiv",
+    "title": "VIREO: Visual-Inertial-based Reconstruction with Euclidean-Distance Optimization"
+  },
+  "arxiv:2612.14400": {
+    "source": "top_journal",
+    "title": "Pictorial Bias in Two-View Feed-Forward 3D Reconstruction"
+  },
+  "arxiv:2612.14568": {
+    "source": "top_journal",
+    "title": "Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos"
+  },
+  "arxiv:2612.15179": {
+    "source": "top_journal",
+    "title": "AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction"
+  },
+  "arxiv:2612.24555v1": {
+    "source": "arxiv",
+    "title": "RSSS: Real-to-Sim-to-Swarm for Scalable Vision-Only Elastic Formation Navigation"
+  },
+  "arxiv:2612.24126v1": {
+    "source": "arxiv",
+    "title": "NavHumans: Safety-Critical Pedestrian Scenarios for Post-Training and Closed-Loop Evaluation"
+  },
+  "arxiv:2612.24039v1": {
+    "source": "arxiv",
+    "title": "ScatterFoam: Relightable 3D Shape Reconstruction of Translucent Objects with Subsurface Scattering on Voronoi Tessellations"
+  },
+  "arxiv:2612.23454v1": {
+    "source": "arxiv",
+    "title": "TV-GS: Triplane Video-based Dynamic 3D Gaussian Splatting Representation for 2D Video Coding"
+  },
+  "arxiv:2612.23390v1": {
+    "source": "arxiv",
+    "title": "Anchor Tracking and Prediction with Triplane Channel-to-Spatial Mapping for Dynamic Gaussian Splatting Compression"
+  },
+  "arxiv:2612.15172": {
+    "source": "top_journal",
+    "title": "Adaptive Spatial Reasoning with Evolving Visual Expert Selection"
+  },
+  "arxiv:2612.25124v1": {
+    "source": "arxiv",
+    "title": "Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation"
+  },
+  "arxiv:2612.24706v1": {
+    "source": "arxiv",
+    "title": "PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields"
+  },
+  "arxiv:2612.24207v1": {
+    "source": "arxiv",
+    "title": "DRUM: Dense Reliability Utilization Module for Robust Autonomous Driving Perception"
+  },
+  "arxiv:2612.23926v1": {
+    "source": "arxiv",
+    "title": "CROSS 2: Multi-Session Mapping with Change-Robust Relocalization"
+  },
+  "arxiv:2612.23658v1": {
+    "source": "arxiv",
+    "title": "Construct3R: Constructivist Perception for Long-Sequence 3D Reconstruction"
+  },
+  "arxiv:2612.23484v1": {
+    "source": "arxiv",
+    "title": "Open Perception Error Models for Connected and Autonomous Driving"
+  },
+  "arxiv:2612.19468v1": {
+    "source": "arxiv",
+    "title": "Phoenix: Cooperative CPU-GPU Scheduling with Automatic Deadline Discovery for Reliable Physical AI Pipelines"
+  },
+  "arxiv:2612.18122v2": {
+    "source": "arxiv",
+    "title": "Probabilistic Projection for Adaptive Camera Optimization in Gaussian Splatting"
+  },
+  "arxiv:2612.17126v2": {
+    "source": "arxiv",
+    "title": "JoLI: Boosting Driving World Models with LiDAR Supervision"
+  },
+  "arxiv:2612.25144v1": {
+    "source": "arxiv",
+    "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke"
+  },
+  "arxiv:2612.25006v1": {
+    "source": "arxiv",
+    "title": "TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization"
+  },
+  "arxiv:2612.24861v1": {
+    "source": "arxiv",
+    "title": "JODY: Joint Dynamic Actor Graph and Scene Reconstruction"
+  },
+  "arxiv:2612.24835v1": {
+    "source": "arxiv",
+    "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video"
+  },
+  "arxiv:2612.24560v1": {
+    "source": "arxiv",
+    "title": "On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery"
   }
 }
