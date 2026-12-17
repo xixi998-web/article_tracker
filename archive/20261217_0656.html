@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Tracker</title>
+<style>:root{--acc:#16a34a}</style>
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--text:#0f172a;--muted:#667085;--border:#e5e7eb;--acc:#2563eb}
+:root[data-theme="dark"]{--bg:#0b0f17;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--border:#1f2937;--acc:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6}
+.container{max-width:900px;margin:0 auto;padding:18px}
+.header{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:8px 0 16px;flex-wrap:wrap}
+h1{font-size:22px;margin:0}
+.badge{font-size:12px;color:#111827;background:var(--acc);padding:2px 8px;border-radius:999px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.title{font-weight:700;margin:0 0 6px 0;font-size:18px}
+.meta-line{color:var(--muted);font-size:13px;margin:2px 0}
+.links a{color:var(--acc);text-decoration:none;margin-right:12px}
+.links a:hover{text-decoration:underline}
+.detail{margin-top:10px;background:rgba(2,6,23,.03);border:1px solid var(--border);border-radius:10px;padding:8px 10px}
+summary{cursor:pointer;color:var(--acc)}
+.mono{white-space:pre-wrap;background:rgba(2,6,23,.03);border:1px solid var(--border);padding:10px;border-radius:10px}
+.tier-badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px}
+.tier-core{background:#dbeafe;color:#1d4ed8}
+.tier-proxy{background:#fef3c7;color:#92400e}
+.tier-eco{background:#d1fae5;color:#065f46}
+.tier-noise{background:#f3f4f6;color:#6b7280}
+[data-theme="dark"] .tier-core{background:#1e3a5f;color:#93c5fd}
+[data-theme="dark"] .tier-proxy{background:#422006;color:#fbbf24}
+[data-theme="dark"] .tier-eco{background:#064e3b;color:#6ee7b7}
+[data-theme="dark"] .tier-noise{background:#374151;color:#9ca3af}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--border);background:var(--card);padding:6px 10px;border-radius:10px;cursor:pointer;color:var(--text)}
+.btn:hover{border-color:var(--acc)}
+.hr{height:1px;background:var(--border);margin:14px 0}
+.history-list a{display:block;color:var(--acc);text-decoration:none;margin:4px 0}
+.history-list a:hover{text-decoration:underline}
+.footer{color:var(--muted);font-size:13px;margin:20px 0 10px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>Paper Tracker</h1>
+<div style="display:flex;gap:10px;align-items:center">
+
+<div class="controls">
+  <button class="btn" onclick="__toggleTheme()">Theme: <span id="theme-label" style="margin-left:6px">AUTO</span></button>
+  <button class="btn" onclick="__expandAll(true)">Expand All</button>
+  <button class="btn" onclick="__expandAll(false)">Collapse All</button>
+</div>
+<span class="badge">2026-12-17 06:56 · Core 7 · Proxy 6 · Eco 6</span>
+</div>
+</div>
+<div class="hr"></div>
+<div class="row">
+<div class="card"><div class="title">Soil Chemical and Bacterial Network Responses to Enhanced-Efficiency Nitrogen Fertilization in Barley<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">5</span></div>
+<div class="meta-line">Authors: Özge Belli, C. Nikolaidou, Magkdi Mola, Nektarios Alexopoulos, Spiros Papakostas...</div>
+<div class="meta-line">Venue: Soil Systems</div>
+<div class="meta-line">Published: 2026-12-10</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/f0d89dcef4e32e3736e160b38f7e5e84d02a3314">Abs</a> · <a href="https://www.mdpi.com/2571-8789/10/12/160/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Interest in innovative Enhanced-Efficiency Fertilizers, particularly those containing urease or nitrification inhibitors, biostimulants, and organic fertilizers, has increased substantially because they reduce soil nutrient losses. However, their effects on non-target soil microbial communities remain unclear. This study investigated the impact of four distinct fertilizers on soil chemical and biological profiles within a barley field trial. The experiment compared fertilizer formulations including NBPT (N-(n-butyl) thiophosphoric triamide) + DCD (dicyandiamide), DMPP (3,4-dimethylpyrazole phosphate), biostimulants, and organic fertilizer. While α-diversity remained unaffected, bacterial community composition differed among treatments, with these shifts strongly aligning with treatment-induced changes in soil pH. In DMPP-plots, Pseudomonas increased relative to Bacillus. Network analysis revealed that the NBPT + DCD formulation was associated with a less interconnected community with multiple clusters, whereas organic and biostimulants formulations were associated with compact structures resembling the control soils. Organic and biostimulant treatments were linked to greater structural cohesion, whereas NBPT + DCD treatments showed reduced connectivity. Because formulations differed in N source, sulfur, and organic matter input, and no additive-free controls were included, the observed differences cannot be attributed to DMPP, the biostimulant, or NBPT + DCD individually. Overall, this study demonstrates that fertilizer formulation (N source, sulfur carrier, organic matter input) is associated with differences in soil bacterial community composition and co-occurance network topology under the conditions of this field trial.</div></details>
+</div>
+<div class="card"><div class="title">Combined Biochar–Basanite Applications Affect Chemical and Physical Properties of Sandy Soil<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">5</span></div>
+<div class="meta-line">Authors: Maria Ansari, J. Becker, Susanne E. Hamburger, C. Kammann, Johannes Meyer zu Drewer...</div>
+<div class="meta-line">Venue: Journal of Plant Nutrition and Soil Science</div>
+<div class="meta-line">Published: 2026-12-10</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/be3a0cad2d49d3ffab9ceb86551f47c379f87d7b">Abs</a> · <a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jpln.70148">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ 
+ 
+ Biochar and silicate rock powder are two soil amendments coupling carbon dioxide removal and soil improvement. Despite potential synergies, their combined effects on soil fertility, soil organic carbon (SOC) stabilization, and soil water dynamics remain unclear.
+ 
+ 
+ 
+ Here, we compare wood biochar and basanite rock powder with their co‐application and with rock‐enhanced biochar from co‐pyrolysis.
+ 
+ 
+ 
+ 
+ A sandy agricultural topsoil was mixed with these soil amendments, filled in semi‐field‐based lysimeters, and planted with cabbage turnip (
+ Brassica oleracea
+ var.
+ gongylodes
+ L.) for 9 weeks. After harvest, we assessed the amendment effects on physical and chemical soil properties, including SOC distribution among sieve fractions.
+ 
+ 
+ 
+ 
+ All biochar‐containing amendments increased SOC, nitrogen, nutrient availability (P, K), microbial biomass, dissolved organic carbon, soil pH, water holding capacity (WHC), and total pore space and enhanced the incorporation of SOC in sieve fractions &lt;53 µm (approximating mineral‐associated organic matter [MAOM]) and &gt;53 µm (approximating particulate organic matter) during this 9‐week experiment. Basanite, both pure and in co‐application, had no detectable effects on the analyzed soil properties under the investigated conditions, probably due to limited rock weathering within this short‐term experiment. The co‐applications’ effects were mainly determined by biochar. In contrast, rock‐enhanced biochar application had less pronounced effects compared to co‐application on nutrient availability, WHC, pore space, and the SOC accumulation in the MAOM‐like fraction in this time frame. These differences potentially result from the inclusion of basanite particles into biochar pores during feedstock preparation or co‐pyrolysis.
+ 
+ 
+ 
+ This could indicate a higher resistance of rock‐enhanced biochar to mineralization and/or physical breakdown but lower effectiveness for soil improvement in the short term.
+</div></details>
+</div>
+<div class="card"><div class="title">Soil properties and functions across gradients of land-use intensity in temperate livestock farms<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">5</span></div>
+<div class="meta-line">Authors: M. Anza, N. Mandaluniz, I. Lebron, D. Robinson, T. Nørgaard...</div>
+<div class="meta-line">Venue: Spanish Journal of Soil Science</div>
+<div class="meta-line">Published: 2026-12-10</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/0165692dc541305daf10b701746e99e1bb62debd">Abs</a> · <a href="https://www.frontierspartnerships.org/journals/spanish-journal-of-soil-science/articles/10.3389/sjss.2026.17867/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Soils provide essential ecosystem functions, yet intensive agriculture and livestock management can disrupt them. This study assessed a gradient of land-use disturbance (forest, rotational grazing, overgrazing and non-permanent cropping) across four extensive livestock farms in the Basque Country (northern Spain). Three sites for each land-use system were sampled on each farm and characterized using soil physicochemical and biological indicators, which were analyzed individually and aggregated into water regulation, nutrient supply, carbon storage, organic matter decomposition and multifunctionality. Water regulation and carbon storage were the only soil functions that differed significantly among land-use systems. Forest soils exhibited the highest water-regulation capacity and 63% higher soil carbon stocks than non-permanent cropland, whereas rotational grazing showed 64% higher microbial biomass carbon than cropland. However, it did not differ significantly from overgrazing for any measured soil property. A redundancy analysis based on individual soil properties clearly differentiated land-use systems, whereas analyses based on aggregated soil functions failed to do so. These findings highlight that composite functional indices should complement, rather than replace, process-level soil indicators.</div></details>
+</div>
+<div class="card"><div class="title">New Psychrophilic Bacteria of the Genus Caballeronia Isolated from Contaminated Arctic Soils and Genomic Analysis of Caballeronia arctica sp. nov.<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">4</span></div>
+<div class="meta-line">Authors: A. Ershov, N. Savelyeva, E. Semenova, T. Babich, E. Ianutsevich...</div>
+<div class="meta-line">Venue: Microorganisms</div>
+<div class="meta-line">Published: 2026-12-10</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/f353802be7127424d264ce93565abaf32bf24390">Abs</a> · <a href="https://www.mdpi.com/2076-2607/14/12/2919/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Extensive exploitation of Arctic resources causes water and soil contamination with industrial by-products, including hydrocarbons. Traditional physicochemical methods of soil remediation often become economically unviable, making bioremediation approaches preferable. Arctic soils are characterized by low temperatures and, often, low pH, which greatly affect the metabolic activity of microorganisms. Thus, isolation of new bacterial strains adapted to the environment and applicable in bioremediation technologies are of great relevance. Two strains, Caballeronia sp. M23-90T and C. udeis M23-92, were isolated from contaminated Arctic soils and demonstrated growth at 5–28 °C (optimum, 5–15 °C) and pH 4.0–8.0 (optimum, pH 5.3–6.0) and hydrocarbon degradation. Genomic analysis of the strain M23-90T revealed its potential for cold adaptation, aromatic compound oxidation, and heavy metal resistance. Pangenome analysis of 26 Caballeronia-type strains highlighted unique determinants underlying the novel strain’s physiology. Based on polyphasic taxonomy, including biochemical, chemotaxonomic, and phylogenetic analyses, the novel species Caballeronia arctica sp. nov. with M23-90T (=VKM B-4009T = CGMCC 1.65725T) as the type strain was proposed. Results of this study demonstrate the potential of Caballeronia isolates for the removal of hydrocarbon contaminants and for biotechnological application under the harsh environmental conditions of Arctic soils.</div></details>
+</div>
+<div class="card"><div class="title">Integrated Use of Farmyard Manure and Different Phosphorus Sources Impact on Soil pH, Electrical Conductivity and Available Nitrogen, Phosphorus and Potassium in a Pearl Millet–Mustard Cropping System<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Deepti, S. Sheoran, Manoj Saini</div>
+<div class="meta-line">Venue: International Journal of Plant &amp;amp; Soil Science</div>
+<div class="meta-line">Published: 2026-12-10</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/6826895c5a5b12b27f07d0366a61f62916d1064c">Abs</a> · <a href="https://doi.org/10.9734/ijpss/2026/v38i126486">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Phosphorus (P) is a key yield-limiting nutrient in the low-fertility, semi-arid soils on which the pearl millet–mustard system is grown, yet the combined effect of P source and organic amendment on soil reaction, salinity and the major nutrients is poorly documented for north-west India. A field experiment started in Rabi 2020–21 and sampled in the Kharif 2022 pearl millet season at Hisar, Haryana, tested eleven treatments in a randomised block design with three replications: an unfertilised control; the full recommended P dose (60 kg ha⁻¹ to pearl millet, 20 kg ha⁻¹ to mustard) as single superphosphate (SSP), diammonium phosphate (DAP) or rock phosphate (RP), alone or in two mixed-source schedules; and half the recommended P dose (30 and 10 kg ha⁻¹) combined with 7.5 t ha⁻¹ farmyard manure (FYM) using the same P sources. Soil pH, electrical conductivity (EC) and available N, P and K were determined before sowing and after harvest. Soil pH declined slightly in all fertilised plots (7.85 in the control to 7.69 with FYM + SSP after harvest) but treatment differences were not significant. In contrast, EC rose significantly from 0.35 dS m⁻¹ in the control to 0.43–0.58 dS m⁻¹ in fertilised plots, the highest value occurring with FYM + SSP. After harvest, available N, P and K increased by 7.9–30.9%, 45.5–154.4% and 3.8–13.8% over the control, and the combination of FYM with half-dose P gave significantly higher available N and P than the full dose of the same P source. Across the eleven treatment means, EC was positively related to available K (R² = 0.80), and lower pH was associated with higher available P (R² = 0.66). Substituting half of the chemical P with FYM, preferably alongside a water-soluble P source such as SSP, improved soil N, P and K supply with relatively low measured soil EC.</div></details>
+</div>
+<div class="card"><div class="title">How Can We Amend Arenosol for Blueberry Through Waste Recovery?
+ Waste-Derived Amendments for Blueberry<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: A. González-Guzmán</div>
+<div class="meta-line">Venue: Soil Science Cases</div>
+<div class="meta-line">Published: 2026-12-10</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/a164ca5f165eef60718d54a43fd723c44e783ef0">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ Blueberry cultivation has expanded rapidly in Peru’s arid coastal region over alkaline Arenosols with very low OM content. These soil conditions contrast with the crop’s requirements (acidic pH, high OM and low salinity), leading farmers to import peat and compost. In recent years, CM has become a common amendment because of its availability and lower cost. However, its rapid mineralization can cause sharp fluctuations in soil electrical conductivity and pH, as well as increased availability of trace metals. The agro-industrial sector generates large volumes of organic residues that can be stabilized and formulated into compost-based fertilizers that improve soil physical and chemical properties. This case study compares four treatments through a randomized block design in a previously uncultivated field in San Pedro de Lloc (La Libertad, Peru): no fertilization (control), CM and two waste-derived organic fertilizers (Fertilizer A [FA] and Fertilizer B [FB]). Students analyze the evolution of soil parameters during 1 year and relate these changes to plant nutrition, yield (50% more fruits in FA and FB compared to control) and trace-element accumulation (higher accumulation of Pb, Zn and As with CM). The case illustrates how waste-derived amendment can improve soil functioning, crop performance and sustainability.
+ 
+ 
+ © The Author 2026
+</div></details>
+</div>
+<div class="card"><div class="title">Soil-based indicators of wildfire vulnerability in the Osogovo Mountains protected area in North Macedonia<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: M. Zhiyanski, Bojan Mihajlovski</div>
+<div class="meta-line">Venue: Carpathian Journal of Earth and Environmental Sciences</div>
+<div class="meta-line">Published: 2026-12-10</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/a3dbad80d74a18c3ab31cedcfff051f69e7efac1">Abs</a> · <a href="https://cjees.ro/actions/actionDownload.php?fileId=1778">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Wildfire vulnerability in mountain forests is influenced by interactions among vegetation, forest floor accumulation and soil functioning. This study investigates the potential of soil physical and chemical properties as pre-fire indicators of wildfire vulnerability in the Osogovo Mountains Protected Area, eastern North Macedonia. Soil and forest floor characteristics were analyzed across 55 systematically distributed sample plots, including mineral-soil properties at three depth intervals (0–10, 10–20 and 20–30 cm), forest floor dry mass and chemistry, and a remotely derived soil-moisture index. Principal Component Analysis (PCA) of 22 variables identified two dominant gradients associated with soil texture and soil organic carbon/nitrogen status, explaining 46.43% of the total variance. The first six components accounted for 79.38% of the variance, additionally reflecting differences in soil reaction, bulk density, forest floor chemistry and moisture conditions. Correlation analysis revealed strong vertical continuity in mineral-soil pH, carbon, nitrogen and texture, whereas relationships between forest floor and mineral soil properties were generally weaker, highlighting their partly distinct ecological characteristics. K-means clustering identified five soil profiles differing in texture, chemical properties and forest floor accumulation. An acidic profile characterized by elevated forest-floor dry mass exhibited the greatest potential for surface-fuel accumulation, while finer-textured profiles indicated potentially greater soil moisture-retention capacity. Although cluster separation was relatively weak, these profiles revealed spatial heterogeneity in soil characteristics potentially associated with wildfire vulnerability. The findings suggest that soil texture, pH, organic-matter status and forest-floor mass provide complementary information for identifying potentially fire-vulnerable forest conditions. Integrating these indicators into ecosystem-based wildfire assessments may support more targeted monitoring and adaptive forest management, although their predictive relevance requires validation against observed fire occurrence and severity.</div></details>
+</div>
+<div class="card"><div class="title">Effect of Phosphorus on Growth, Yield and Soil Fertility in Wheat (Triticum aestivum L.)<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Harpinder Singh, Satdev Rokana, N. K. Yadav, J. S. Ranawat, D. Saran...</div>
+<div class="meta-line">Venue: Asian Journal of Soil Science and Plant Nutrition</div>
+<div class="meta-line">Published: 2026-12-10</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/3a489643485f7246de8db08366359a49c5c70ef6">Abs</a> · <a href="https://doi.org/10.9734/ajsspn/2026/v12i4818">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Phosphorus management can influence wheat productivity, but the response to integrated inputs under the field conditions of Sri Ganganagar requires local evaluation. This experiment assessed phosphorus fertiliser rates applied through diammonium phosphate (DAP), alone or with phosphate-solubilising bacteria (PSB) and foliar Nano DAP, during the 2024–25 rabi season at Tantia University, Rajasthan, India. Wheat (Triticum aestivum L.) cultivar DBW 187 was grown in a randomised block design comprising eight treatments and three replications. The recommended fertiliser dose was 150:60:40 kg N:P₂O₅:K₂O ha⁻¹. Treatment T₇, comprising 75% of the recommended P₂O₅ rate with PSB and Nano DAP, recorded the highest plant height (100.15 cm), number of spikes per plant (7.00), grains per spike (43.00), grain yield (38.50 q ha⁻¹) and straw yield (40.80 q ha⁻¹). Ear formation occurred earliest under T₇ (60.83 days). The highest test weight was observed under T₅ (75% recommended P₂O₅ plus Nano DAP; 40.20 g), whereas T₄ (50% recommended P₂O₅ plus PSB) had the highest harvest index (48.71%). Post-harvest soil pH, electrical conductivity and organic carbon were assessed. Soil pH ranged from 7.66 to 7.82, with no significant treatment difference. The observed responses suggest that combining a reduced conventional phosphorus dose with PSB and Nano DAP may be a useful option for wheat production under comparable field conditions, subject to confirmation across additional seasons and sites.</div></details>
+</div>
+<div class="card"><div class="title">A sequential reuse strategy for waste chitosan-derived FeS-modified hydrochar: Integrating phosphate capture and contaminated-soil remediation.<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Yunju Moon, Eun-Jung Kim</div>
+<div class="meta-line">Venue: Journal of environmental management</div>
+<div class="meta-line">Published: 2026-12-10</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/8d5f7b40ba285a885c880caaf5fb6bc926196d7f">Abs</a> · <a href="https://doi.org/10.2139/ssrn.7259338">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Waste chitosan generated after coagulation-based algal treatment is typically discarded, limiting resource recovery and creating additional waste management challenges. This study proposes a sequential reuse strategy in which waste chitosan is converted into an FeS-modified hydrochar (CA-FeS) for capturing phosphate from aqueous solutions. The resulting phosphate-loaded material is then reused as a soil amendment for contaminated-soil remediation. Structural characterization confirmed the formation of Fe-containing sulfide phases on the hydrochar. CA-FeS exhibited strong pH-dependent phosphate adsorption, achieving maximum adsorption capacities of 178.57, 172.41, and 119.05 mg g-1 at pH 4, 7, and 10, respectively. FT-IR and XPS analyses indicated that phosphate adsorption was accompanied by changes in the Fe-S surface environments. Rather than being discarded after phosphate capture, the spent CA-FeS effectively stabilized Pb (74.1% after 30 d) and Cu (72.3% after 1 d), whereas Cd stabilization was limited and As was not effectively immobilized. Amendment application increased Olsen-extractable phosphorus without increasing TCLP-extractable phosphorus, suggesting that captured phosphate remained associated with the soil-amendment system with limited leachability under the tested conditions. These findings support a sequential reuse strategy for phosphate-loaded adsorbents by integrating waste valorization, phosphate capture and phosphorus retention, and heavy-metal stabilization in contaminated soil.</div></details>
+</div>
+<div class="card"><div class="title">User-friendly pH Planar Optode Enabled by an Easily Fabricated Sensing Film and an Integrated Chemical Imaging System.<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Hai-Tao Sun, Tian-Hao Liu, Chao Han, Yu-Ling Han, Hai-Yi Chen...</div>
+<div class="meta-line">Venue: Analytical chemistry</div>
+<div class="meta-line">Published: 2026-12-10</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/44b570db82b44ccb23cb5ca947a5d7c9df073572">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">pH planar optodes (POs) enable two-dimensional pH imaging for heterogeneous systems, yet their widespread application is restricted by non-commercial dyes, the lack of integrated analytical software, and high-cost commercial instruments. Herein, we report a user-friendly pH PO system based on an easily fabricated sensing film and an integrated PO imaging system. Benefiting from fluorescence resonance energy transfer (FRET) between two commercial dyes of 2,5-bis(5-(tert-butyl)benzo[d]oxazol-2-yl)thiophene (BBOT) and 5-(octadecanoylamino)fluorescein (ODAF), the PO film produces multicolor fluorescence responses. Owing to the incorporation of rutile TiO2 into the coating solution, the functions of sensing, optical isolation, and signal enhancement were integrated into a single coating layer, which further simplifies the fabrication procedure. Huev was screened as the optimal quantitative parameter. Its robustness is slightly better than G/B and G/(G + B) (not significant) and significantly better than G. The PO film covers a pH detection range of 6.3-8 and shows good optical isolation performance and low temperature cross-sensitivity. A conductivity-based empirical correction strategy was established to reduce ionic strength interference. Limitations include moderate photobleaching resistance and short immersion lifetime of 2 days. The PO imaging system can complete the full PO analytical workflow with simple operation, costing only ∼5730 CNY excluding the computer, roughly 1/15 the price of some commercial devices. It was successfully applied to visualize spatiotemporal pH dynamics in rice rhizosphere soil. This work provides a complete solution, spanning sensing materials, quantitative methodology, and instrumentation, for developing a user-friendly pH PO. It is conducive to the broader adoption and advancement of PO technology.</div></details>
+</div>
+<div class="card"><div class="title">Supergene apatite in soil parent materials controls cadmium enrichment at the karst weathering front.<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Bo Li, Xu Liu, Kun Lin, Chun-Lei Huang, Wen-Da Geng...</div>
+<div class="meta-line">Venue: Environmental pollution</div>
+<div class="meta-line">Published: 2026-12-10</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/e0f584f9ea169fa2e5f8fd71e3d1305e6c1ae9ef">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Carbonate-derived soils in karst regions commonly exhibit anomalously high Cd backgrounds, yet how Cd is intercepted and retained at the weathering front remains unresolved because undisturbed parent materials are rarely preserved. Using in situ soil parent materials preserved in natural karst caves, this study provides a systematic demonstration that authigenic apatite is widely developed in these materials and drives Cd enrichment. Integrated mineralogical, crystal-chemical, microanalytical, and microbial community analyses show that apatite accounts for 5.07-38.45% of the parent materials, occurs almost exclusively in the parent material rather than in the bedrock or overlying soils, and is consistently present across Guangxi, Guangdong, Hunan, and Jiangxi, indicating a regional process rather than a local anomaly. The apatite is low-temperature hydroxylapatite with A-type carbonate substitution, inferred to have crystallized slowly from carbonate-buffered supergene fluids, and phosphate-solubilizing microorganisms co-occur with taxa promoting phosphate precipitation, supporting a three-stage model of microbially mediated apatite formation. Mass-balance calculations indicate that 93.57% of the Cd in the representative parent materials of this study resides in the apatite lattice, with apatite-hosted Cd concentrations of 10.55-81.49 mg/kg, incorporated mainly through isomorphous substitution for Ca. Apatite sequestration at the weathering front therefore intercepts bedrock-released Cd at the very onset of pedogenesis and initiates the enrichment that builds the high geological background. These findings identify soil parent materials as a first-order control on the geogenic Cd baseline of karst terrains, with implications for land quality assessment and the safe use of carbonate-derived soils worldwide.</div></details>
+</div>
+<div class="card"><div class="title">ASSESSMENT OF THE ECOLOGICAL-RECLAMATION STATUS OF SALINIZED SOILS AND METHODS OF THEIR RESTORATION<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: K. Allahverdiyeva, Rufat Hasanli</div>
+<div class="meta-line">Venue: PIRETC-Proceeding of The International Research Education &amp;amp; Training Centre</div>
+<div class="meta-line">Published: 2026-12-10</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/2e082aef060a71ee099c0063fb72a6cb38aef3e8">Abs</a> · <a href="https://doi.org/10.36962/piretc42042026-09">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">The article examines the ecological-reclamation status of salinized soils, the causes of the salinization process, and its mechanisms of impact on soil fertility. The impact of secondary salinization resulting from inefficient use of irrigation water, rising groundwater levels, and unsatisfactory operation of collector-drainage systems on the agricultural use of soils is analyzed. Attention is given to the application of hydrotechnical, chemical, biological, and organic reclamation methods in the restoration of salinized soils, the determination of leaching norms in accordance with soil and hydrogeological conditions, the regulation of groundwater levels, and the improvement of soil fertility.The possibilities of using organic materials, salt-tolerant plants, and innovative agromeliorative methods under conditions of limited water and financial resources are considered. It is determined that the sustainable restoration of salinized soils requires the implementation of comprehensive reclamation measures, regular monitoring of soil and water indicators, as well as the experimental evaluation of the proposed technologies under local conditions. The research findings are of scientific and practical significance for preserving the fertility of salinized soils, mitigating degradation processes, and returning them to agricultural use.
+Keywords: salinized soils, ecological-reclamation status, secondary salinization, soil leaching, phytoreclamation, soil fertility.</div></details>
+</div>
+<div class="card"><div class="title">PIXE analysis of rice straw using 20MeV proton beam<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Kaito Murakami, Shouta Akamatu, T. Sasaki, C. Iwamoto, Yoshihito Satou...</div>
+<div class="meta-line">Venue: International Journal of PIXE</div>
+<div class="meta-line">Published: 2026-12-10</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/59574942b83466164d32f6816c49b41dfd038de5">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Rice straw is valuable as cattle feed and compost, but challenges remain regarding post-harvest processing, quality control, and particularly the risk of mold growth. This study investigated the efficiency of elemental absorption by rice straw from fertilizer using the Particle Induced X-ray Emission (PIXE) analysis method, focusing on the relationship between mineral elements and fertilizer application. A total of 20 rice straw samples were analyzed. Sixteen samples were of the “Masshigura” variety, cultivated under five different fertilization conditions: four patterns combining nitrogen sources (ammonium sulfate, ammonium chloride) with or without potassium addition, and a control plot using urea. The remaining four samples were commercially available rice straw with unknown fertilization conditions. PIXE analysis was performed at the Aomori Prefecture Quantum Science Center (QSC) using a 20 MeV proton beam, specifically focusing on the elemental concentrations of K and S. The results showed no simple correlation between the concentrations of K and S and the type of fertilizer applied. This suggests that other factors, such as the nutrient supply capacity of the soil and irrigation water, play a stronger role in the mineral element concentration of rice straw than the type of fertilizer provided.</div></details>
+</div>
+<div class="card"><div class="title">Soil Properties of Cultivated, Abandoned and Never-Cultivated Plots in an Arid Saharan Agroecosystem of Ghardaïa, Algeria<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Faredj Chikhi, Abderraouf Benslama, Imane Hamel, Habiba Ben-Abderrahmane, F. Benbrahim...</div>
+<div class="meta-line">Venue: Sci</div>
+<div class="meta-line">Published: 2026-12-10</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/e45d2967195e03b0728f8724b516da784a039a19">Abs</a> · <a href="https://www.mdpi.com/2413-4155/8/12/419/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Irrigated agriculture is expanding in the Algerian Sahara, yet the response of its fragile, carbonate-rich soils to cultivation and to farmland abandonment remains poorly documented, although such knowledge is required to prevent salinization and to manage these lands sustainably. This study compared the surface soils, at 0–30 cm, of a cultivated plot, a plot abandoned 20 years before sampling and a never-cultivated control plot near Ghardaïa, Algeria. Thirty field samples per plot were analysed for soil organic matter (SOM), calcium carbonate (CaCO3), pH, electrical conductivity (EC) and particle-size fractions. Test selection followed Shapiro–Wilk and Levene checks: Kruskal–Wallis tests with Dunn–Bonferroni comparisons were applied to non-normal variables and one-way ANOVA with Tukey’s HSD to sand, and parametric ANOVA served as a confirmatory check. Relationships among variables were examined by Spearman correlation, principal component analysis (PCA) and redundancy analysis. The cultivated plot had higher EC, CaCO3 and fine-fraction contents and a lower pH than the control. Mean EC reached 0.64 dS/m in the cultivated plot compared with 0.15 dS/m in the control, a contrast consistent with incipient secondary salinization. The abandoned plot did not differ from the control in pH and EC but retained CaCO3 contents similar to those of the cultivated plot and an intermediate texture. SOM was low in all plots; its higher value in the cultivated plot was weak and not independent of carbonate content. The first two principal components explained 74.0% of the variance, and plot membership accounted for 37% of the multivariate variance. As each land use was represented by a single plot without baseline measurements, these results constitute observational comparisons among the studied plots and should be generalized with caution. EC and pH are responsive indicators of the chemical differences associated with cultivation, whereas CaCO3 and texture record differences that persist over longer periods. Efficient irrigation, routine salinity monitoring and low-salt organic inputs are recommended to limit the degradation of these arid soils.</div></details>
+</div>
+<div class="card"><div class="title">Mycorrhizal contribution to below-ground carbon stocks in forests is mediated by environmental conditions<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Thomas L. Weeks, Robert A. Barber, Thomas D. Brekke, Ellie Wilding, R. Jarvis...</div>
+<div class="meta-line">Venue: bioRxiv</div>
+<div class="meta-line">Published: 2026-12-10</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/4503448161e857f49019ad9d668b855a318e403c">Abs</a> · <a href="https://www.biorxiv.org/content/biorxiv/early/2026/12/10/2026.12.07.771883.full.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">The above- and below-ground environment shapes the composition of mycorrhizal communities, yet the consequences of these compositional changes on soil condition remain unclear. A central feature of mycorrhizal fungi is their capacity to channel plant-captured carbon into stable soil reservoirs. Despite this capability, the extent to which mycorrhizas contribute to below-ground carbon stocks remains uncertain, in part due to a lack of high-resolution data on root-associated fungal communities across broad environmental gradients. Here, we expand upon two recently generated datasets containing high resolution mycorrhizal community data and in situ soil chemistry measurements across English forests, by incorporating mycorrhizal data obtained from additional forest sites in Scotland. Using these datasets, we assessed how soil carbon stocks and the mycorrhizal community differed across a wide range of environmental conditions. We then isolated the variation in soil carbon stocks attributable to mycorrhizal community composition after accounting for environmental and vegetation predictors. We found that both ectomycorrhizal and endomycorrhizal composition, alongside soil fungal biomass, were strong predictors of below-ground carbon stocks while environmental factors exerted primarily indirect effects by shaping the abundance and distribution of dominant mycorrhizal fungi. Across forests, nutrient enrichment was associated with increased prevalence of Cenococcum geophilum, while lower pH coincided with communities dominated by ericoid mycorrhizal fungi and species of the arbuscular mycorrhizal fungal genus Nanoglomus. Sites with a greater dominance of these taxa were predicted to store larger below-ground carbon stocks than expected when compared to sites with different mycorrhizal compositions. Together, these findings stress the importance of the mycorrhizal community for forest soil carbon storage and the need for carbon mitigation strategies that explicitly account for the effects of environmental changes on mycorrhizal composition and function.</div></details>
+</div>
+<div class="card"><div class="title">Monte Carlo simulation of PTE health risks from surface soil contamination after decades of manganese mining in Um Bogma, Egypt<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Mouataz T. Mostafa, Ivana Mikavica, Reham Y. Abu Elwafa, Ramadan M. Gomaa, I. Khalifa...</div>
+<div class="meta-line">Venue: Environmental Geochemistry and Health</div>
+<div class="meta-line">Published: 2026-12-10</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/d1adcf8d8577365b9f5d629cbc50e874c60e64ce">Abs</a></div>
+</div>
+<div class="card"><div class="title">OP-20: Innovative millet and red rice edible tableware for sustainable nutrition, planetary health, and net-zero transformation<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Gunaseelan Kaviya Sri, S. Djearamane, Ling-Shing Wong, S. Chang, P. Raajeswari...</div>
+<div class="meta-line">Venue: Lifestyle Genomics</div>
+<div class="meta-line">Published: 2026-12-10</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/12ffccd74b89096451e96665beb781b496636d6c">Abs</a> · <a href="https://academic.oup.com/lfg/article-pdf/19/Supplement_1/adlag005.033/74770625/adlag005.033.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ 
+ 
+ Single-use plastic disposables drive environmental pollution and greenhouse gas emissions, creating an urgent need for sustainable alternatives aligned with planetary health and net-zero goals. Edible food-contact materials made from climate-resilient crops also deliver nutritional benefits for both people and the planet.
+ 
+ 
+ 
+ This study developed and characterised millet–red rice based edible cutlery enriched with functional bioactive ingredients, focusing on enhancing physicochemical performance and nutritional quality, and assessing suitability for healthcare settings and special needs groups within a planetary health framework.
+ 
+ 
+ 
+ Edible cutlery – including spoons, cups, bowls and plates – was formulated from millet–red rice composite flour with natural binders, enriched with lemongrass, blue pea flower and purple potato extracts. Products were characterised for mass, crumbling resistance, thermal stability, impact tolerance and biodegradability.
+ 
+ 
+ 
+ Tested items included 13 cm spoons (10.0 ± 0.2 g), 120 mL cups (25.0 ± 0.4 g), 180 mL bowls (35.0 ± 0.5 g), and 10-inch plates (115.0 ± 1.2 g). Crumbling resistance (mean ± SD) was 7.95 ± 1.51 %, 7.42 ± 1.81 %, 7.22 ± 1.49 % and 4.56 ± 0.71 % across formulations. All samples withstood impact from 50 cm with only minor microcracks, and remained structurally intact for ≥45 min at both 90 °C and 4 °C. The edible tableware exhibited over 90% disintegration in soil within 30 days.
+ 
+ 
+ 
+ This edible cutlery offers a viable net-zero solution: renewable biomass replaces fossil-fuel plastics, eliminating persistent waste and cutting lifecycle emissions via biodegradability and low-input crop use. Combining nutrition with sustainability, it aligns with planetary health principles and holds strong potential for healthcare and special-needs applications.
+</div></details>
+</div>
+<div class="card"><div class="title">Different Assembly Processes of Abundant and Rare Taxa in Degraded Permafrost Soil and Thermokarst Lake Sediment<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Yi-Ting Zhao, Wei-Ping Yin, Da-Long Ma, Xin-Miao Guo, Zhao Li</div>
+<div class="meta-line">Venue: Microorganisms</div>
+<div class="meta-line">Published: 2026-12-10</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/d2828cb9e7e6b981025e63a4b53cf37349bbf85d">Abs</a> · <a href="https://www.mdpi.com/2076-2607/14/12/2911/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Permafrost degradation drives thermokarst lake formation, mobilizing previously frozen carbon and potentially accelerating microbially mediated greenhouse gas release. The assembly mechanisms of bacterial communities along this spatial gradient remain unresolved. Here, we used high-throughput sequencing to compare the diversity patterns, co-occurrence networks, and assembly processes of the whole bacterial community, abundant taxa, and rare taxa along the terrestrial–aquatic spatial gradient within a single representative thermokarst lake, from degraded permafrost soil (larch, shrub, and carex peatlands) to thermokarst lake sediment (lake shore, intermediate lake, and lake center), at three depths (0–10, 10–30, and 30–50 cm) in the Greater Khingan Mountains. Our results revealed that bacterial α diversity was generally higher in thermokarst lake sediment than in degraded permafrost soil, except for Chao1 at the 10–30 cm depth, and rare taxa consistently showed higher diversity than abundant taxa. Community composition diverged between habitats, with Acidobacteriota enriched in thermokarst lake sediment while Firmicutes prevailed in degraded permafrost soil. Co-occurrence networks in thermokarst lake sediment exhibited higher connectivity and lower modularity compared to those in degraded permafrost soil. Deterministic processes dominated the whole bacterial community and were marginally higher than stochasticity in abundant taxa, whereas stochastic processes predominantly structured rare taxa. While pH and soil water content (SWC) significantly affected all three groups, total phosphorus (TP), bulk density (BD), and total organic carbon (TOC) only exerted influence on the whole bacterial community and abundant taxa. TP was positively associated with the α diversity of rare taxa, whereas total nitrogen (TN) showed a negative association. These findings reveal distinct assembly mechanisms and environmental responses between abundant and rare taxa during thermokarst lake formation, highlighting the need for abundance-resolved analyses to decipher microbial reorganization under permafrost degradation.</div></details>
+</div>
+<div class="card"><div class="title">Terrestrial ecosystem degradation in Africa through the lens of SDG 15: comparative challenges and lessons for Ukraine<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: N. Korohoda, V. Kiptenko</div>
+<div class="meta-line">Venue: Constructive geography and rational use of natural resources</div>
+<div class="meta-line">Published: 2026-12-10</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/a2a15c69c779feb4ae63fdfcb9dc1888004f1c97">Abs</a> · <a href="https://constructgeo.knu.ua/assets/num/num_7_2_2026/7_2_05.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Natural capital accounts for 30-50% of the total wealth in most African nations, with over 62% of the population directly relying on ecosystem services. However, accelerating terrestrial ecosystem degradation, desertification, and secondary salinization severely threaten the implementation of Sustainable Development Goal 15 (Life on Land). In an interconnected world, Africa&#x27;s regional ecosystem degradation creates cascading risks for global food security, driving the necessity to analyze global environmental trends and search for predictive parallels with the transformation of agro-ecological landscapes in Southern Ukraine. This study employs a systemic-structural and comparative geographical analysis as its methodological foundation. It synthesizes macro-regional datasets from UNEP, FAO, and international climate groups alongside external scientific sources to systemize the socio-economic and environmental consequences of land degradation in Africa and establish typological parallels with contemporary Ukrainian landscapes. The paper evaluates the spatial-temporal scales of degradation processes: desertification affects roughly 46% of Africa&#x27;s landmass, with the Sahara expanding southward into the Sahel at up to 50 km per year. Around 20% of Africa&#x27;s land surface (6.6 million km²) is degraded due to wind and water erosion, while inefficient irrigation management has induced secondary salinization across 647,000 km². The economic losses from inaction regarding soil and vegetation erosion on African croplands are estimated at USD 72.40 billion annually. Conversely, transitioning to sustainable land use on 105 million hectares across 42 nations will generate a cumulative economic net benefit of USD 2.48 trillion by 2030. The study demonstrates that evaluating macro-regional ecosystem degradation under SDG 15 metrics serves as an essential predictive tool for Ukraine. Typological parallels with the aridization processes observed in the landscapes of southern Ukraine indicate that ongoing climate change, declining river discharge, and the cessation of the Kakhovka irrigation system have significantly intensified land desiccation and agro-landscape degradation. These changes increase the risk of further desertification and demonstrate strong similarities to the landscape degradation risks characteristic of African drylands. Consequently, the experience of macro-environmental initiatives in Africa, such as the Great Green Wall, offers viable adaptive models for the post-war ecological and agricultural restoration of Ukrainian territories.</div></details>
+</div>
+</div>
+<details style="margin-top:16px" class="detail"><summary>History</summary>
+<div class="history-list">
+
+</div>
+</details>
+<div class="footer">Generated by article_tracker</div>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  function apply(t){
+    if(t==='dark')root.setAttribute('data-theme','dark');
+    else if(t==='light')root.removeAttribute('data-theme');
+    else{
+      if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)
+        root.setAttribute('data-theme','dark');
+      else root.removeAttribute('data-theme');
+    }
+  }
+  var t=localStorage.getItem('theme')||'light';
+  if(!['light','dark','auto'].includes(t))t='light';
+  apply(t);
+  window.__toggleTheme=function(){
+    var cur=localStorage.getItem('theme')||'light';
+    if(cur==='light')cur='dark';
+    else if(cur==='dark')cur='auto';
+    else cur='light';
+    localStorage.setItem('theme',cur);apply(cur);
+    var el=document.getElementById('theme-label');
+    if(el)el.textContent=cur.toUpperCase();
+  };
+  window.__expandAll=function(open){
+    document.querySelectorAll('details').forEach(function(d){d.open=!!open});
+  };
+})();
+</script>
+</body>
+</html>
