@@ -29418,5 +29418,125 @@
   "doi:10.1007/s11104-026-09253-5": {
     "source": "top_journal",
     "title": "Microbial regulation of iron-phosphorus coupling in the rhizosphere: siderophore-mediated mechanisms and consequences for soil nutrient cycling"
+  },
+  "arxiv:2612.25705v1": {
+    "source": "arxiv",
+    "title": "Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors"
+  },
+  "arxiv:2612.26093v1": {
+    "source": "arxiv",
+    "title": "Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration"
+  },
+  "arxiv:2612.25372v1": {
+    "source": "arxiv",
+    "title": "AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting"
+  },
+  "arxiv:2612.17335": {
+    "source": "top_journal",
+    "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval"
+  },
+  "doi:10.1145/3828647.3857306": {
+    "source": "top_journal",
+    "title": "SMVRT+: Sparse Multi-View Textured Human Reconstruction"
+  },
+  "arxiv:2612.26194v1": {
+    "source": "arxiv",
+    "title": "InfraGen: Metric-Anchored and Morphology-Consistent Generative 3D Reconstruction of Roadside Infrastructure from Sparse Street-view Images"
+  },
+  "arxiv:2612.26110v1": {
+    "source": "arxiv",
+    "title": "AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels"
+  },
+  "arxiv:2612.25570v1": {
+    "source": "arxiv",
+    "title": "A Benchmark of Knowing Unknown Things in Multi-Modal Sensor Streams"
+  },
+  "arxiv:2612.16324": {
+    "source": "top_journal",
+    "title": "SAR-2DGS: Resolution-Decoupled 2D Gaussian Surfel Splatting for Explicit 3D Surface Reconstruction from Multi-View SAR Images"
+  },
+  "arxiv:2612.16209": {
+    "source": "top_journal",
+    "title": "Splat2View: Learning Viewpoint Utility Fields for 3D Gaussian Splatting"
+  },
+  "arxiv:2612.26152v1": {
+    "source": "arxiv",
+    "title": "PuzzleGS: Learning Editable Texture Atlases from Object-Centric 3D Gaussian Splatting"
+  },
+  "arxiv:2612.26043v1": {
+    "source": "arxiv",
+    "title": "SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception"
+  },
+  "arxiv:2612.25446v1": {
+    "source": "arxiv",
+    "title": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference"
+  },
+  "arxiv:2612.16144": {
+    "source": "top_journal",
+    "title": "Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning"
+  },
+  "arxiv:2612.16687": {
+    "source": "top_journal",
+    "title": "Lifting 2D Stylizers to 3D: Plug-and-Play Style Transfer for Gaussian Splatting"
+  },
+  "arxiv:2612.20349v2": {
+    "source": "arxiv",
+    "title": "UniDriveDreamer2: Geometry-Guided Dual-Stream Diffusion for Joint Driving Video and LiDAR Generation"
+  },
+  "arxiv:2612.25825v1": {
+    "source": "arxiv",
+    "title": "Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs"
+  },
+  "arxiv:2612.25667v1": {
+    "source": "arxiv",
+    "title": "MITE: Mutual Information Tracking with Event Cameras"
+  },
+  "arxiv:2612.25425v1": {
+    "source": "arxiv",
+    "title": "MoMo: Incremental Motion Modeling for Efficient Monocular 4D Gaussian Reconstruction"
+  },
+  "arxiv:2612.24430v1": {
+    "source": "arxiv",
+    "title": "QR Code Relocalization of Mobile Robots in 2D LiDAR Maps Using Depth-Based SVD Plane Normal Estimation"
+  },
+  "arxiv:2612.24195v1": {
+    "source": "arxiv",
+    "title": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body"
+  },
+  "arxiv:2612.23760v1": {
+    "source": "arxiv",
+    "title": "Invers3R: Streaming Scene-scale Inverse Rendering"
+  },
+  "arxiv:2612.23706v1": {
+    "source": "arxiv",
+    "title": "Oral3R: Feed-Forward 3D Dental Surface Reconstruction From Five Intra-Oral Photos"
+  },
+  "arxiv:2612.23281v1": {
+    "source": "arxiv",
+    "title": "SlicerCR: Open-Source Continuum Robot Visualization and Control Architecture in 3D Slicer"
+  },
+  "arxiv:2612.22314v1": {
+    "source": "arxiv",
+    "title": "SemBridge: Shared Semantic Mapping for Navigation across Heterogeneous Robots"
+  },
+  "arxiv:2612.21763v1": {
+    "source": "arxiv",
+    "title": "Degradation-Aware HRSI-Guided DSM Super-Resolution with Bidirectional Cross-Scale Interaction and Anisotropic Diffusion"
+  },
+  "arxiv:2612.21739v1": {
+    "source": "arxiv",
+    "title": "STREAM-Nav: Two-Stage Route-Guided Generation of Whole-Body Motion for Humanoid Navigation in Dynamic Crowds"
+  },
+  "arxiv:2612.21439v1": {
+    "source": "arxiv",
+    "title": "Class-Structured Optimal Transport Flow Matching for Joint Classification of Hyperspectral and LiDAR Data"
+  },
+  "arxiv:2612.21437v1": {
+    "source": "arxiv",
+    "title": "Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes"
+  },
+  "arxiv:2612.21097v1": {
+    "source": "arxiv",
+    "title": "LiRA-Merge: Online Model Merging for Test-Time Modality Rebalancing in LiDAR-RADAR 3D Detection"
   }
 }
