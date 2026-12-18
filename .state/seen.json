@@ -29614,5 +29614,97 @@
   "doi:10.17721/2786-4561.2026.7.2-5/14": {
     "source": "top_journal",
     "title": "Terrestrial ecosystem degradation in Africa through the lens of SDG 15: comparative challenges and lessons for Ukraine"
+  },
+  "doi:10.1088/1361-6501/aec89d": {
+    "source": "top_journal",
+    "title": "A geometry-regularized 3D Gaussian splatting method for underwater 3D reconstruction from degraded images"
+  },
+  "arxiv:2612.26984v1": {
+    "source": "arxiv",
+    "title": "Ω-GS: Learned Directional Culling for 3D Gaussian Splatting"
+  },
+  "arxiv:2612.19402": {
+    "source": "top_journal",
+    "title": "VIREO: Visual-Inertial-based Reconstruction with Euclidean-Distance Optimization"
+  },
+  "arxiv:2612.27041v1": {
+    "source": "arxiv",
+    "title": "GXSplat: High performance GPU accelerated 3DGS-based X-ray imaging"
+  },
+  "arxiv:2612.26670v1": {
+    "source": "arxiv",
+    "title": "TGS-Planner: Trajectory-Guided Surface Mapping and Planning for Ground Robot Navigation in Multi-Level Environments"
+  },
+  "arxiv:2612.26485v1": {
+    "source": "arxiv",
+    "title": "RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis"
+  },
+  "arxiv:2612.18392": {
+    "source": "top_journal",
+    "title": "Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework"
+  },
+  "arxiv:2612.17828": {
+    "source": "top_journal",
+    "title": "Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting"
+  },
+  "arxiv:2612.18343": {
+    "source": "top_journal",
+    "title": "RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures"
+  },
+  "doi:10.1002/srin.70826": {
+    "source": "top_journal",
+    "title": "Monocular Depth Estimation for Hot Heel Depth Assessment in an Industrial Electric Arc Furnace: A Comparative Feasibility Study"
+  },
+  "arxiv:2612.27206v1": {
+    "source": "arxiv",
+    "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World"
+  },
+  "arxiv:2612.27153v1": {
+    "source": "arxiv",
+    "title": "SSUP3R: Geometric 3D Vision That Surpasses Its Supervision"
+  },
+  "arxiv:2612.26849v1": {
+    "source": "arxiv",
+    "title": "LORE: Streaming 3D Reconstruction with Local Recurrent Memory"
+  },
+  "arxiv:2612.26667v1": {
+    "source": "arxiv",
+    "title": "SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar"
+  },
+  "arxiv:2612.21012v1": {
+    "source": "arxiv",
+    "title": "Agentic Real-to-Sim Mapping for Robot Localisation"
+  },
+  "arxiv:2612.20969v1": {
+    "source": "arxiv",
+    "title": "High-Speed Human Reconstruction with Events and Frames"
+  },
+  "arxiv:2612.20769v1": {
+    "source": "arxiv",
+    "title": "Learning Contact-Guided Blind Navigation for Humanoid Robots"
+  },
+  "arxiv:2612.20084v1": {
+    "source": "arxiv",
+    "title": "IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity"
+  },
+  "arxiv:2612.23065v1": {
+    "source": "arxiv",
+    "title": "Grid2Lane: Cells Estimate Geometry, Queries Decide Lanes for Monocular 3D Lane Detection"
+  },
+  "doi:10.1117/12.3137837": {
+    "source": "top_journal",
+    "title": "Intelligent tree-obstacle risk assessment in transmission corridors based on LiDAR point-cloud reconstruction"
+  },
+  "arxiv:2612.25140v1": {
+    "source": "arxiv",
+    "title": "Tour the World Using Internet Photos"
+  },
+  "doi:10.1145/3857967": {
+    "source": "top_journal",
+    "title": "mmBed: Motion-Scale-Aware Point Cloud Fusion for mmWave Radar-Based Human In-Bed State Sensing"
+  },
+  "doi:10.1109/jsac.2026.3761876": {
+    "source": "top_journal",
+    "title": "VGTT: Feed-Forward Visual Geometry Token Transmission for 6G Immersive Communication"
   }
 }
