@@ -29786,5 +29786,85 @@
   "doi:10.48084/etasr.21680": {
     "source": "top_journal",
     "title": "Fuzzy Logic-Based Road Construction Project Delay Prediction under Uncertain Site Conditions: The Case of Palestine"
+  },
+  "arxiv:2612.27264v1": {
+    "source": "arxiv",
+    "title": "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds"
+  },
+  "arxiv:2612.29009v1": {
+    "source": "arxiv",
+    "title": "Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling"
+  },
+  "arxiv:2612.28885v1": {
+    "source": "arxiv",
+    "title": "MoM: Metric World Mapping on Maps"
+  },
+  "arxiv:2612.28410v1": {
+    "source": "arxiv",
+    "title": "CloudCLIP: Leveraging Point Clouds for Geolocalization of Images"
+  },
+  "arxiv:2612.28181v1": {
+    "source": "arxiv",
+    "title": "Graft: Scaling Gaussian Splatting Training through Gradient Factorization"
+  },
+  "arxiv:2612.28101v1": {
+    "source": "arxiv",
+    "title": "The Bend Is in the Data: LiDAR Beam Elevation Errors in Six Public Datasets, Estimated from Gravity"
+  },
+  "arxiv:2612.27577v1": {
+    "source": "arxiv",
+    "title": "FlowGuide: Future Motion-Aware Attention with Hazard Anticipation for Monocular End-to-End Driving"
+  },
+  "arxiv:2612.27441v1": {
+    "source": "arxiv",
+    "title": "Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission"
+  },
+  "arxiv:2612.27421v1": {
+    "source": "arxiv",
+    "title": "Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression"
+  },
+  "arxiv:2612.28461v1": {
+    "source": "arxiv",
+    "title": "GMWorld: Geometry-Aware Multimodal Generation for Autonomous Driving"
+  },
+  "arxiv:2612.27727v1": {
+    "source": "arxiv",
+    "title": "RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig"
+  },
+  "arxiv:2612.29328v1": {
+    "source": "arxiv",
+    "title": "CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image"
+  },
+  "arxiv:2612.28722v1": {
+    "source": "arxiv",
+    "title": "High-Fidelity Dynamic 3D Reconstruction with Persistent Topology and Dense Correspondence"
+  },
+  "arxiv:2612.28251v1": {
+    "source": "arxiv",
+    "title": "Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra"
+  },
+  "arxiv:2612.28188v1": {
+    "source": "arxiv",
+    "title": "SkyVGGT:Joint Metric 3D Reconstruction from Aerial Images and Satellite Maps"
+  },
+  "arxiv:2612.28172v1": {
+    "source": "arxiv",
+    "title": "CrossViewReasoner: Spatial Reasoning for Active Perception"
+  },
+  "arxiv:2612.28093v1": {
+    "source": "arxiv",
+    "title": "End-to-End Driving via Decoupled Camera-LiDAR World Modeling"
+  },
+  "arxiv:2612.27969v1": {
+    "source": "arxiv",
+    "title": "Omnidirectional Terrain Classification for Single-Camera Mobile Robots Using Panoramas From a LiDAR-Conditioned Diffusion Model"
+  },
+  "doi:10.1038/s41598-026-75573-2": {
+    "source": "top_journal",
+    "title": "The rat cingulate cortex exhibits high basal dendritic spine density among selected default mode network regions"
+  },
+  "arxiv:2612.19983": {
+    "source": "top_journal",
+    "title": "AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes"
   }
 }
