@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Tracker</title>
+<style>:root{--acc:#16a34a}</style>
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--text:#0f172a;--muted:#667085;--border:#e5e7eb;--acc:#2563eb}
+:root[data-theme="dark"]{--bg:#0b0f17;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--border:#1f2937;--acc:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6}
+.container{max-width:900px;margin:0 auto;padding:18px}
+.header{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:8px 0 16px;flex-wrap:wrap}
+h1{font-size:22px;margin:0}
+.badge{font-size:12px;color:#111827;background:var(--acc);padding:2px 8px;border-radius:999px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.title{font-weight:700;margin:0 0 6px 0;font-size:18px}
+.meta-line{color:var(--muted);font-size:13px;margin:2px 0}
+.links a{color:var(--acc);text-decoration:none;margin-right:12px}
+.links a:hover{text-decoration:underline}
+.detail{margin-top:10px;background:rgba(2,6,23,.03);border:1px solid var(--border);border-radius:10px;padding:8px 10px}
+summary{cursor:pointer;color:var(--acc)}
+.mono{white-space:pre-wrap;background:rgba(2,6,23,.03);border:1px solid var(--border);padding:10px;border-radius:10px}
+.tier-badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px}
+.tier-core{background:#dbeafe;color:#1d4ed8}
+.tier-proxy{background:#fef3c7;color:#92400e}
+.tier-eco{background:#d1fae5;color:#065f46}
+.tier-noise{background:#f3f4f6;color:#6b7280}
+[data-theme="dark"] .tier-core{background:#1e3a5f;color:#93c5fd}
+[data-theme="dark"] .tier-proxy{background:#422006;color:#fbbf24}
+[data-theme="dark"] .tier-eco{background:#064e3b;color:#6ee7b7}
+[data-theme="dark"] .tier-noise{background:#374151;color:#9ca3af}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--border);background:var(--card);padding:6px 10px;border-radius:10px;cursor:pointer;color:var(--text)}
+.btn:hover{border-color:var(--acc)}
+.hr{height:1px;background:var(--border);margin:14px 0}
+.history-list a{display:block;color:var(--acc);text-decoration:none;margin:4px 0}
+.history-list a:hover{text-decoration:underline}
+.footer{color:var(--muted);font-size:13px;margin:20px 0 10px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>Paper Tracker</h1>
+<div style="display:flex;gap:10px;align-items:center">
+
+<div class="controls">
+  <button class="btn" onclick="__toggleTheme()">Theme: <span id="theme-label" style="margin-left:6px">AUTO</span></button>
+  <button class="btn" onclick="__expandAll(true)">Expand All</button>
+  <button class="btn" onclick="__expandAll(false)">Collapse All</button>
+</div>
+<span class="badge">2026-12-19 05:58 · Core 5 · Proxy 1 · Eco 2</span>
+</div>
+</div>
+<div class="hr"></div>
+<div class="row">
+<div class="card"><div class="title">Remediation of Effluent-affected Soil Using Biochar and Lime: A Pot Culture Study with Amaranthus and Fodder Sorghum<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">4</span></div>
+<div class="meta-line">Authors: Y. Tejaswi, T. Sridhar, B. A. Jyothi, M. Latha, K. Srinivasulu</div>
+<div class="meta-line">Venue: International Journal of Plant &amp;amp; Soil Science</div>
+<div class="meta-line">Published: 2026-12-12</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/613598e21ed1e2623c06aa6f8838b01c60a0bf24">Abs</a> · <a href="https://www.journalijpss.com/index.php/IJPSS/article/download/6491/14416">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">A pot culture experiment was conducted to assess the effects of biochar and lime on soil properties, nutrient availability and heavy metal extractability in effluent-polluted soil under Amaranthus and fodder sorghum. The soil used in the experiment was collected from an agricultural field in the industrially influenced area between Guntur city and Budampadu, Andhra Pradesh. The experiment was laid out in a completely randomised design (CRD) with eight treatments and three replications. Treatments comprised different levels of biochar (1.25, 5.0 and 7.5 t ha⁻¹) and calcium carbonate (1.25, 2.5 and 5.0 t ha⁻¹), with 100% of the recommended NPK dose, alongside an NPK-only treatment and an untreated control. Post-harvest soil analysis showed that the amendments influenced soil pH, electrical conductivity, organic carbon, available nutrients and DTPA-extractable micronutrients and heavy metals in both crops. Among the treatments, 100% NPK along with biochar at 7.5 t ha⁻¹ (T5) recorded the highest organic carbon content (1.24 and 0.97%), available nitrogen (247 and 248 kg ha⁻¹), phosphorus (45.1 and 44.9 kg ha⁻¹) and potassium (442 and 448 kg ha⁻¹) in soils after the harvest of Amaranthus and fodder sorghum, respectively. This treatment also recorded the lowest DTPA-extractable lead (3.12 and 3.61 mg kg⁻¹) and cadmium (0.75 and 0.63 mg kg⁻¹) in the soils of the respective crops. Among the lime treatments, application of calcium carbonate at 5 t ha⁻¹ (T8) recorded the highest soil pH in both crops. The results indicated that biochar application was more effective in improving soil organic carbon and available nutrient status while reducing DTPA-extractable Pb and Cd in both crops. Lime application primarily increased soil pH and also contributed to the reduction in heavy metal extractability. Overall, biochar application was more effective in improving soil organic carbon and nutrient availability while reducing the extractability of lead and cadmium. The findings suggest that the application of biochar and lime can help improve soil properties and reduce heavy metal availability in effluent-affected soils.</div></details>
+</div>
+<div class="card"><div class="title">Seasonal variation and environmental transfer of trace elements and heavy metals in a grazing sheep ecosystem<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">4</span></div>
+<div class="meta-line">Authors: N. Ormancı, R. Akpınar, S. Çenesiz, B. Şahin</div>
+<div class="meta-line">Venue: Revista Científica de la Facultad de Ciencias Veterinarias</div>
+<div class="meta-line">Published: 2026-12-12</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/0bb6c36f1eb291b0bb2a79e878383e627ebf8a52">Abs</a> · <a href="https://doi.org/10.52973/rcfcv-e3711022">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Trace element and heavy metal imbalances in grazing livestock pose significant risks to animal health and productivity, yet seasonal dynamics across soil-pasture-animal interfaces in the Black Sea Region remain poorly understood. This study aimed to investigate the seasonal variation of trace elements (copper, zinc, iron, manganese, molybdenum) and heavy metals (cadmium, lead) in soil, pasture, and serum samples from grazing sheep in the Black Sea Region, as well as the relationships between these matrices. A total of 112 soil, 112 pasture, and 846 sheep serum samples were collected during spring and autumn. Samples were analyzed using Atomic Absorption Spectrophotometry, and seasonal differences were evaluated using the Mann–Whitney U test, while relationships among variables were assessed using Spearman’s correlation analysis (P &lt; 0.05). Alongside a seasonal decrease in soil pH, copper, zinc, iron, manganese, cadmium, and lead levels in pasture forage increased in autumn (P &lt; 0.001), whilst Mo levels decreased. With the exception of zinc, mineral levels in pasture soil exceeded recommended values. In autumn, serum copper, ceruloplasmin, iron, and lead levels increased (P &lt; 0.001), whilst manganese levels decreased; cadmium, zinc, and molybdenum levels remained constant. Serum copper levels were below reference values in both seasons, whilst molybdenum levels were high. In spring, serum iron levels were low, whereas in autumn, manganese levels were low. While pasture copper levels were adequate, low serum copper combined with high molybdenum levels suggested possible secondary copper deficiency. Cadmium and lead levels were below safety thresholds across all matrices. In conclusion, although soils are mineral-rich, complex transfer mechanisms exist. A spring-focused seasonal mineral screening programme and strategic supplementation accounting for copper-molybdenum antagonism are recommended for livestock health.</div></details>
+</div>
+<div class="card"><div class="title">Soil chemical differences among fire-severity classes became undetectable within three years, whereas understory biomass differences persisted in a subtropical pine forest.<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Yu Liu, Lin Chen, W. Xue, Pu-Jie Wei, Yu-Wei Hong...</div>
+<div class="meta-line">Venue: Journal of environmental management</div>
+<div class="meta-line">Published: 2026-12-12</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/31400770508faaa2f122f05f737ddeac79bfd92a">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Post-fire soil assessments guide forest rehabilitation, but how long soil indicators remain diagnostic of fire severity is unclear. This study combined 42 months of monitoring in 20 permanent plots across four fire-severity classes in a subtropical Masson pine (Pinus massoniana Lamb.) forest with a laboratory experiment in which soil was heated at 25-500 °C for 30 min and incubated for 60 days. Soil pH, organic carbon (SOC), total nitrogen (TN), total phosphorus (TP), available phosphorus (AP) and alkali-hydrolysable nitrogen (AN) were measured. One month after fire, high severity raised pH from 5.10 to 5.93 and AP from 11.8 to 53.5 mg kg-1 and halved SOC relative to unburned plots; severity explained 84.2% of multivariate soil variation, but its effect was no longer significant from 36 months onward, whereas herbaceous biomass in burned plots remained 1.8-2.8 times that of unburned plots at 42 months. In the laboratory, heating explained 85.9-89.6% of multivariate variation, raised pH monotonically, reduced β-glucosidase activity by up to 94% and maximized AP and AN at 300 °C. Field and laboratory responses agreed in direction for pH, SOC and TN, but not for AP, AN or TP. At this site, severity-related soil differences remained detectable for about 30 months; in similar stands, soil sampling for severity assessment should be completed within this period, using pH, SOC and TN as primary indicators, whereas recovery should be judged with vegetation and biological indicators rather than transient nutrient increases.</div></details>
+</div>
+<div class="card"><div class="title">AgriNex: An Intelligent IoT-Based Software Platform for Real-Time Precision Agriculture Monitoring<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Rahul Pol, Shreya Horti, Rakhi Bhandare, Sanjana Joshi</div>
+<div class="meta-line">Venue: International Research Journal of Innovation in Science and Technology</div>
+<div class="meta-line">Published: 2026-12-12</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/02e527634bfcbca2ec6c72890db85e299cc7eb0c">Abs</a> · <a href="https://irjist.org/index.php/irjist/article/download/150/120">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Effective crop management and efficient use of agricultural resources require accurate, continuous monitoring of field and soil conditions. Traditional approaches rely on periodic visual inspection and manual measurements, which may not capture changing conditions across geographically dispersed locations. This paper presents AgriNex, an Internet of Things (IoT)-based software platform for precision-agriculture monitoring. The system integrates field sensors, a LoRaWAN communication link, a Raspberry Pi gateway, a MySQL database, Node.js backend services, an administrator web interface, and a Flutter-based mobile application. It monitors temperature, humidity, soil moisture, soil pH, wind speed, and wind direction. Sensor readings are transmitted to the gateway, forwarded to the backend, stored in MySQL, and made available through web and mobile interfaces. The administrator interface supports the management and visualization of farms, nodes, farmers, and historical readings, while the mobile application presents field measurements to users. The implemented contribution is the end-to-end acquisition, transmission, storage, and visualization pipeline. Machine-learning prediction, irrigation automation, remote valve control, and automated notifications remain future extensions and are not claimed as implemented features.</div></details>
+</div>
+<div class="card"><div class="title">Effects of Botanical Extracts, Npk 15:15:15 Fertilizer and Wood Ash on Sweet Potato Weevil (Cylas Spp.) Damage and Root Yield in Abuja, Nigeria<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: P. Anyaegbu, Chuwang Pam, Wudiri S. Asala</div>
+<div class="meta-line">Venue: FUDMA Journal of Sciences</div>
+<div class="meta-line">Published: 2026-12-12</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/b8c3a64431c13ba2f4d0b9797c75737b361e7759">Abs</a> · <a href="https://fjs.fudutsinma.org.ng/index.php/fjs/article/download/6710/4494">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Sweet potato weevils (Cylas spp.) damage storage roots and reduce marketability. This study evaluated wood ash, Moringa oleifera leaf extract, Hyptis suaveolens leaf extract and NPK 15:15:15 in five sweet potato varieties during the 2015 cropping season at the University of Abuja Teaching and Research Farm, Nigeria. The varieties (UMOSPO 1, EA/11/060, NASPOT 12, KWARA and TIS/87/0087) and five application treatments, including an untreated control, were arranged in a 5 × 5 factorial randomized complete block design with three replications, comprising 75 plots of 9 m² each. Marketable root weights ranged from 30.6 to 38.5 kg plot⁻¹ under Moringa and from 21.0 to 27.2 kg plot⁻¹ under Hyptis. Damaged-root counts were 4–5 plot⁻¹ under Moringa and 2–6 plot⁻¹ under Hyptis, compared with 6.8–14.0 plot⁻¹ in untreated controls. NPK-treated plots recorded total yields of 43.33–52.22 t ha⁻¹ but also higher unmarketable root weights and damaged-root counts. The highest total yield (52.22 t ha⁻¹) occurred in KWARA under NPK, whereas UMOSPO 1 under Moringa recorded the highest marketable root weight (38.5 kg plot⁻¹). Post-harvest soil pH under wood ash ranged from 6.2 to 6.8. The findings are descriptive because replicate-level data and complete statistical outputs were unavailable for independent analysis, and pest identity was not taxonomically confirmed. No inferential comparisons were made, so observed differences should not be interpreted as statistically significant treatment effects. These historical observations provide preliminary evidence for further replicated, multi-location and multi-season evaluation, rather than definitive management recommendations.</div></details>
+</div>
+<div class="card"><div class="title">Impact of Drought on Nitrate Leaching from Dutch Agricultural Soils<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: M. Oosterwoud, Harm Gerardus Martinus Wismans, R. van Duijnen, S. Wuijts</div>
+<div class="meta-line">Venue: Water</div>
+<div class="meta-line">Published: 2026-12-12</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/4e999da802463b311721cb729ddd6a2ca7cfd8ba">Abs</a> · <a href="https://www.mdpi.com/2073-4441/18/24/3133/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Climate change is projected to increase the frequency and duration of droughts in the Netherlands, posing significant pressure on the availability of sufficient, good-quality water resources and healthy water systems. Particularly, the use of nitrogen-rich fertilizers and manure remains a primary cause of diffuse pollution. However, data-driven studies on the impact of droughts on nitrate (NO3) leaching to groundwater in agricultural areas are scarce. This study presents a comprehensive analysis of NO3 concentrations in leaching water from agricultural soils across different soil regions in the Netherlands during and after an intense drought period. We examined how soil type, water management practices, and drought interact to influence NO3 leaching dynamics. Our results show that severe drought leads to increased and delayed increases in NO3 concentrations in leaching water across all soil types, primarily due to the accumulation of NO3 in the soil profile and delayed leaching following rewetting. The duration and magnitude of elevated NO3 concentrations were greatest in sandy soils with free drainage and deeper groundwater levels, while artificial (tile) drainage systems had reduced recovery time. The timing and amount of precipitation after drought, as well as the duration of precipitation deficits, significantly affected the leaching process. These findings underscore the importance of accounting for regional differences in soil properties and water management when designing measures to reduce NO3 leaching and ensure compliance with the European Nitrates Directive. We recommend that policy plans explicitly consider the influence of drought and regional characteristics to develop climate-resilient strategies for protecting water quality under both current and future climate scenarios.</div></details>
+</div>
+<div class="card"><div class="title">Environmental Heterogeneity and Weak Soil–Rice Cadmium Coupling Across Contrasting Geological Settings<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Zhi-Jia Lin, Feng-Shan Zeng, Jin-Xu Zhang, Jing-Min Yang, Xin Wang...</div>
+<div class="meta-line">Venue: Toxics</div>
+<div class="meta-line">Published: 2026-12-12</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/a4af671fd02054841b89b6f94b405c53ddb22cd7">Abs</a> · <a href="https://www.mdpi.com/2305-6304/14/12/1108/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Acid-digestible soil cadmium (Cd) is widely used to screen paddy soils, yet its association with grain Cd varies among environments. We analysed 551 paired soil–rice samples from 12 sampling blocks in Hunan, China, collected once per block during September–October between 2014 and 2023. Acid-digestible soil Cd was weakly associated with brown rice Cd (ρ = −0.18; R2 = 0.011), and pH-banded soil screening values had a balanced accuracy of 53.5% on the analytical basis used. The negative pooled covariance arose between blocks, whereas the within-block contribution was close to zero; evidence for a masked within-block or stronger upper-tail relationship was inconclusive. Adding pH, organic matter, Mn and temperature increased pooled cross-validated R2 from −0.05 to 0.22, block-centred within-block R2 from −0.02 to 0.10 and between-block R2 from −0.12 to 0.50. Conditional on the soil covariates, 88% of the additional error reduction from temperature occurred between blocks. Environmental covariates improved prediction of sampled block means more than prediction of within-block variation, but sampling year was nested within block and could not be separated from spatial effects. Paired grain measurements therefore remain necessary for field-level decisions.</div></details>
+</div>
+<div class="card"><div class="title">Variation in the Soil Nematode Community Composition and Energy Structure Along a Coupled Elevation–Vegetation Gradient in the Tuohulasu Grassland, Xinjiang<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Zhong-Yang Li, Xiao-Lan Li, Su-Qing Li, Shi-Hao Zhang, Yu-Xi Wei...</div>
+<div class="meta-line">Venue: Biology</div>
+<div class="meta-line">Published: 2026-12-12</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/56e5bdfbb04b26a86485dca3ff937b0fa9d8316e">Abs</a> · <a href="https://www.mdpi.com/2079-7737/15/24/2339/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Soil nematodes mediate belowground energy transfer and nutrient cycling, yet their responses to coupled elevation–vegetation shifts remain poorly understood in semi-arid mountain grasslands. We collected 60 root-zone samples from six elevation–plant-type combinations along a 1000–2100 m gradient in the Tuohulasu grassland, Xinjiang, with Sophora alopecuroides L. at 1000–1500 m and Poaceae at 1500–2100 m. We identified 42 genera and quantified their composition, diversity and carbon fluxes, comparing taxonomic and functional responses in the same samples. The density, metabolic footprint and total energy flux rose from 1000 to 1500 m and remained high above 1800 m, while genus diversity peaked at 1500 m and levelled off. The energy allocation shifted from microbial channels at low elevation to plant-parasitic dominance at mid elevation and to joint plant-parasitic and bacterial channels at high elevation. Carbon was thus increasingly processed through root channels. At 1500 m, the Poaceae root zones had 2.17, 2.20 and 2.13 times the density, biomass and carbon flux of S. alopecuroides, with a similar composition. The composition was correlated with soil water, carbon, nitrogen, extractable phosphorus and pH. Structural equation modelling linked the coupled gradient directly to the energy flux, whereas indirect pathways through soil resources and community structure were not significant. The us of energy-channel metrics thus complement diversity-based assessment.</div></details>
+</div>
+</div>
+<details style="margin-top:16px" class="detail"><summary>History</summary>
+<div class="history-list">
+
+</div>
+</details>
+<div class="footer">Generated by article_tracker</div>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  function apply(t){
+    if(t==='dark')root.setAttribute('data-theme','dark');
+    else if(t==='light')root.removeAttribute('data-theme');
+    else{
+      if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)
+        root.setAttribute('data-theme','dark');
+      else root.removeAttribute('data-theme');
+    }
+  }
+  var t=localStorage.getItem('theme')||'light';
+  if(!['light','dark','auto'].includes(t))t='light';
+  apply(t);
+  window.__toggleTheme=function(){
+    var cur=localStorage.getItem('theme')||'light';
+    if(cur==='light')cur='dark';
+    else if(cur==='dark')cur='auto';
+    else cur='light';
+    localStorage.setItem('theme',cur);apply(cur);
+    var el=document.getElementById('theme-label');
+    if(el)el.textContent=cur.toUpperCase();
+  };
+  window.__expandAll=function(open){
+    document.querySelectorAll('details').forEach(function(d){d.open=!!open});
+  };
+})();
+</script>
+</body>
+</html>
