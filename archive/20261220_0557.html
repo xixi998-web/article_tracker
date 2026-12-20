@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Tracker</title>
+<style>:root{--acc:#16a34a}</style>
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--text:#0f172a;--muted:#667085;--border:#e5e7eb;--acc:#2563eb}
+:root[data-theme="dark"]{--bg:#0b0f17;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--border:#1f2937;--acc:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6}
+.container{max-width:900px;margin:0 auto;padding:18px}
+.header{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:8px 0 16px;flex-wrap:wrap}
+h1{font-size:22px;margin:0}
+.badge{font-size:12px;color:#111827;background:var(--acc);padding:2px 8px;border-radius:999px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.title{font-weight:700;margin:0 0 6px 0;font-size:18px}
+.meta-line{color:var(--muted);font-size:13px;margin:2px 0}
+.links a{color:var(--acc);text-decoration:none;margin-right:12px}
+.links a:hover{text-decoration:underline}
+.detail{margin-top:10px;background:rgba(2,6,23,.03);border:1px solid var(--border);border-radius:10px;padding:8px 10px}
+summary{cursor:pointer;color:var(--acc)}
+.mono{white-space:pre-wrap;background:rgba(2,6,23,.03);border:1px solid var(--border);padding:10px;border-radius:10px}
+.tier-badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px}
+.tier-core{background:#dbeafe;color:#1d4ed8}
+.tier-proxy{background:#fef3c7;color:#92400e}
+.tier-eco{background:#d1fae5;color:#065f46}
+.tier-noise{background:#f3f4f6;color:#6b7280}
+[data-theme="dark"] .tier-core{background:#1e3a5f;color:#93c5fd}
+[data-theme="dark"] .tier-proxy{background:#422006;color:#fbbf24}
+[data-theme="dark"] .tier-eco{background:#064e3b;color:#6ee7b7}
+[data-theme="dark"] .tier-noise{background:#374151;color:#9ca3af}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--border);background:var(--card);padding:6px 10px;border-radius:10px;cursor:pointer;color:var(--text)}
+.btn:hover{border-color:var(--acc)}
+.hr{height:1px;background:var(--border);margin:14px 0}
+.history-list a{display:block;color:var(--acc);text-decoration:none;margin:4px 0}
+.history-list a:hover{text-decoration:underline}
+.footer{color:var(--muted);font-size:13px;margin:20px 0 10px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>Paper Tracker</h1>
+<div style="display:flex;gap:10px;align-items:center">
+
+<div class="controls">
+  <button class="btn" onclick="__toggleTheme()">Theme: <span id="theme-label" style="margin-left:6px">AUTO</span></button>
+  <button class="btn" onclick="__expandAll(true)">Expand All</button>
+  <button class="btn" onclick="__expandAll(false)">Collapse All</button>
+</div>
+<span class="badge">2026-12-20 05:57 · Core 2 · Proxy 1 · Eco 0</span>
+</div>
+</div>
+<div class="hr"></div>
+<div class="row">
+<div class="card"><div class="title">Impact of Clay Mineralogy on Phosphorus Availability to Plants<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">6</span></div>
+<div class="meta-line">Authors: S. Farid, Muhammad Abdullah Sajid</div>
+<div class="meta-line">Venue: International Journal of Technology Health and Sustainability</div>
+<div class="meta-line">Published: 2026-12-13</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/8629d9ea48346ea1eb89ad822d8dc19484d96fa7">Abs</a> · <a href="https://ijths.com/wp-content/uploads/IJTHS-0204064.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Phosphorus (P) availability in soils is fundamentally regulated by clay mineralogy, which controls sorption, fixation, transformation, and desorption processes governing plant-accessible phosphorus pools. Extensive global research across Asia, Europe, Africa, and the Americas demonstrates that variation in clay mineral composition often exerts a stronger influence on phosphorus bioavailability than total soil phosphorus content alone. Agricultural soils, particularly alluvial soils formed through fluvial deposition, commonly contain heterogeneous assemblages of kaolinite, illite, and smectitic minerals such as montmorillonite and beidellite, each characterized by distinct structural properties, surface charge behavior, specific surface area, and cation exchange capacity that regulate phosphorus dynamics.
+
+Laboratory and field-based studies employing purified clay systems, phosphorus sorption isotherms, isotopic exchange techniques, and long-term fertilization experiments consistently indicate that kaolinite- and illite-dominated soils promote strong phosphorus fixation through ligand exchange reactions with aluminum and iron hydroxyl groups, especially under acidic soil conditions. These reactions lead to the formation of stable, poorly reversible phosphorus complexes that restrict short-term plant availability. In contrast, smectitic clays exhibit high phosphorus adsorption capacity due to expansive surface area and interlayer spaces, while retaining a greater proportion of phosphorus in labile and exchangeable forms under near-neutral pH conditions and in the presence of organic matter.
+
+In alkaline and calcareous soils (pH &gt; 8), prevalent in arid and semi-arid regions worldwide, phosphorus availability is primarily constrained by calcium-induced fixation processes, including calcium phosphate precipitation and Ca-mediated adsorption on clay mineral surfaces. Smectite- and illite-rich alkaline alluvial soils frequently retain high total phosphorus yet exhibit low plant-available phosphorus, resulting in poor fertilizer recovery.
+
+The mixed mineralogical composition of alluvial soils generates pronounced spatial and temporal variability in phosphorus availability, contributing to inconsistent crop responses to uniform fertilizer application strategies. These findings emphasize the need to integrate clay mineralogy and soil pH into soil fertility assessment and phosphorus management frameworks to improve fertilizer use efficiency, crop productivity, and environmental sustainability.</div></details>
+</div>
+<div class="card"><div class="title">Morphological ,Chemical And Physical Soil Properties Around The Power Generation Station In Kirkuk Governorate, Iraq<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Treva Abbas, D. R. Azeez</div>
+<div class="meta-line">Venue: Kirkuk University Journal For Agricultural Sciences</div>
+<div class="meta-line">Published: 2026-12-13</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/613f38f6f1dfec8ef1a4dd54ffcaaff4795b6bdf">Abs</a> · <a href="https://kujas.uokirkuk.edu.iq/article_196610_2fe4ed77d16aad81ac5d097dc0bcfa8b.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">The study was conducted to identify morphological, chemical, and physical soil properties surrounding the power generation station in Taza Khurmatu–Kirkuk, Iraq. The study area is located at longitude 44°19′19″ E and latitude 35°19′40″ N. The station occupies 75 ha and lies approximately 15km South of Kirkuk governorate. Four soil pedons were selected at distances of 500, 1000, 1500, and 2000 m from the station to represent the study area. Each pedon was dugged, its horizons were identified and morphologically described, and soil samples were collected from 20 soil horizon on September 15 and 20 for chemical and physical analyses.The results revealed the presence of a surface diagnostic horizon (Ochric Epipedon) and a subsurface diagnostic horizon (Calcic Endopedon). Soil texture variations reflected differences in sand, silt, and clay proportions among locations and horizons. Bulk density ranged from 1.4 Mg m⁻³ in the Ap1 horizon of Pedon 2 to 1.7 Mg m⁻³ in the Ap horizon of Pedon 4, increasing with depth. Soil pH values ranged from 7.7 to 8.2, indicating slightly alkaline conditions. Electrical conductivity varied between 0.25 and 1.83 dS m⁻¹, showing variation in salt distribution. Organic matter ranged from 0.19 to 2.73 g kg⁻¹, with higher values in surface horizons. Calcium carbonate ranged from 290 to 465 g kg⁻¹, increasing in subsurface horizons. The findings indicate that the soils surrounding the Taza Khurmatu power generation station exhibit noticeable variations in their morphological, chemical, and physical properties among pedons and soil horizons. These variations reflect the combined influence of soil-forming processes, parent material, topography, and environmental conditions, providing valuable information for understanding soil characteristics and supporting sustainable soil management in the study area.</div></details>
+</div>
+<div class="card"><div class="title">Risk-aware optimization reconciles productivity and sustainability in China’s wheat systems<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Hui-Min Zhuang, Zhao Zhang, Jia-Lu Xu, Liang-Liang Zhang, Xin-Yu Wu...</div>
+<div class="meta-line">Venue: Nature Communications</div>
+<div class="meta-line">Published: 2026-12-13</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/99ce3e92a3dbb281bef2ec688a435dc2a3e7192e">Abs</a> · <a href="https://www.nature.com/articles/s41467-026-80496-7_reference.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Reconciling crop production with environmental sustainability remains a central challenge for global agriculture, particularly in smallholder-dominated systems like China’s wheat farming. Conventional optimizations often target theoretical optima while overlooking farmers’ aversion to yield losses. Here, we develop a farmer-oriented optimization framework integrating crop models, evolutionary algorithms, and machine learning to co-optimize nitrogen and water management. Using different yield-change thresholds from gain-oriented (T + 10%, T + 5%) to loss-tolerant (T-5%, T-10%) strategies, our approach unlocks substantial environmental co-benefits: the yield-neutral T0 strategy alone cuts nitrogen leaching by ~90%. Conservative strategies (T-5%, T-10%) reduce national fertilizer use, irrigation, and GHG emissions by up to 41% (2 Mt yr⁻¹), 15% (3.7 km³ yr⁻¹), and 31% (25 Mt CO₂e yr⁻¹), respectively, while safeguarding economic returns. Machine learning revealed risk-aware strategy and soil legacy as primary drivers of nitrogen management, versus climate for water management. Spatially explicit maps identify over 53% of China’s wheat area as over-fertilized. Our results suggest that ignoring farmers’ decision constraints may overstate practical efficiency gains. The most practical pathway to sustainable intensification may involve modest yield relaxation in exchange for larger environmental benefits. By translating risk preferences into actionable strategies, our work offers a flexible toolkit for sustainable agriculture in China and beyond.</div></details>
+</div>
+</div>
+<details style="margin-top:16px" class="detail"><summary>History</summary>
+<div class="history-list">
+
+</div>
+</details>
+<div class="footer">Generated by article_tracker</div>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  function apply(t){
+    if(t==='dark')root.setAttribute('data-theme','dark');
+    else if(t==='light')root.removeAttribute('data-theme');
+    else{
+      if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)
+        root.setAttribute('data-theme','dark');
+      else root.removeAttribute('data-theme');
+    }
+  }
+  var t=localStorage.getItem('theme')||'light';
+  if(!['light','dark','auto'].includes(t))t='light';
+  apply(t);
+  window.__toggleTheme=function(){
+    var cur=localStorage.getItem('theme')||'light';
+    if(cur==='light')cur='dark';
+    else if(cur==='dark')cur='auto';
+    else cur='light';
+    localStorage.setItem('theme',cur);apply(cur);
+    var el=document.getElementById('theme-label');
+    if(el)el.textContent=cur.toUpperCase();
+  };
+  window.__expandAll=function(open){
+    document.querySelectorAll('details').forEach(function(d){d.open=!!open});
+  };
+})();
+</script>
+</body>
+</html>
