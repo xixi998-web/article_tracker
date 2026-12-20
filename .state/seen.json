@@ -29898,5 +29898,9 @@
   "doi:10.3390/biology15242339": {
     "source": "top_journal",
     "title": "Variation in the Soil Nematode Community Composition and Energy Structure Along a Coupled Elevation–Vegetation Gradient in the Tuohulasu Grassland, Xinjiang"
+  },
+  "doi:10.48550/arxiv.2612.21135": {
+    "source": "top_journal",
+    "title": "StereoHOI: Metric 3D Hand-Object Interaction Recovery from Egocentric Stereo Videos"
   }
 }
