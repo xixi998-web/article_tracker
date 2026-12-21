@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Tracker</title>
+<style>:root{--acc:#2563eb}</style>
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--text:#0f172a;--muted:#667085;--border:#e5e7eb;--acc:#2563eb}
+:root[data-theme="dark"]{--bg:#0b0f17;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--border:#1f2937;--acc:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6}
+.container{max-width:900px;margin:0 auto;padding:18px}
+.header{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:8px 0 16px;flex-wrap:wrap}
+h1{font-size:22px;margin:0}
+.badge{font-size:12px;color:#111827;background:var(--acc);padding:2px 8px;border-radius:999px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.title{font-weight:700;margin:0 0 6px 0;font-size:18px}
+.meta-line{color:var(--muted);font-size:13px;margin:2px 0}
+.links a{color:var(--acc);text-decoration:none;margin-right:12px}
+.links a:hover{text-decoration:underline}
+.detail{margin-top:10px;background:rgba(2,6,23,.03);border:1px solid var(--border);border-radius:10px;padding:8px 10px}
+summary{cursor:pointer;color:var(--acc)}
+.mono{white-space:pre-wrap;background:rgba(2,6,23,.03);border:1px solid var(--border);padding:10px;border-radius:10px}
+.tier-badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px}
+.tier-core{background:#dbeafe;color:#1d4ed8}
+.tier-proxy{background:#fef3c7;color:#92400e}
+.tier-eco{background:#d1fae5;color:#065f46}
+.tier-noise{background:#f3f4f6;color:#6b7280}
+[data-theme="dark"] .tier-core{background:#1e3a5f;color:#93c5fd}
+[data-theme="dark"] .tier-proxy{background:#422006;color:#fbbf24}
+[data-theme="dark"] .tier-eco{background:#064e3b;color:#6ee7b7}
+[data-theme="dark"] .tier-noise{background:#374151;color:#9ca3af}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--border);background:var(--card);padding:6px 10px;border-radius:10px;cursor:pointer;color:var(--text)}
+.btn:hover{border-color:var(--acc)}
+.hr{height:1px;background:var(--border);margin:14px 0}
+.history-list a{display:block;color:var(--acc);text-decoration:none;margin:4px 0}
+.history-list a:hover{text-decoration:underline}
+.footer{color:var(--muted);font-size:13px;margin:20px 0 10px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>Paper Tracker</h1>
+<div style="display:flex;gap:10px;align-items:center">
+
+<div class="controls">
+  <button class="btn" onclick="__toggleTheme()">Theme: <span id="theme-label" style="margin-left:6px">AUTO</span></button>
+  <button class="btn" onclick="__expandAll(true)">Expand All</button>
+  <button class="btn" onclick="__expandAll(false)">Collapse All</button>
+</div>
+<span class="badge">2026-12-21 01:55 · Core 13 · Proxy 2 · Eco 1</span>
+</div>
+</div>
+<div class="hr"></div>
+<div class="row">
+<div class="card"><div class="title">Image-processing-assisted 3D Reconstruction of Type 134 Bunker Fragments: a hierarchical SfM-DUSt3R Workflow with Simulation Validation<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">9</span></div>
+<div class="meta-line">Authors: Caochenyu Zhou, Jun-Shan Liu, R. Burt</div>
+<div class="meta-line">Venue: The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/f311e5c6a2556f948f3e757bfad2190c3379f287">Abs</a> · <a href="https://isprs-archives.copernicus.org/articles/L-2-W2-2026/371/2026/isprs-archives-L-2-W2-2026-371-2026.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Archival photographs provide valuable evidence for reconstructing fragmented cultural heritage, but limited view overlap, occlusion, and differences in image appearance can disrupt registration. This study presents a hierarchical workflow for reconstructing fragments of a Type 134 ammunition bunker at Pointe du Hoc, Normandy. Original photographs are first processed using structure from motion (SfM) and multi-view stereo. DUSt3R is used when this approach fails to produce a usable fragment model, and GPT Image 2 is applied selectively when reconstruction from the unedited images remains unsuccessful. A photographed stone analogue was used to test three image treatments: lighting adjustment, occluding-object removal, and view fusion. Point clouds reconstructed before and after treatment were compared with a separate 12-view baseline for each method using normalized symmetric Chamfer distance (NCD). SfM produced denser point clouds, whereas DUSt3R appeared more stable in the visual comparisons. Image treatment reduced NCD in two of the three simulated conditions for each method. For the historical photographs, color harmonization, removal of surrounding fragments, and view fusion helped resolve registration problems and produce usable fragment models. The results support selective image treatment as an aid when reconstruction fails, but do not establish the absolute geometric accuracy of the historical models.</div></details>
+</div>
+<div class="card"><div class="title">Optimal extraction view count for high-accuracy 3D point cloud reconstruction from neural radiance fields: a statistical filtering and multi-view fusion approach<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">8</span></div>
+<div class="meta-line">Authors: Seyed Ashkan Razaghmanesh, M. Saadatseresht, M. Omidalizarandi</div>
+<div class="meta-line">Venue: The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/7dd95e6a75da15884136c2b3c1e0ed51ed6e14f7">Abs</a> · <a href="https://isprs-archives.copernicus.org/articles/L-2-W2-2026/295/2026/isprs-archives-L-2-W2-2026-295-2026.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ Extracting dense and metrically reliable 3D point clouds from Neural Radiance Fields (NeRF) is challenging when the objective is geometric reconstruction rather than view synthesis alone. This study investigates how the number of rendering views affects 3D point-cloud extraction from a fixed, pre-trained NeRF under a fixed spatial distribution on a single synthetic scene. The NeRF is trained using 100 images of a synthetic Blender scene. Then, 2–64 extraction views—selected from a candidate set of
+ N
+ = 64 cameras distributed over a partial-hemisphere observation cone—are used to render depth maps and generate point clouds. For each selected view, an expected-depth map is rendered and back-projected into 3D. The resulting point sets are fused using an opacity-weighted voxel aggregation scheme and subsequently processed using near-duplicate removal, statistical outlier removal, local neighbourhood smoothing, and a scene-specific spatial bounding-box constraint. Quantitative evaluation is performed against a ground-truth surface using symmetric Chamfer distance and F-score with precision–recall decomposition at 1 and 2 mm, plus one-sided mean error, RMSE, and error-distribution statistics. A key observation is a systematic trade-off between precision and recall as the number of views increases: precision decreases overall (from 0.949 at 2 views to 0.880 at 64 views), while recall increases substantially (from 0.415 to 0.854). As a consequence, F-score@2mm peaks at 32 views (0.869) and remains essentially constant at 48 and 64 views (variation below 0.3%), while Chamfer distance continues to decrease from 3.632 mm at 2 views to 1.507 mm at 64 views. We therefore characterize 32 views as the F-score-optimal configuration and 48 views as a high-fidelity practical configuration that provides a slightly lower Chamfer distance at an additional 16 extraction views. A visibility-aware evaluation, excluding the 15.6% of the reference surface that is never observed from the partial-hemisphere geometry, yields an F-score@2mm of 0.937 with a recall of 0.998 and a Chamfer distance of 0.926 mm for the 48-view configuration, confirming near-complete reconstruction of the observable surface. The study provides an explicit view-count analysis for downstream NeRF point-cloud extraction and clarifies the trade-off between completeness, precision, point density, and computational cost.
+</div></details>
+</div>
+<div class="card"><div class="title">SensitiveSplat: Feed-Forward Controllable 3D Gaussian Splatting via Rendering Sensitivity and Self Distillation<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">8</span></div>
+<div class="meta-line">Authors: Badrinath Singhal, G. SrihariK, Ankit Dhiman, Venkatesh Babu Radhakrishnan</div>
+<div class="meta-line">Venue: arXiv</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/cf5c8c04894dba948e469bf8a55d2b80c1465e6d">Abs</a> · <a href="https://arxiv.org/pdf/2612.21270">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Feed-forward 3D Gaussian reconstruction has shown remarkable success by enabling rapid scene reconstruction through the direct prediction of fixed number of Gaussian primitives. Yet the resulting representations scale with the number of input views rather than the underlying scene complexity, producing redundant Gaussians in dense-view settings and unnecessarily increasing memory, storage, and rendering costs. Existing approaches mitigate this through post hoc pruning, but require costly per-scene optimization or rely on heuristic importance measures that fail to capture each Gaussian&#x27;s true contribution to rendering. We introduce SensitiveSplat, a controllable feed-forward 3D Gaussian framework that enables continuous adjustment of the primitive budget without per-scene optimization. Our key contribution is a Rendering Sensitivity Score (RSS), a rendering-aware importance measure that identifies low-contributing Gaussians for principled pruning, while a self-distillation strategy preserves geometric and visual fidelity in the compact representation. Across multiple datasets and pruning levels, SensitiveSplat achieves state-of-the-art reconstruction quality, outperforming prior methods by up to 3 dB PSNR while delivering a 2.4 times rendering speedup. Moreover, RSS serves as a general-purpose ranking signal that improves existing feed-forward backbones without retraining.</div></details>
+</div>
+<div class="card"><div class="title">VGGM-Nexus: Unified Visual Geometry-Grounded Model<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">6</span></div>
+<div class="meta-line">Authors: Chen Zhao, Edgar Sucar, Zi-Hang Lai, Eldar Insafutdinov, Yushi Lan...</div>
+<div class="meta-line">Venue: Computational Visual Media</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/421fdbd53c599fd6b1976f80361d2440b7d5d8bc">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Visual geometry-grounded transformers provide a powerful foundation for spatial perception by reconstructing 3D scenes in a feed-forward manner. However, most existing approaches target static scenes and cannot be applied to dynamic reconstruction. Recent extensions include dynamic scenes but remain computationally inefficient for point tracking or dense high-resolution reconstruction. To address these gaps, we introduce VGGM-Nexus, an efficient and unified visual geometry-grounded model. VGGM-Nexus builds upon a new query-based paradigm that predicts a patch of 3D points from a root query at a specified target time. To achieve this, we introduce a sparse-to-dense prediction head that enables efficient prediction through two mechanisms: point-to-patch expansion, which progressively upsamples sparse queries into a dense point field; and target attention, which retrieves time-specific evidence from the selected observation. Using only public datasets, VGGM-Nexus achieves leading accuracy and computational efficiency while remaining competitive with task-specific methods, as demonstrated by extensive experiments on 3D point tracking, camera pose estimation, multi-view reconstruction, and depth estimation.</div></details>
+</div>
+<div class="card"><div class="title">ROI-driven Defect Cloning in 3D Gaussian Splatting<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">5</span></div>
+<div class="meta-line">Authors: Salem Ait Messaoud, Sacha Bernet, J. Chambard, S. Kohler, S. Bazeille...</div>
+<div class="meta-line">Venue: The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/99bd979ff333306b0dcf2505d47d79bb5f180f20">Abs</a> · <a href="https://isprs-archives.copernicus.org/articles/L-2-W2-2026/1/2026/isprs-archives-L-2-W2-2026-1-2026.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Designing industrial vision inspection systems requires images showing the defects to be detected at different locations and from different viewpoints. Collecting enough real examples can be costly, particularly when defects are rare or difficult to reproduce. We investigate the use of 3D Gaussian Splatting (3DGS) to insert defects reconstructed from real acquisitions into virtual inspection scenes. The objective is to build a reusable defect library that is progressively enriched as new industrial inspection cases are studied. This library could support vision-system design and the creation of inspection datasets from a limited number of physical samples. In this paper, we address the selection and cloning of defects within reconstructed scenes. A user marks a defect region in a reference image. A gradient-based selection followed by spatial filtering extracts a compact group of Gaussian primitives, which can then be copied to another location and rendered from different viewpoints. Experiments on a flat metallic part demonstrate cloning within the same scene and transfer to an aligned reconstruction of the same part acquired without the defect. These experiments evaluate the extraction and insertion steps needed to reuse captured defects in additional inspection scenarios.</div></details>
+</div>
+<div class="card"><div class="title">Evaluation of Generative and SfM-Based 3D Reconstruction Methods for Autonomous Robotic Grasp Planning<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">5</span></div>
+<div class="meta-line">Authors: Marcelo Rodolfo, M. Aguiar, P. Gaspar</div>
+<div class="meta-line">Venue: Processes</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/656eca5fd1a205e9b4b7a7bdf2c3f818afaae0e3">Abs</a> · <a href="https://doi.org/10.3390/pr14244079">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Three-dimensional object reconstruction plays an important role in autonomous robotic grasp planning, as geometric inaccuracies may affect grasp configuration and performance. This study evaluates the applicability of generative 3D reconstruction for simulated robotic grasp planning by comparing Hunyuan3D 2.1 with a Structure from Motion (SfM) approach. Three objects (banana, strawberry, and cherry) were reconstructed under two visual coverage conditions (360° and 90°). A computational pipeline integrating metric scale recovery, global and gripper-oriented local geometric evaluation, grasp planning, and physics-based simulation was developed. For the banana under 360° coverage, Hunyuan3D achieved a mean Chamfer L1 distance of 1.051 ± 0.245 mm across ten random seeds, compared with 1.879 mm for the reference SfM reconstruction. The functional evaluation comprised 144 grasp candidates and 1152 simulation executions under different friction and force conditions. Reconstruction-based grasp performance was compared with the corresponding Ground Truth (GT) baselines. Functional performance varied according to candidate selection and physical interaction conditions. Exploratory correlations with signed functional performance variation relative to GT were observed for local directional P95 (ρ = −0.705) and projected surface Intersection over Union (ρ = 0.670). These findings suggest that global geometric accuracy alone is insufficient to assess functional suitability, supporting complementary local geometric and task-oriented evaluation within the limitations of the virtual experimental framework.</div></details>
+</div>
+<div class="card"><div class="title">OS-Omni: Optimal Selection of Geometric Features for Unsupervised Omnidirectional Stereo Matching<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">5</span></div>
+<div class="meta-line">Authors: Jae-Myeong Lee, Eun-Jin Son, Nuri Kim, Sang-Jun Lee</div>
+<div class="meta-line">Venue: Machine Vision and Applications</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/29f09a3ff9488c92edc96c747c8bea68fd722baf">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">For accurate 360-degree depth estimation, omnidirectional stereo matching (OSM) with multiple fisheye cameras is widely used in applications such as robot vision and 3D reconstruction. The wide field of view of fisheye cameras provides extensive visual coverage, but also creates regions observed by multiple cameras. In these multi-view overlapping regions, a scene point visible in one camera may be occluded or poorly observed in another due to viewpoint differences, making some camera pairs unreliable for correspondence estimation. Such unreliable views not only introduce ambiguous matching cues during feature aggregation, but also produce erroneous photometric supervision in unsupervised learning. We propose OS-Omni, an unsupervised OSM framework that addresses these two issues through optimal selection of camera views. For stereo matching, OS-Omni selects geometrically favorable views and adaptively aggregates their features to suppress unreliable correspondences. For unsupervised training, it further selects reliable target views for photometric reprojection, reducing the influence of occluded or inconsistent observations. Experiments on public omnidirectional stereo benchmarks demonstrate that OS-Omni consistently outperforms existing methods, with particularly strong improvements in multi-view overlapping and occluded regions. The code is available at [URL].</div></details>
+</div>
+<div class="card"><div class="title">EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">4</span></div>
+<div class="meta-line">Authors: Naru Suzuki, Takehiko Ohkawa, S. Ikehata, Yoichi Sato, Shuhei Kurita</div>
+<div class="meta-line">Venue: Information Fusion</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/902dab6a36b17984d11aa52f4b796268cc5061c2">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Reconstructing hand motion and contact from egocentric video is important for AR/VR and robot learning. Egocentric hand reconstruction has largely focused on head-mounted video, while human demonstrations for robotics are increasingly recorded with head and wrist cameras. Head views alone often miss fingers and contact regions due to occlusion or a limited field of view; wrist views provide complementary observations. We present EgoWrist, a framework for reconstructing world-space hand motion and estimating dense hand-object contact from synchronized head and dual-wrist RGB videos. EgoWristSynth provides motion-capture-based synthetic supervision for training, while EgoWristReal provides bare-hand recordings with multiview-fitted annotations for evaluation. Our Multi-View Hand Transformer (MVHT) adapts a pretrained single-view prior to fuse information from a variable number of head, wrist, or external views for framewise pose estimation. A contact head predicts dense contact from these features. We initialize camera trajectories with a feed-forward 3D transformer and use image observations and wrist-camera attachment constraints to refine world-space hand motion. On EgoWristReal, our full pipeline achieves the lowest hand-motion errors among the evaluated pipelines and the highest contact F1 and AP under the reported protocols. In conventional multiview settings, MVHT outperforms baselines on ARCTIC, HO3D, and OakInk.</div></details>
+</div>
+<div class="card"><div class="title">Polarigrammetry: integrating Polarimetric Imaging with Photogrammetry for Physics-Guided 3D Reconstruction<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: M. Saadatseresht, H. Arefi</div>
+<div class="meta-line">Venue: The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/452c7cf675b2e236b7c96453f997a4879c8f733f">Abs</a> · <a href="https://isprs-archives.copernicus.org/articles/L-2-W2-2026/319/2026/isprs-archives-L-2-W2-2026-319-2026.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Conventional photogrammetry relies primarily on radiometric contrast on Lambertian reflection and therefore becomes unreliable on textureless, specular, wet, and transparent surfaces. Polarimetric imaging supplies a complementary observable: the orientation and degree of linear polarization, which are governed by reflection geometry and material state. This paper presents polarigrammetry as a measurement framework for integrating polarimetric observations into photogrammetry from sensor calibration to surface reconstruction and interpretation. The framework is organized into four stations: (1) Sensor, where the polarimetric camera is calibrated as a metric instrument; (2) Orientation, where single-view polarization ambiguities are treated as multi-view geometric and stochastic estimation problems; (3) Reconstruction, where polarization enters early, mid-level, and late fusion; and (4) Surface, where the same observations support material- and state-sensitive analysis in addition to shape. Experimental evidence from the current research line shows that radiometric calibration improves mean local normal-direction dispersion by 26% and mean normal angular error by 41%; late fusion preserves approximately 0.5 mm metric depth accuracy while recovering sub-millimetre detail, with about 2.7 times more surface details below 1 mm in the reported specimen; and polarimetric-intensity gradient fusion improves edge-localization accuracy by 14.1% and increases F1 from 0.417 to 0.457. In a separate physics-guided edge-classification experiment, precision, recall, and F1 reach 88.4%, 95.5%, and approximately 0.92, respectively. The contribution is not a new polarization law, but a photogrammetric measurement discipline with its stochastic model that combines calibration, multi-view geometry, accuracy assessment, and low-cost sensing into one coherent pipeline.</div></details>
+</div>
+<div class="card"><div class="title">An Innovative Monitoring System integrating Photogrammetry and Radar Interferometry<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: M. Cecchetti, F. Viviani, Valerio Marini, F. Coppi</div>
+<div class="meta-line">Venue: The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/1b9e37ab548a08bdd32265f598dc792c8bf296a6">Abs</a> · <a href="https://isprs-archives.copernicus.org/articles/L-2-W1-2026/67/2026/isprs-archives-L-2-W1-2026-67-2026.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Ground-Based Radar Interferometry (GBRI) is widely used for displacement monitoring of natural hazards and civil infrastructures; however, the interpretation of radar data remains challenging due to the native range-azimuth representation. This paper presents an integrated monitoring system combining GBRI and stereovision to enhance data interpretation through photogrammetric 3D reconstruction. The reconstructed 3D model is used to project interferometric measurements onto an RGB image of the monitored scenario, providing a more intuitive visualization of displacement information. Depending on the observation distance, either a single-shot or a multi-shot photogrammetric workflow is adopted: the former relies on a single stereo pair for short-range acquisitions, whereas the latter extends the acquisition baseline through multiple handheld stereo acquisitions for long-range scenarios. The paper describes the system architecture, the photogrammetric and radar processing chains, the data fusion methodology, and the experimental validation carried out to assess the effectiveness of the proposed approach.</div></details>
+</div>
+<div class="card"><div class="title">Degradation-Aware HRSI-Guided DSM Super-Resolution with Bidirectional Cross-Scale Interaction and Anisotropic Diffusion<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Zhi-Hua Hu, Shi-Hao Zhao, Kao Zhang, Ming Li, Quan Wu...</div>
+<div class="meta-line">Venue: Information Fusion</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/f04a0f207254d85b3cd8bd03312132d1b9128c12">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Digital surface models (DSMs) are widely used for urban 3D reconstruction, but low-resolution DSMs (LRDSMs) often lack fine geometric details. High-resolution remote sensing imagery (HRSI) can help recover these details. However, spatially varying blur, elevation errors, and geometric information loss make HRSI-DSM fusion, cross-scale interaction, and boundary preservation difficult. To address these problems, we propose DA-GDAD, a degradation-aware HRSI-guided DSM super-resolution framework. Specifically, the Multi-Scale Geometry-Aware Degradation Estimator (MGDE) predicts scale-specific degradation maps to guide adaptive HRSI feature injection. Bidirectional Degradation-Aware Cross-Scale Interaction (BDCSI) uses adjacent-scale feature differences and degradation estimates to exchange complementary information across scales. Finally, HRSI-Calibrated Anisotropic Diffusion (HCAD) combines learned HRSI-DSM structural guidance with calibrated HRSI feature gradients to suppress local surface fluctuations while preserving elevation boundaries. Experiments on SWISS, Potsdam, and Vaihingen show RMSE reductions of 10.1%-32.0%, 5.6%-35.4%, and 10.4%-36.8%, respectively, compared with other learning-based methods. DA-GDAD also reduces building-boundary position error by 11.0% and improves elevation-profile SSIM by 10.6%. It consistently achieves the lowest RMSE under different degradation conditions.</div></details>
+</div>
+<div class="card"><div class="title">SlicerCR: Open-Source Continuum Robot Visualization and Control Architecture in 3D Slicer<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Le-Tian Ai, Chang Zhou, Yi-Fan Wang, Samuel E. Wilcox, Aravindan Kolandaivelu...</div>
+<div class="meta-line">Venue: Image and Vision Computing</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/5fdee9893ba70888a2282bb77af16980ba888781">Abs</a> · <a href="https://github.com/BM2Lab/SlicerCR">Code1</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Continuum robots have demonstrated remarkable potential in minimally invasive surgery owing to their slender structures, mechanical compliance, and high dexterity. However, there is a lack of a framework that seamlessly integrates continuum robot visualization, control, and image guidance for efficient operations. This paper presents Slicer Continuum Robot (SlicerCR), an open-source architecture built on 3D Slicer for real-time continuum robot visualization by extending conventional Unified Robot Description Format (URDF) concept. The framework also supports dedicated communication for robot control as well as integration of sensor feedback via TCP/IP, UDP, and serial protocols. The robot shape was computed and updated in the 3D Slicer scene at real-time rates of 37--92 Hz. Application directed functionality of SlicerCR was validated by three representative use cases: 1) a continuum-robot-assisted 3D reconstruction, 2) a catheter training simulator, and 3) a robotic catheter navigation framework. SlicerCR creates a unified, modular, and cross-platform visualization and control foundation for developing image-guided continuum robot applications. The seamless integration of visualization and control has strong potential to accelerate development and facilitate rapid translational research in continuum robots. The source code is available at https://github.com/BM2Lab/SlicerCR.</div></details>
+</div>
+<div class="card"><div class="title">DOES IMAGELESS NAVIGATION ADD VALUE BEYOND CT-BASED 3D PLANNING IN PRIMARY TOTAL HIP ARTHROPLASTY? A RANDOMIZED CONTROLLED TRIAL<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Chuan Kong Koh, Duncan Bakke, M. Schneider, S. Garceau, R. Feibel...</div>
+<div class="meta-line">Venue: Orthopaedic Proceedings</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/200f031c4361959f08b7716ecc4095c6da90bf13">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ 
+ CT-based three-dimensional (3D) planning and the use of navigation and robotic assistance is emerging in modern total hip arthroplasty (THA). Whether adding imageless navigation to an optimized 3D templating workflow meaningfully improves reconstruction accuracy remains uncertain.
+ 
+ 
+ 
+ In this single-centre randomized controlled trial, 106 patients undergoing primary uncemented THA for osteoarthritis were allocated to either CT-based 3D planning alone (3D-Only; n=56) or 3D planning augmented with imageless navigation (3D-Nav; n=50). All cases underwent standardized low-dose postoperative CT, enabling 3D superimposition of planned and delivered reconstructions to quantify centre-of-rotation (COR) restoration and component orientation. The primary outcome was the absolute deviation between planned and delivered COR and component orientation. Secondary outcomes were the proportion of hips within predefined accuracy thresholds and changes in patient-reported outcomes (Oxford Hip Score [OHS], EQ-5D-5L) at 12 months.
+ 
+ 
+ 
+ 3D COR restoration and component alignment were similar between groups. Mean differences in acetabular inclination (0.3°±6.8 vs –0.4°±6.4; p=0.644), acetabular anteversion (3.3°±9.6 vs 4.9°±7.7; p=0.418), femoral version (–0.5°±8.0 vs 1.3°±7.2; p=0.488), and combined anteversion (39.3°±13.0 vs 43.5°±12.8; p=0.126) did not differ between 3D-Only and 3D-Nav groups. A statistically significant difference in vertical acetabular COR (–0.94±2.43 vs –0.52±1.79 mm; p=0.015) was less than 0.5mm and unlikely to be clinically relevant. In both groups, 70–90% of hips met radiographic accuracy thresholds. Improvements in OHS (24.7 ± 10.2 vs 22.3 ± 9.0) and EQ-5D-5L (0.28 ± 0.17 vs 0.29 ±0.17) at 12 months were substantial and comparable between groups (p &gt;0.05).
+ 
+ 
+ 
+ In routine primary THA performed with CT-based 3D planning, imageless navigation did not improve 3D reconstruction accuracy or early functional outcomes. These findings indicated that 3D planning is the principal determinant of accuracy, supporting selective navigation use in primary THA.
+</div></details>
+</div>
+<div class="card"><div class="title">Photogrammetric 3D Fragment Tracking and Shape Reconstruction for Energy Dissipation Analysis in Impact Tests<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Milad Davoudkhani, H. Maas</div>
+<div class="meta-line">Venue: The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/dc6b6caa2b35697eb25bbe2ff280c36f61fb0dc5">Abs</a> · <a href="https://isprs-archives.copernicus.org/articles/L-2-W1-2026/89/2026/isprs-archives-L-2-W1-2026-89-2026.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">The characterization of material behavior under high rate loading requires the quantitative assessment of phenomena such as stress wave propagation, crack position, and fragment kinematics. These measurements provide essential information for evaluating the resistance and failure mechanisms of construction materials such as concrete in impact experiments. The analysis of energy dissipation is one of the important investigations, which requires accurate determination of the total kinetic energy of the generated fragments after impact. Neglecting the total kinetic energy of fragments results in an overestimation of the dissipated energy in experiments. Using Photogrammetric methods and advanced algorithms on the captured image sequences by high-speed camera systems enable the estimation of velocity and mass of fragments. These parameters are essential for calculating the kinetic energy and, consequently, for evaluating energy dissipation analyses. However, the high cost of high-speed imaging systems, synchronization complexity in multi camera configurations, and restricted viewing conditions often limit experimental setups to a single camera, creating a need for robust approaches to 3D tracking and shape reconstruction.In this study, we employed photogrammetric methods for 3D tracking and shape reconstruction. A single camera 3D tracking approach based on enhanced inverse spatial resection principles was used for 3D tracking and estimation of translational and rotational velocities of generated fragments in split Hopkinson bar impact experiment. Furthermore, structure from motion techniques were used for 3D shape reconstruction and mass estimation of the resulting fragments. Accurate determination of total kinetic energy of resulting fragments using proposed methods in this study, together with input energy provide the basis for energy dissipation analysis in split Hopkinson bar experiments.</div></details>
+</div>
+<div class="card"><div class="title">HyperPano: Integration of Depth Maps into Spherical Panoramas for 3D Measurements and Annotations<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: M. Calvano, Valeria Fiordimalva, Graziano Mario Valenti</div>
+<div class="meta-line">Venue: The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/1e5468d7450fd3ce099a25b0d1330fe9c3e9199b">Abs</a> · <a href="https://isprs-archives.copernicus.org/articles/L-2-W2-2026/53/2026/isprs-archives-L-2-W2-2026-53-2026.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Spherical panoramas are widely used for immersive architectural heritage documentation, but an equirectangular image alone cannot locate visible surfaces in three-dimensional space. This paper presents HyperPano, a methodology that associates panoramas with corresponding depth maps to support measurements, simple geometric construction and placement, and spatial annotation. The method separates panorama acquisition from depth generation. Panoramas are acquired using a DSLR camera with a panoramic head, a 360° camera, or an action camera mounted on a custom-built motorised head. Depth is derived from a registered point cloud, photogrammetric reconstruction from equirectangular images, or artificial intelligence. The three routes share a common image–geometry correspondence while retaining explicit information on depth provenance and metric reliability. The methodology is applied to exhibition rooms at Palazzo Barberini in Rome and implemented in the ReseArch platform. The case study demonstrates the conversion of image selections into three-dimensional coordinates for geometric and information-based operations. Synthetic-scene tests support the numerical consistency of the conversion chain, but do not establish the accuracy of AI-estimated depth in real scenes. The observed reconstruction deformations show that scale calibration alone cannot ensure metric reliability. HyperPano therefore links immersive photographic documentation with spatial operations while preserving the distinction between interface functionality and the geometric quality of the underlying data.</div></details>
+</div>
+<div class="card"><div class="title">VTL-GraphNet: A Graph-based Visual-Tactile-Language Fusion Framework with Derived High-level Semantic Priors<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Liang Li, Qing-Hao Meng, Xu-Yang Dai, Ming Zeng</div>
+<div class="meta-line">Venue: Information Fusion</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/0ffb208ec5615f039e2c894b03fa3830be3eedd3">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Visual-tactile perception is essential for intelligent robotic manipulation, providing complementary information about object appearance and physical properties. However, existing methods mainly rely on convolutional or Transformer-based architectures, which provide limited explicit modeling of patch-level relational dependencies and high-level semantic information. To address these limitations, this paper proposes a Visual-Tactile-Language Graph Network (VTL-GraphNet), a graph-based multimodal representation learning framework for object recognition. Specifically, a Patch-to-Graph (P2G) strategy transforms visual and tactile images into modality-specific dynamic graphs to capture neighborhood dependencies and relative feature variations. Furthermore, a derived semantic modality (DSM) is introduced by leveraging a large language model to generate structured semantic descriptions from paired visual-tactile observations without manual text annotations. The perceptual and semantic representations are projected into a common embedding space and integrated through a Learnable Mixture Operator (LMO) with globally learnable modality weights. Extensive experiments on three public datasets (Touch and Go, SSVTP, and VTDaily) and a self-collected dataset (CoRe-VTL) demonstrate the effectiveness of VTL-GraphNet. Ablation studies and feature visualization further illustrate the contributions of graph-based relational modeling and derived semantic enhancement. The proposed framework provides a promising approach to multimodal perception, with potential applications in robotic object understanding, dexterous manipulation, and embodied intelligence.</div></details>
+</div>
+</div>
+<details style="margin-top:16px" class="detail"><summary>History</summary>
+<div class="history-list">
+
+</div>
+</details>
+<div class="footer">Generated by article_tracker</div>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  function apply(t){
+    if(t==='dark')root.setAttribute('data-theme','dark');
+    else if(t==='light')root.removeAttribute('data-theme');
+    else{
+      if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)
+        root.setAttribute('data-theme','dark');
+      else root.removeAttribute('data-theme');
+    }
+  }
+  var t=localStorage.getItem('theme')||'light';
+  if(!['light','dark','auto'].includes(t))t='light';
+  apply(t);
+  window.__toggleTheme=function(){
+    var cur=localStorage.getItem('theme')||'light';
+    if(cur==='light')cur='dark';
+    else if(cur==='dark')cur='auto';
+    else cur='light';
+    localStorage.setItem('theme',cur);apply(cur);
+    var el=document.getElementById('theme-label');
+    if(el)el.textContent=cur.toUpperCase();
+  };
+  window.__expandAll=function(open){
+    document.querySelectorAll('details').forEach(function(d){d.open=!!open});
+  };
+})();
+</script>
+</body>
+</html>
