@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Tracker</title>
+<style>:root{--acc:#16a34a}</style>
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--text:#0f172a;--muted:#667085;--border:#e5e7eb;--acc:#2563eb}
+:root[data-theme="dark"]{--bg:#0b0f17;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--border:#1f2937;--acc:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6}
+.container{max-width:900px;margin:0 auto;padding:18px}
+.header{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:8px 0 16px;flex-wrap:wrap}
+h1{font-size:22px;margin:0}
+.badge{font-size:12px;color:#111827;background:var(--acc);padding:2px 8px;border-radius:999px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.title{font-weight:700;margin:0 0 6px 0;font-size:18px}
+.meta-line{color:var(--muted);font-size:13px;margin:2px 0}
+.links a{color:var(--acc);text-decoration:none;margin-right:12px}
+.links a:hover{text-decoration:underline}
+.detail{margin-top:10px;background:rgba(2,6,23,.03);border:1px solid var(--border);border-radius:10px;padding:8px 10px}
+summary{cursor:pointer;color:var(--acc)}
+.mono{white-space:pre-wrap;background:rgba(2,6,23,.03);border:1px solid var(--border);padding:10px;border-radius:10px}
+.tier-badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px}
+.tier-core{background:#dbeafe;color:#1d4ed8}
+.tier-proxy{background:#fef3c7;color:#92400e}
+.tier-eco{background:#d1fae5;color:#065f46}
+.tier-noise{background:#f3f4f6;color:#6b7280}
+[data-theme="dark"] .tier-core{background:#1e3a5f;color:#93c5fd}
+[data-theme="dark"] .tier-proxy{background:#422006;color:#fbbf24}
+[data-theme="dark"] .tier-eco{background:#064e3b;color:#6ee7b7}
+[data-theme="dark"] .tier-noise{background:#374151;color:#9ca3af}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--border);background:var(--card);padding:6px 10px;border-radius:10px;cursor:pointer;color:var(--text)}
+.btn:hover{border-color:var(--acc)}
+.hr{height:1px;background:var(--border);margin:14px 0}
+.history-list a{display:block;color:var(--acc);text-decoration:none;margin:4px 0}
+.history-list a:hover{text-decoration:underline}
+.footer{color:var(--muted);font-size:13px;margin:20px 0 10px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>Paper Tracker</h1>
+<div style="display:flex;gap:10px;align-items:center">
+
+<div class="controls">
+  <button class="btn" onclick="__toggleTheme()">Theme: <span id="theme-label" style="margin-left:6px">AUTO</span></button>
+  <button class="btn" onclick="__expandAll(true)">Expand All</button>
+  <button class="btn" onclick="__expandAll(false)">Collapse All</button>
+</div>
+<span class="badge">2026-12-21 06:56 · Core 13 · Proxy 4 · Eco 8</span>
+</div>
+</div>
+<div class="hr"></div>
+<div class="row">
+<div class="card"><div class="title">Root architectural plasticity and rhizosphere phosphatase hotspots facilitate phosphorus acquisition by Camellia oleifera in amendment-treated acidic red soils<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">12</span></div>
+<div class="meta-line">Authors: Hui-Min Yin, Yu-Hua Li, Xin-Yi Zhang, Shan-Shan Su, Yu-Hong Li...</div>
+<div class="meta-line">Venue: Plant and Soil</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/9d74d0444b87b74df063f2e8228aeed2131ba392">Abs</a> · <a href="https://www.researchsquare.com/article/rs-10867807/latest.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Severe soil acidification and phosphorus (P) deficiency limit plant productivity in subtropical red soil regions. These conditions restrict root development and reduce P availability for Camellia oleifera. We aimed to elucidate the poorly understood rhizosphere mechanisms governing P acquisition. In situ soil zymography was combined with root morphological analysis to investigate P acquisition strategies and spatial phosphatase patterns under the joint application of organic amendments and P fertilizers. Amendments increased soil pH from 4.09–4.25 in unamended controls to 6.46–7.09 and elevated cation exchange capacity (CEC). Root lignin was lowest under T1P3 (11.70%) versus T0P1 (27.55%). Root branching and total root length increased by up to 144% and 217%, respectively. ACP hotspots were concentrated near the rhizoplane, whereas ALP hotspots were more broadly distributed. Relative to T0P1, ACP hotspot proportion increased by up to 424.78% under T1P1. HCl-P increased under P3 versus P1, whereas citrate-P and enzyme-P varied among treatments. Exploratory partial least squares path modeling indicated positive associations of soil nutrients with root morphology (0.62) and bioavailable P (0.82); bioavailable P was associated with phosphatase hotspot proportion (0.85) and plant P status (0.30). Under T2, T2P2 produced the greatest root length and biomass, whereas T2P3 had the greatest hotspot proportion, microbial biomass phosphorus (MBP), and tissue P accumulation. These findings indicate coordinated associations among soil chemistry, root architecture, phosphatase hotspot distribution, and P pools. They provide a process-based, testable framework emphasizing how root architectural plasticity and rhizosphere phosphatase hotspots may contribute to P acquisition. Graphical abstract showing that combined soil amendments and phosphorus supply change hizosphere acid and alkaline phosphatase hotspots, soil phosphorus pools and root traits of Camellia oleifera in acidic red soil Compared with no amendment, treatment with 0.5 millimoles per liter of potassium dihydrogen phosphate and 120 grams of amendment is associated with increased plant biomass and height, a pH change from 4.5 to 7.09, decreased root lignin, increased root activity, 217 percent greater root length, and 144 percent more branching. A root-zone schematic links plant-derived acid phosphatase activity near the root and microbial-derived alkaline phosphatase activity extending into bulk soil with phosphorus pools and plant-available phosphorus.</div></details>
+</div>
+<div class="card"><div class="title">Integrated transcriptomic and physiological analyses reveal growth-promoting effects of oyster shell amendment on tobacco under acidified soil conditions<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">9</span></div>
+<div class="meta-line">Authors: Lei Tian, Yu-Song Zhou, Zhong-Qing Liu, Chang-Dai Cao, De-Quan Wang...</div>
+<div class="meta-line">Venue: Frontiers in Plant Science</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/0fc55c9aec4a3df88fac4410810f5041f70a5fbb">Abs</a> · <a href="https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1933914/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Soil acidification severely restricts tobacco growth and productivity. Oyster shell is a calcium-rich alkaline material with potential for acidified soil improvement, but its effects on tobacco growth and related molecular responses remain unclear. Here, tobacco plants were grown in acidified soil amended with different concentrations of oyster shell, and plant growth, photosynthetic performance, soil properties and transcriptomic responses were evaluated. Oyster shell amendment significantly improved tobacco growth, with the P3 treatment showing the strongest effect. Compared with CK, P3 increased shoot dry weight, root dry weight, shoot fresh weight and root fresh weight by 159.8%, 240.4%, 51.4% and 130.2%, respectively. P3 also enhanced net photosynthetic rate, transpiration rate and stomatal conductance by 68.6%, 148.7% and 166.5%, respectively. Soil pH increased from 4.32 in CK to 4.95 in P3 and 5.27 in P5, while P3 increased soil Ca and Mg contents and reduced Cl content. Correlation analysis showed that soil Ca was positively associated with photosynthetic performance, whereas biomass showed a non-linear response to pH and Ca. Transcriptome analysis revealed that P3 treatment reprogrammed pathways related to ribosome, photosynthesis and carbohydrate metabolism, phenylpropanoid and flavonoid biosynthesis, cutin/suberin/wax biosynthesis, hormone signaling and MAPK signaling. These results suggest that moderate oyster shell amendment promotes tobacco growth under acidified soil conditions by improving soil pH and Ca availability, enhancing photosynthetic capacity, and regulating growth recovery and stress adaptation pathways. P3 was identified as the optimal amendment level, whereas excessive amendment did not further improve plant growth.</div></details>
+</div>
+<div class="card"><div class="title">Effects of Open Waste Burning on Soil Acidity, Organic Carbon and Nutrient Status in Residential Communities of Rivers State, Nigeria<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">7</span></div>
+<div class="meta-line">Authors: Ezekoye Miracle O., Agba Chijioke F., Njoku Adaora O., Omuluche Collins O., Angaye Woyengidoubara T....</div>
+<div class="meta-line">Venue: Asian Journal of Biotechnology and Bioresource Technology</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/c04029a66758a4f92ccbd6b2c426f74838f1bd3f">Abs</a> · <a href="https://doi.org/10.9734/ajb2t/2026/v12i4348">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Open waste burning may alter soil chemical properties through the deposition of ash and combustion residues. This study investigated soil acidity, organic carbon, nutrient status and potentially toxic element concentrations in five residential communities in Obio-Akpor Local Government Area, Rivers State, Nigeria. Between March and June 2026, 30 composite soil samples were collected from burning-affected and corresponding control locations in Choba, Rumuokoro, Woji, Elelenwo and Rumuolumeni. Soil pH, exchangeable acidity, organic carbon, total Kjeldahl nitrogen, available phosphorus, exchangeable base cations and potentially toxic element concentrations were assessed. Organic matter was estimated from the organic carbon content. Compared with control soils, burning-affected soils exhibited a higher mean pH (7.06 versus 5.55) and 61.5% lower exchangeable acidity. Organic carbon, organic matter and total Kjeldahl nitrogen were lower by 39.9%, 39.9% and 41.1%, respectively. Conversely, available phosphorus and exchangeable potassium, calcium and magnesium were higher by 34.1%, 127.7%, 65.9% and 23.3%, respectively. Concentrations of lead (Pb), cadmium (Cd), chromium (Cr), nickel (Ni), copper (Cu) and zinc (Zn) were consistently higher in burning-affected soils across all communities. Among the affected locations, Woji recorded the highest concentrations of these elements, whereas Elelenwo recorded the lowest. The findings indicate that open waste burning is associated with changes in soil acidity, organic matter and nutrient composition, alongside elevated concentrations of potentially toxic elements. Improved municipal waste management and periodic soil quality monitoring are recommended.</div></details>
+</div>
+<div class="card"><div class="title">Use of Ground Sago Bark Ash as a Soil Amendment to Enhance Nutrient Retention in Tropical Peat Soil<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">6</span></div>
+<div class="meta-line">Authors: Latifah Omar</div>
+<div class="meta-line">Venue: Applied Sciences Research Periodicals</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/e742ff246c1baf1f7c02a5388ec46367e0341eb7">Abs</a> · <a href="https://doi.org/10.63002/asrp.406.1842">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Low nutrient retention in peat soil after fertilization remain major constraints of fertilizer efficiency in tropical peat soils. Ground sago bark ash (GSBA), a by-product of the sago flour processing industry, was used as a soil amendment due to its alkaline characteristics and high mineral content. The objective of the study was to evaluate the effects of GSBA in improving nutrient retention and selected chemical properties of tropical peat soil when combined with standard chemical fertilizers. A 90-day soil incubation experiment was conducted using factorial combinations of GSBA with reduced rates of urea, Egyptian rock phosphate (ERP), and muriate of potash (MOP). Soil pH, exchangeable acidity, cation exchange capacity (CEC), and soil nitrogen (N), phosphorus (P), and potassium (K) retention were assessed following amendment application at three destructive samplings. At 90 days after incubation, soil pH increased significantly, with the highest increase (11.68%) observed in T4 compared with T2. Treatments incorporating 60–100% GSBA with 20–40% fertilizer reduction enhanced N, P, and K retention relative to fertilizer alone. This improvement was associated with lower exchangeable acidity (0.297–0.447 cmol/kg) and increased soil CEC, reaching 15.5 cmol(+)/kg in T8. GSBA also improved exchangeable K (4014–4559 mg/kg) and P (382–444 mg/kg). Overall, T5, T6, and T8 improved soil major nutrients retention.</div></details>
+</div>
+<div class="card"><div class="title">Crecimiento y calidad morfológica de plántulas de Pinus oocarpa en respuesta al pH del suelo<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">5</span></div>
+<div class="meta-line">Authors: Grecia Gissela Fúnez Vallecillo, Allan Carlos Bendeck Gabrie, Jesús Alexi Oviedo Ramos</div>
+<div class="meta-line">Venue: TATASCÁN</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/648f981966320e6c1ac42555d18fdb20b49f5a88">Abs</a> · <a href="https://www.camjol.info/index.php/TATASCAN/article/download/24233/29602">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">The effect of soil pH on the growth and morphological quality of Pinus oocarpa Schiede seedlings was evaluated under nursery conditions in El Rodeo, Comayagua, Honduras. A completely randomized design with repeated-measures arrangement over time was used to compare two treatments: acid soil (T1, pH 4.86) and soil alkalized by liming (T2, pH 8.76), with five replications and subsampling. Root collar diameter (RCD), height, and slenderness index (SI) were analyzed using a generalized linear mixed model (GLMM; Gamma distribution and log link function), whereas destructive quality variables at six months were evaluated with generalized least squares linear models. The Soil × Time interaction was significant for RCD, height, and SI (p &lt; 0.001). At the end of the trial, seedlings in acid soil significantly outperformed (p &lt; 0.001) those in alkaline soil in RCD (3.20 vs. 1.88 mm), height (16.23 vs. 10.96 cm), root length (28.5 vs. 17.7 cm), and total dry biomass (4.08 vs. 1.96 g), achieving a Dickson Quality Index classified as high quality (0.69 vs. 0.30). These results confirm the edaphic preference of P. oocarpa for acidic soils and demonstrate that alkalization through liming severely reduces its growth and morphological quality in the nursery.</div></details>
+</div>
+<div class="card"><div class="title">Mitigation of Cadmium Phytotoxicity in Chickpea Plants (Cicer arietinum L.) using Native PGPR Consortia Isolated from the Rhizosphere of Stipatenacissima<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">5</span></div>
+<div class="meta-line">Authors: Khaoula Akrout, H. Souahi, A. Dekak, A. ben Ali</div>
+<div class="meta-line">Venue: Journal of Food Health and Bioenvironmental Science</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/379be2bc764e40192d91b333c616f93f3f1e7d66">Abs</a> · <a href="https://li01.tci-thaijo.org/index.php/sdust/article/download/270642/183061">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">This study evaluated the effectiveness of indigenous, cadmium-tolerant plant growth-promoting rhizobacteria (PGPR) isolated from the rhizosphere of Stipatenacissima in mitigating cadmium toxicity in chickpea plants (Cicer arietinum L.) under semi-arid conditions. Five cadmium-tolerant PGPR isolates (up to 100 mg/L Cd) were selected and formulated into single and dual PGPR consortia, with TCA derived from rhizosphere isolates and TCB from bulk-soil isolate. These consortia were tested in a greenhouse experiment comprising eight treatments: a control, cadmium only, consortia alone, and consortia combined with cadmium at 12 ppm. Cadmium exposure reduced leaf numbers by 52.9%, shoot length by 44.7%, and chlorophyll content by 78.6% compared to control plants. Inoculation with single PGPR consortia (TCA+Cd, TCB+Cd) restored leaf numbers to 87.5% and shoot length to 81.8% of control values, while the dual consortium (T(CA×CB)+Cd) achieved 99.4% of control leaf numbers and 94.6% of shoot length, fully restoring chlorophyll content. PGPR treatments also improved relative water content, buffered soil pH, and reduced cadmium bioavailability, with the strongest effects observed under cadmium stress. These results demonstrate that tailored PGPR consortia can nearly restore chickpea growth and physiological functions in cadmium-contaminated soils, supporting their application as a sustainable strategy for crop production, soil remediation in challenging environments, and the development of eco-friendly biofertilizers.</div></details>
+</div>
+<div class="card"><div class="title">Effect of Biochar on Soil Enzymatic Activity
+and Bacterial Diversity<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">4</span></div>
+<div class="meta-line">Authors: Kai Huang, Li-Kun Li, Jia Li, Xiao-Dong Yang, De-Ping Kong...</div>
+<div class="meta-line">Venue: Polish Journal of Environmental Studies</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/27ca3490aa2550ef6b9ebb08ac3f429e7bf3bf6e">Abs</a> · <a href="https://www.pjoes.com/pdf-237370-153269?filename=Effect-of-Biochar-on-Soil.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Exploring biochar’s regulatory role in the soil microecological environment is vital for improving
+soil quality. This study investigates the mechanisms by which biochar affects soil chemistry, enzymes,
+and microbes.
+Methods: A field experiment evaluated three biochar application rates (0, 15,000, and 45,000 kg ha⁻¹)
+to determine their effects on soil enzyme activity and bacterial community structure. Biochar
+significantly increased soil pH (15-38%), cation-exchange capacity (142-150%), and available potassium
+(30-195%), while reducing available phosphorus and alkali-hydrolyzable nitrogen. It enhanced
+the activities of urease, invertase, catalase, and acid protease, but decreased acid phosphatase.
+Additionally, biochar enriched Planctomycetes, Acidobacteria, and Verrucomicrobia, while suppressing
+Proteobacteria and Actinobacteria. Planctomycetes abundance was positively correlated with urease,
+invertase, acid protease, and catalase activities, but negatively correlated with acid phosphatase activity.
+These findings clarify how biochar modulates soil physicochemical properties, enzyme systems,
+and microbial ecology under the specific acidic forage-soil conditions examined in this study.</div></details>
+</div>
+<div class="card"><div class="title">Donor Plant Root Extracts Increase Sphingobium and Bradyrhizobium Abundance and Improve the Growth of Aconitum vilmorinianum<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">4</span></div>
+<div class="meta-line">Authors: Min Liu, Guang-Xiong Fan, An-Neng Du, Dong Zhou, Jiacai Nuo...</div>
+<div class="meta-line">Venue: Horticulturae</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/31c7c0c61bb199084cdc8f8608b332431390d2cf">Abs</a> · <a href="https://www.mdpi.com/2311-7524/12/12/1563/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">This study clarified the regulatory effects of root extracts from different donor plants on the growth and rhizosphere microbiome of Aconitum vilmorinianum. Root extracts from maize (M) and soybean (S) were used as treatments at concentrations of 0.03, 0.06, and 0.09 g/mL, along with a pure water control (CK). Pot trials were performed to measure physiological growth indicators of A. vilmorinianum, together with soil physicochemical characteristics and microbial populations in the rhizosphere and endophytic compartments. These data were integrated with untargeted metabolomics of the donor roots to compare the responses of the different treatments. The results showed that the M-0.03 and S-0.03 treatments significantly increased plant height and leaf area, with plant height increasing by 10.93% and 9.04%, respectively, and leaf area increasing by 19.75% and 18.27%, respectively. The dry weight of the tubers in the M-0.03 and S-0.03 treatments increased significantly by 135% and 57%, respectively, compared with the control (CK). The treatments also increased the relative abundances of Sphingobium and Pseudomonas in the rhizosphere and Sphingobium and Bradyrhizobium in endophytic communities compared with CK. Among these, Sphingomonas/Sphingobium showed a positive correlation with total nitrogen and organic matter, while Bradyrhizobium exhibited highly significant positive correlations with pH and several nutrient indicators. The extract significantly increased soil pH and, at appropriate concentrations, improved soil organic matter and readily available nutrients (p &lt; 0.05); the S-0.03 treatment showed the most pronounced improvement, with organic matter, alkali-hydrolyzable nitrogen, available phosphorus, and readily available potassium increasing by 24.6%, 36.9%, 35.4%, and 24.1%, respectively, compared with the control. In summary, M and S root extracts promoted the growth of A. vilmorinianum and were associated with enrichment of potentially beneficial bacteria and improved soil nutrient availability; differences in their effects corresponded mainly to donor-specific differences in root metabolite composition. This study provides a basis for using maize and soybean root extracts to regulate the rhizosphere microbiome and promote growth during the cultivation of A. vilmorinianum. We also gained insights into the chemical and microbial interactions of medicinal plant roots.</div></details>
+</div>
+<div class="card"><div class="title">Regularities of phytoaccumulation and intraplant translocation of potentially toxic elements in native and invasive tree species along an urbanization gradient<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">4</span></div>
+<div class="meta-line">Authors: V. G. Parakhenko, V. Chernysh</div>
+<div class="meta-line">Venue: Ecology and Noospherology</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/3822c4e3f6dbbb84fbf4bee960b759bf0db4554a">Abs</a> · <a href="https://en.dp.ua/index.php/en/article/download/1538/277">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">The increasing intensity of urbanization processes is accompanied by changes in soil cover, alterations in its physicochemical properties, and the accumulation of potentially toxic elements, which places an additional burden on the tree vegetation of urban ecosystems. Plants simultaneously serve as components of the urban environment, biological accumulators of chemical elements, and indicators of changes in its ecological state. The purpose of this article is to provide a theoretical generalization of the patterns of accumulation and internal redistribution of potentially toxic elements in woody plants under varying levels of urbanization pressure and to determine the potential for using these patterns in the bioindication assessment of urban ecosystems. To achieve this objective, the relationship between the concentration of potentially toxic elements in the soil and the patterns of their accumulation in plant roots, stems, and leaves was analyzed. Particular attention was paid to comparing native and invasive tree species, whose ability to survive in an anthropogenically altered environment may be linked to different strategies for the uptake, retention, and internal transport of chemical elements. The study accounts for the influence of soil acidity, organic matter content, particle size distribution, moisture content, and the chemical form of elements on their bioavailability to plants. It has been established that determining only the total content of potentially toxic elements in the soil does not provide a sufficient characterization of their actual uptake by plants. To assess accumulation processes, it is advisable to study the sequence of element movement through the “soil–roots–stem–leaves” system, which makes it possible to identify the sites of their predominant retention and the directions of internal redistribution. It has been shown that a high concentration of an element in the roots may indicate its limited movement to the aboveground parts, whereas an elevated content in the stems and leaves characterizes more active transport of the element within the plant. To quantitatively assess these processes, we propose using bioaccumulation and translocation coefficients; their combined application provides a more substantiated characterization of species-specific patterns of uptake and distribution of potentially toxic elements. It has been demonstrated that combining chemical analysis of soil with that of individual tree organs provides more comprehensive information about the functioning of urban ecosystems compared to assessing soil contamination alone. A comparative analysis of native and invasive species provides opportunities to identify differences in strategies for the accumulation and translocation of elements and can be used to assess their ecological plasticity in urban environments. A promising direction for further research is the field verification of the established patterns in areas with varying intensities of traffic, industrial, and recreational pressures, as well as determining the relationship between the concentration of potentially toxic elements, soil properties, and the morphophysiological indicators of woody plants. The findings can be used to improve approaches to bioindication, ecological monitoring, and the assessment of the resilience of tree vegetation in urban ecosystems.</div></details>
+</div>
+<div class="card"><div class="title">Calidad morfológica de Liquidambar styraciflua en respuesta al pH del suelo y fertilización con N, P o K<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Saúl Isaac Requeno Aguilar, Allan Carlos Bendeck Gabrie, Jesús Alexi Oviedo Ramos</div>
+<div class="meta-line">Venue: TATASCÁN</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/2a1cef0a73e84c8f63be556fe6bd2eff7a4e9f37">Abs</a> · <a href="https://www.camjol.info/index.php/TATASCAN/article/download/24236/29605">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">This study evaluated whether the response of nursery-grown Liquidambar styraciflua seedlings to fertilization (Intibucá, Honduras) depends on soil pH. A 2 × 4 factorial completely randomized design was used: two pH levels (natural acidic, 5.64; limed alkaline, 8.38) and N, P, K, or control. Height, root collar diameter (RCD), and slenderness index were measured on 10 dates and analyzed with mixed models; total dry biomass (TDB) and the Dickson quality index (DQI) were evaluated at the end. The pH × fertilization × time interaction was significant (p ≤ .002). In acidic soil, N and P increased height by up to 84%, RCD by 54%, and TDB 3.5- to 3.6-fold, with high quality (DQI ≥ 0.69); K had no effect. In alkaline soil, no nutrient outperformed the control. In conclusion, N and P are effective only in acidic soil.</div></details>
+</div>
+<div class="card"><div class="title">Integration of in vitro and in silico methods for safety evaluation of local respiratory effects following inhalation exposure to acetic acid<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Vivek S. Patel, N. Sadekar</div>
+<div class="meta-line">Venue: Frontiers in Toxicology</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/c13fe7d4b1ab509c61d14a7214cf296c55c06bfe">Abs</a> · <a href="https://www.frontiersin.org/journals/toxicology/articles/10.3389/ftox.2026.1818540/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ Non-animal approaches for inhalation safety assessment are gaining momentum, although standardized methods for predicting local respiratory effects remain limited. Evaluating the safety of fragrance materials poses unique challenges due to their physicochemical properties, involvement of sensory irritation in addition to other irritant-induced effects, and the complexity of the respiratory system. This study applied integrated
+ in vitro
+ and
+ in silico
+ strategies to evaluate local respiratory bioactivity of acetic acid (an acidic irritant) under human-relevant exposure conditions. Reconstructed human bronchial epithelia (RhBE) from five donors were exposed apically to acetic acid (20–240 μg/cm
+ 2
+ ) for 2, 6, and 24 h. Doses reflected predicted tracheobronchial deposition estimated
+ via
+ a modified Multiple-Path Particle Dosimetry model, incorporating human-relevant odor-based thresholds. Endpoints included ciliary function, barrier integrity, viability, and inflammatory mediators (IL-6, IL-8); responses were analyzed by ANOVA with Dunnett’s test. Baseline variability across donors was observed. At 120 μg/cm
+ 2
+ , barrier integrity decreased at 2 h, while IL-6 increased at 6 h and 24 h, and IL-8 at 24 h. Significant cytotoxicity occurred only at 240 μg/cm
+ 2
+ , which caused ciliary and barrier disruption. No adverse effects were detected at 20 or 40 μg/cm
+ 2
+ , establishing a no observed adverse effect concentration (NOAEC) of 40 μg/cm
+ 2
+ and low observed adverse effect concentration of 120 μg/cm
+ 2
+ . A comparison of the
+ in vitro
+ no observed adverse effect concentration with the estimated acetic acid deposition in the lower respiratory tract (9.8 × 10
+ −5
+  μg/cm
+ 2
+ ) associated with perfumery use resulted in a margin of safety (MOS) exceeding 100, despite the application of conservative uncertainty factors. Findings indicate a relevant safety margin under typical fragrance use conditions. While RhBE effectively represents bronchial epithelium, future work should integrate upper airway models and computational fluid dynamics for comprehensive assessment. Overall, this study supports a non-animal approach for inhalation safety evaluation of fragrance ingredients.
+</div></details>
+</div>
+<div class="card"><div class="title">Topsoil (0 - 5 cm) organic carbon stocks in mangrove ecosystem and associated physicochemical factors: Findings from Indonesia<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Samsul Hadi, C. Kusmana, L. Karlinasari, Y. Wardiatno</div>
+<div class="meta-line">Venue: Maritime Technology and Research</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/985d8f1c4e93208d6d75688e9e9b3a148cbfdbb2">Abs</a> · <a href="https://so04.tci-thaijo.org/index.php/MTR/article/download/291519/194284">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Quantifying topsoil organic carbon (SOC) dynamics is essential for understanding coastal biogeochemical cycles, yet spatial variations at active surface sediment interfaces remain challenging to characterize. This cross-sectional observational study evaluates the statistical associations between substrate physicochemical properties and surficial topsoil SOC stocks (0 - 5 cm depth) in the Jor Bay mangrove ecosystem, Lombok Timur, Indonesia. Based on 17 purposively selected sampling plots stratified across NDVI canopy density classes, physical and chemical parameters were evaluated using descriptive statistics, Kruskal-Wallis tests, Principal Component Analysis (PCA), stepwise multiple linear regression, and path analysis. Univariate comparisons showed no statistically significant differences in topsoil SOC stocks across NDVI strata (chi-squared = 3.834, p-value = 0.147), indicating a hydrodynamic decoupling between aboveground canopy cover and surface soil carbon accumulation. Multivariate regression identified clay content, electrical conductivity (EC), phosphorus (P), pH, and sand as key associates of topsoil SOC variability (Adjusted R-squared = 0.760, AIC = 121.30. While nitrogen was excluded from the final regression model due to collinearity with Clay (r = 0.68, p &lt; 0.01), path analysis revealed that clay indirectly relates to topsoil SOC retention through nitrogen availability as a mediating pathway. Key limitations of this study include the small sample size (N = 17) and the shallow sampling depth (0 - 5 cm), which constrain definitive causal inferences and full-soil profile generalizations. Overall, these findings highlight the primary role of the fine-grained soil physical-chemical matrix over canopy density in governing surficial topsoil carbon retention in intertidal mangrove environments.
+------------------------------------------------------------------------------Cite this article:
+APA Style:Hadi, S., Kusmana, C., Karlinasari, L., &amp; Wardiatno, Y. (2027). Topsoil (0 - 5 cm) organic carbon stocks in mangrove ecosystem and associated physicochemical factors: Findings from Indonesia. Maritime Technology and Research, 9(2), 291519. https://doi.org/10.33175/mtr.2027.291519
+ 
+MDPI Style:Hadi, S.; Kusmana, C.; Karlinasari, L.; Wardiatno, Y. Topsoil (0 - 5 cm) organic carbon stocks in mangrove ecosystem and associated physicochemical factors: Findings from Indonesia. Marit. Technol. Res. 2027, 9, 291519. https://doi.org/10.33175/mtr.2027.291519
+ 
+Vancouver Style:Hadi S, Kusmana C, Karlinasari L, Wardiatno Y. (2027). Topsoil (0 - 5 cm) organic carbon stocks in mangrove ecosystem and associated physicochemical factors: Findings from Indonesia. Marit. Technol. Res. 9(2):291519. https://doi.org/10.33175/mtr.2027.291519
+------------------------------------------------------------------------------
+Highlights
+
+Mangrove canopy density (NDVI) is not a significant proxy for topsoil organic carbon storage.
+Topsoil carbon retention is primarily driven by fine-grained soil physicochemical matrices.
+Path analysis reveals nitrogen has the most dominant direct positive effect on carbon stock.
+Soil pH significantly suppresses carbon accumulation both directly and indirectly.
+Semi-arid mangrove conservation must prioritize substrate integrity alongside tree protection.</div></details>
+</div>
+<div class="card"><div class="title">Fruit quality trade-offs along an established root-zone saline–alkali gradient: rhizosphere microbial community shifts in a mature ‘Junzao’ jujube orchard<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Ze Yuan, Yan Wang, Cui-Yun Wu, Xiao-Feng Zhou</div>
+<div class="meta-line">Venue: BMC Plant Biology</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/7332279bd6c3d5e14a77f83c6bd57842c6b2df9a">Abs</a> · <a href="https://doi.org/10.1186/s12870-026-10589-4">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">
+ 
+ 
+ Mixed saline–alkali stress constrains woody fruit crops, but how fruit quality trade-offs in mature orchards align with rhizosphere biological status after repeated field exposure remains unclear. A mature ‘Junzao’ orchard received 0, 60, 120, 180, 240, or 300 mmol L⁻¹ mixed saline–alkali solution (NaCl: NaHCO₃ = 3:1; three independent plots per treatment) during the 2021–2022 growing seasons, establishing a root-zone saline–alkali gradient. No additional solution was applied before full-red-stage sampling in 2023 to assess the established gradient without a recent salt pulse. Soil, fruit, enzyme, and bacterial/fungal data were integrated using random forests and treatment-adjusted associations.
+ 
+ 
+ 
+ 
+ Soil pH, electrical conductivity, and acid-extractable Na increased; their first principal component (PC1), derived from standardized values, explained 97.6% of variation. At assigned concentrations of 240–300 mmol L⁻¹, fruit weight fell from 22.30 g in the control to 17.04–17.79 g, whereas titratable acidity rose from 0.647% to 0.843–0.887%. Soluble protein, sugars, phenolics, and flavonoids responded nonmonotonically. Potential protease activity increased, whereas alkaline phosphatase and sucrase activities decreased. Block-adjusted permutational multivariate analysis of variance detected bacterial and fungal community differences (R² = 0.884 and 0.566; both
+ P
+  = 0.0001), considered alongside dispersion. Bacterial richness and Shannon diversity differed overall among treatments and showed lower values at 240–300 than at 60 mmol L⁻¹; fungal richness was nonmonotonic. Bacterial genera predicted historical treatment concentration in this study. Nested block validation selected genera using training data and yielded median R² of 0.881 (centered log-ratio) and 0.872 (log₁₀). Screening in this study identified 12 exploratory genera. All 36 treatment-adjusted genus–fruit associations had q &gt; 0.05 after false discovery rate correction.
+ 
+ 
+ 
+ 
+ 
+ Responses aligned with a composite pH–electrical conductivity–Na axis, a fruit weight–acidity trade-off, and contrasting bacterial and fungal community shifts. PC1 summarized the soil gradient; titratable acidity was its closest fruit correlate, and
+ Bauldia
+ was a candidate gradient indicator with the strongest descriptive association in this orchard.
+ Cellulomonas
+ ,
+ Geodermatophilus
+ , and
+ Luteimonas
+ are exploratory priorities for strain isolation and single-strain or synthetic-community validation.
+ 
+</div></details>
+</div>
+<div class="card"><div class="title">Brassinosteroid enhances MdBSK1-mediated MdSTOP1 phosphorylation to improve alkaline-saline tolerance in apple.<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Yu-Qing Zhu, Ruo-Tong Yao, Yan Liang, Chan-Yu Wang, Qiang Zhao...</div>
+<div class="meta-line">Venue: Plant physiology</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/8f33be628ff35260a5ca3d6f3ed98d950cef200e">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Alkaline-saline soils severely limit apple (Malus domestica) growth and yield by combining ion toxicity with high pH. The levels of the phytohormone brassinosteroid (BR) respond rapidly to alkaline-saline stress, enhancing apple stress tolerance. However, the molecular mechanisms by which the BR pathway helps plants acclimate to alkaline-saline stress remain largely unclear. In this study, the zinc-finger transcription factor SENSITIVE TO PROTON RHIZOTOXICITY 1 (MdSTOP1) was identified from transcriptome deep sequencing data as responding to both BR signaling and alkaline-saline stress. Our studies on MdSTOP1-overexpressing plants show that MdSTOP1 overexpression enhances alkaline-saline stress tolerance and suggest a link between MdSTOP1 and BR signaling. We show that MdSTOP1 activates the transcription of its downstream target gene MdAHA2, which encodes a plasma-membrane proton (H+) ATPase, to enhance plasma-membrane H+ extrusion, thereby helping to establish a proton gradient and promoting rhizosphere acidification. Under alkaline-saline stress, such a proton gradient may help restore cytosolic pH and support ion homeostasis by facilitating Na+ and HCO3- transport. Furthermore, MdSTOP1 interacts with MdBSK1, a kinase in the BR signaling pathway, which phosphorylates MdSTOP1 and enhances its stability and transcriptional activity. Together, these results support a BR-responsive MdBSK1-MdSTOP1-MdAHA2 module that links regulation of MdSTOP1 to enhanced proton extrusion and alkaline-saline tolerance. These findings provide insights into the molecular mechanisms of alkaline-saline stress tolerance in plants.</div></details>
+</div>
+<div class="card"><div class="title">The influence of Robinia pseudoacacia L. plantations on the quality and biological activity of ordinary chernozem under plateau conditions in the Northern Steppe subzone of Ukraine<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: I. M. Baranenko, L. P. Holodok, V. Lovynska, K. Holoborodko</div>
+<div class="meta-line">Venue: Ecology and Noospherology</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/0ddd3a12fd6638a9e2682f7de74bc84dd71892f3">Abs</a> · <a href="https://en.dp.ua/index.php/en/article/download/1535/274">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Among the tree species used in field-protecting shelterbelts, Robinia pseudoacacia L. holds particular significance, characterized by high drought tolerance, rapid growth, and the ability to symbiotically fix atmospheric nitrogen. However, the effects of stands of this species of different ages on the agrochemical, physicochemical, and microbiological properties of ordinary chernozem, particularly on humus status and the functional activity of soil microbiota, remain insufficiently studied. The aim of this study was to identify patterns in the effects of black locust stands of different ages on the physicochemical properties, humus status, agrochemical characteristics, and biological activity of ordinary chernozem. The research was conducted in Dnipro District, near the village of Maiorka, Ukraine. For comparative analysis, soil samples were collected directly beneath trees, within the crown projection zone, and from corresponding control plots without tree cover. Three age groups of stands were examined: young stands up to 15 years old, middle-aged stands aged 15–25 years, and stands older than 50 years. The study assessed agrochemical and physicochemical soil properties, the fractional composition of humus, organic carbon content, mineral nitrogen forms, soil reaction (pH), soil microbial biomass, and nitrification capacity. The results showed that the effects of black locust on the properties of ordinary chernozem varied significantly depending on stand age. The most pronounced changes were observed in soil humus status. With increasing stand age, humus tended to accumulate, and its content beneath the trees increased from 3.21% in young stands to 3.93% in middle-aged stands and 4.71% in stands older than 50 years. A similar pattern was observed for the mass fraction of organic carbon, insoluble residue, and fulvic acids. In stands older than 50 years, nitrate nitrogen content within the crown projection zone was 36.12 mg/kg of soil, compared with 20.37 mg/kg in the control plots. Changes were also observed in the indicators of the biological activity of ordinary chernozem. Soil microbial biomass beneath the stands exceeded control values in all age groups and reached its maximum in middle-aged stands (278.61 μg C/g of soil). At the same time, nitrification capacity within the crown projection zone was lower than in the control plots, particularly in middle-aged stands. This indicates the multidirectional nature of changes in the functional activity of soil microbiota and specific features of nitrogen compound transformation beneath tree cover. The findings contribute to a better understanding of interactions between woody vegetation and soil cover in the steppe zone and may provide a scientific basis for measures aimed at improving the effectiveness of protective afforestation, maintaining soil fertility, and restoring the biological potential of ordinary chernozem.</div></details>
+</div>
+<div class="card"><div class="title">Disentangling the Fate of Solar Energetic Particles within the Martian System from Space to the Surface during the 2022 February 15 Space Weather Event<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: B. Sánchez-Cano, Christina O. Lee, L. Khoo, Y. Nakamura, E. Palmerio...</div>
+<div class="meta-line">Venue: The Astrophysical Journal</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/ab83918403dee163a01af9099c9ec8262d3a2934">Abs</a> · <a href="https://doi.org/10.3847/1538-4357/aebbb7">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">The 2022 February 15 solar energetic particle (SEP) event was a proton-rich event that penetrated the Martian atmosphere and reached the surface, producing a significant ground-level radiation enhancement and auroral emissions. Surprisingly, despite its intensity, the event caused minimal radio signal attenuation, as observed by two active radars. Contrary to expectations based on similar events in the past, there were no strong ionospheric disturbances, although there was significant aurorae intensification. This study presents the most comprehensive analysis to date of the fate of the energetic particles that impacted Mars, integrating multialtitude atmospheric characterization, solar energy dissipation modeling, and coordinated observations from ten spacecraft, alongside a numerical ionospheric simulation. We show that the event was dominated by highly energetic particles capable of reaching the surface, while fluxes of energetic particles that are most effective at generating dense lower-ionospheric absorption layers were comparatively weak. Key findings include (i) the identification of water vapor as a plausible mechanism for influencing the altitude of energy deposition, (ii) observations consistent with possible regional shielding effects from crustal magnetic fields in the southern hemisphere, and (iii) evidence for different mechanisms producing SEP aurora and high-frequency radio absorption in Mars’ ionosphere. These results offer new insights into the coupling between Mars’ atmosphere and space environment, with direct implications for future space weather forecasting at Mars. This work underscores the vital importance of simultaneous, system-wide observations for understanding solar particle interactions with planetary environments and establishes a foundation for future studies supporting robotic and human exploration of Mars.</div></details>
+</div>
+<div class="card"><div class="title">Global evidence for divergent responses of structure and function in soil nitrogen-cycling microbiomes to rhizosphere effects.<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Xiang Xiong, Kuan-Yi Li, Jia-Wen Yu, Wen-Zhi Liu, Quan-Fa Zhang</div>
+<div class="meta-line">Venue: The New phytologist</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/5b98e1f4535cc489d675ce28791fdcae42a4fb02">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Microbially driven nitrogen (N) cycling regulates ecosystem productivity by controlling soil ammonium and nitrate availability. The rhizosphere, a soil-plant interface, harbors diverse N-cycling microorganisms. However, whether rhizosphere processes consistently regulate the structure and function of these microbiomes world-wide remains unresolved. We synthesize 10 199 observations from 227 studies to examine rhizosphere effects on N-cycling microbiomes and their drivers, complemented by a pot experiment linking rhizosphere metabolites with bacterial community structure and function. Results show stronger rhizosphere effects on microbial community composition and gene abundance but weaker effects on alpha and beta diversity, indicating decoupling between diversity and other structural attributes. The rhizosphere consistently emerges as a functional hotspot for most N-cycling processes except nitrification. Soil organic carbon, total N, and pH govern rhizosphere-driven shifts in microbial community structure, whereas gene abundance mediates structural-functional linkages. The pot experiment shows rhizosphere metabolites are associated with shifts in bacterial communities and higher predicted abundances of N-metabolism pathways and functional genes. These results reveal a global mismatch between microbiome structure and function and identify gene abundance as a mechanistic bridge linking the two. Our findings provide a framework for rhizosphere regulation of N-cycling microbiomes and inform N management under environmental change.</div></details>
+</div>
+<div class="card"><div class="title">Predicting Energy Assimilation from Ressource Quantity and Quality: A Mechanistic DEB Approach for A. caliginosa<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Lisa Gollot, J. Faburé, Raphaël Royauté, R. Beaudouin</div>
+<div class="meta-line">Venue: bioRxiv</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/7fda8e3f1e82cca7331527021b5596fc48982539">Abs</a> · <a href="https://www.biorxiv.org/content/biorxiv/early/2026/12/14/2026.12.11.773214.full.pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Earthworms are key ecosystem engineers whose growth, reproduction, and survival are strongly influenced by environmental conditions such as food availability, population density, and soil quality. Mechanistic models are therefore needed to predict their responses under realistic environmental scenarios and multiple stressors. In this study, we developed a Dynamic Energy Budget (DEB) model for Aporrectodea caliginosa integrating the effects of organic matter availability, juvenile density, and adult isolation on growth, maturation, and reproduction. The model was calibrated using both literature datasets and new laboratory experiments performed from the juvenile stage onward. Earthworms were reared at different densities while maintaining a constant food input per cosm, allowing competition for organic matter to emerge. Several model formulations were tested, including different assumptions regarding ingestion scaling, reserve contribution to fresh body mass, and post-maturation energy allocation. The best-performing formulations combined (i) a progressive transition in energy allocation to reproduction after maturation, (ii) a normalized hyperbolic functional response, and (iii) a weak contribution of reserves to fresh body mass. The results indicate that reductions in juvenile growth at higher densities can largely be explained by reduced food acquisition per individual and highlighted the limited energetic contribution of native soil organic matter relative to horse dung. Simulations of isolated adults revealed limitations of current allocation formulations and suggest that reproductive energy fluxes may be partly redirected toward somatic processes or simply dissipated in the absence of mating opportunities. By explicitly linking environmental organic matter to energy acquisition and allocation, this study improves the ecological realism of DEB modelling for earthworms and provides a mechanistic basis for future DEB-TKTD applications under multiple environmental stressors.</div></details>
+</div>
+<div class="card"><div class="title">Influence of Solid Waste Disposal on the Physicochemical Properties and Heavy Metal Composition of Adjacent Soil in Igbo-Etche<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: L. C. Oyama, P. U. Amaechi, T. Ideriah</div>
+<div class="meta-line">Venue: Delta Agriculturist</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/4abc29b37b2cc82fdba293140036e08060bb45a2">Abs</a> · <a href="https://deltaagriculturist.com/index.php/DAJ/article/download/277/267">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Several factors have caused an increase in the population of urban areas, this has given rise to high demand of consumable and other essentials and adversely has increased the amount of waste being generated daily by each household. Therefore, the determination of levels of some physical and chemical parameters as well as the concentration of heavy metals around solid waste dumpsites is of essence. Ten (10) soil samples were collected from a depth of 0-15cm at transect points from two (2) dumpsites and a control site. Physicochemical properties were analyzed. The particle size distribution showed that the soils were predominantly sandy. The results revealed mean levels of pH 6.510.66 at Umulu and 6.510.45 at Umuogodo. The Organic Carbon was 0.800.33% at Umulu and 1.260.45 at Umuogodo; Total Nitrogen (0.150.03% ) at Umulu and 0.190.06% at Umuogodo; Available Phosphorus (8.825ppm) at Umulu and 13.014.44 at Umuogodo; Potassium (0.010.01) Cmolkg-1 at Umulu and Umuogodo respectively. The CEC was higest at Umuogodo with 16.1722.31 Cmolkg-1. The Soil Metal Index (SMI) of Heavy metals ranged from 0.0-0.432 at the reference site; 0.0-0.044 at Umulu and 0.0-0.020 at Umuogodo. Lead (Pb) had the highest enrichment factor value of 3456 at the control site and the lowest value of 72.92 for Manganese (Mn) at Umulu. The chemical properties analyzed were low. Heavy metal contamination at the various sampling locations of the dumpsites were within the permissible limits recommended by FAO/WHO. Howbeit, there is the need for regular monitoring and decontamination of the dumpsite before use for agricultural activities.</div></details>
+</div>
+<div class="card"><div class="title">Response of soil quality to the conversion of aging apple orchards to farmland in semi-arid regions<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Xin-Wei Wang, Han Luo, Jiang-Bo Qiao, Yuan-Jun Zhu, M. Shao</div>
+<div class="meta-line">Venue: Plant and Soil</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/78652bbbf25ea58b7d8fba18180cd1e26a7a6bd2">Abs</a></div>
+</div>
+<div class="card"><div class="title">Predicting the bioavailability of heavy metals and antibiotics using biochar-modified diffusion gradient in thin-films technique<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Qing Zhu, Zi-Hao Li, Xue-Jiao Tang, Cui-Ping Wang</div>
+<div class="meta-line">Venue: Environmental Monitoring and Assessment</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/53f1197817a595a18602d398a933a5c9693c7594">Abs</a></div>
+</div>
+<div class="card"><div class="title">Managerial decision-making based on monitoring of complex particulate pollution of Ukrainian small rivers<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: O. Kofanova, S. І. Protsenko, O. V. Bortnichuk</div>
+<div class="meta-line">Venue: Ecology and Noospherology</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/95a75a258219bc24bf5c9f275da964e44e795213">Abs</a> · <a href="https://en.dp.ua/index.php/en/article/download/1533/272">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Evaluating the impact of industrial facilities on the ecological state of small rivers in Ukraine on the example of the Bystriivka River in Zhytomyr Oblast shows that natural water bodies in these areas are frequently transformed into industrial wastewater discharge sites. In such areas, specific geochemical anomalies of toxic contaminants (heavy metals, fine particulate matter, soot particles, etc.) form and, consequently, create zones of increased risk to human health. Therefore, the purpose of this paper is to develop and justify innovative management solutions based on monitoring comprehensive particulate matter pollution in small rivers of Ukraine and mathematical modeling of PM10 dispersion fields from motor vehicle emissions. According to scientific studies, pollution of territories and water bodies located near mining enterprises is particularly dangerous, as these areas experience complex pollution from toxic impurities, including fine particulate matter (PM). In this context, the soil cover, vegetation, and wildlife are all subjected to significant stress. PM particles have a highly developed, sorption-active surface; consequently, harmful substances adsorbed onto their surface are carried along with them into the bodies of humans and aquatic organisms. As a result of secondary contamination of territories, PM particles can spread over vast areas, causing the uncontrolled formation of secondary geochemical anomalies. The scientific novelty lies in the fact that, with the aim of implementing innovative management solutions to minimize technogenic impacts from the quarry and the operation of a heavily trafficked road network on the small Bystriivka River (Zhytomyr Oblast), based on monitoring studies, we created and visualized dispersion fields for solid particles up to 10 μm (PM10) using the plume approximation model in the MathCad software package. The level of environmental hazard to the river and adjacent areas was evaluated based on the degree to which the toxicant concentration exceeded the maximum one-time permissible concentration under worst-case meteorological conditions. Using the developed model, the feasibility of adding a multifunctional biodegradable additive, containing surfactants, stabilizers, and antioxidants in specific proportions, to the fuel for heavy-duty diesel engines, special-purpose equipment, and other machinery was substantiated. Additionally, it is proposed to implement dust suppression measures using surfactants. An important component of the study is the planned commercialization of the proposed additive in Ukraine’s industrial market. The evidence base consists of monitoring studies and forecasts based on the authors’ mathematical models of PM dispersion fields and, if necessary, other toxicants. To bring the innovation to market, a Canvas business model was developed and analyzed. The environmental component of the proposal will contribute to both a reduction in the emission of toxicants into the environment and the protection of the small Bystriivka River from secondary metamorphism and the formation of geochemical anomalies.</div></details>
+</div>
+<div class="card"><div class="title">Assessing the impact of long-term wastewater irrigation on soil quality: an integrated approach using conventional and machine learning approaches<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Gobinder Singh, Kusum Garhwal, Sumita Chandel, R. Kaur, Vicky Singh...</div>
+<div class="meta-line">Venue: Environmental Geochemistry and Health</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/a52cdb52575bc97a78944f3ef4ae00c8afcf0e1a">Abs</a></div>
+</div>
+<div class="card"><div class="title">A poluição como ameaça silenciosa à qualidade de vida nos grandes centros urbanos<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Rickson Alves Marques de Oliveira, Íris Rodrigues Malheiros, Maria Gabriela Alves da Cruz, E. Lima, J. C. Pace...</div>
+<div class="meta-line">Venue: Saúde e meio ambiente: revista interdisciplinar</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/5f19e47388086f9a777ff34c2fca15c846145b30">Abs</a> · <a href="https://www.periodicos.unc.br/index.php/sma/article/download/6421/2851">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Urban pollution is a socio-environmental problem directly affecting the population’s quality of life, especially in densely populated areas subject to heavy vehicle traffic and a reduction in green spaces. Consequently, this study aimed to assess urban environmental quality in the North Zone of Rio de Janeiro, Brazil, based on an integrated analysis of atmospheric particulate matter and potentially toxic metals in the soil. Data from the historical series of PM2.5 and PM10 from the Irajá station of the MonitoraAr-Rio Program, covering 2012-2025, were used, along with an assessment of the concentrations of Cu, Mn, Ni, Cr, Zn, Cd, and Pb in soil samples collected in the neighborhoods of Irajá, Vila Kosmos, and Cachambi. The particulate matter data were processed to obtain annual averages and compare them with the standards set forth in CONAMA Resolution No. 506/2024, while the soils were classified according to CONAMA Resolution No. 420/2009. The results indicated annual average concentrations of PM2.5 and PM10 higher than the values recommended by the World Health Organization, exceeding, in some years, the intermediate standards established by Brazilian legislation as well, in addition to the predominant classification of soils as Class 3, with exceedances of the Prevention Values for Zn, Pb, Cu, and Cd. The findings reveal signs of changes in environmental quality in the North Zone of Rio de Janeiro, supporting the discussion regarding the occurrence of socio-environmental problems in the region. Furthermore, they underscore the importance of integrated approaches to inform analyses of pollution and urban quality of life.
+Key words: particulate matter; heavy metals; environmental pollutants; quality of life.</div></details>
+</div>
+<div class="card"><div class="title">Comparative analysis of soil cover formation factors in different climatic zones<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: J. Poleva, N. Bilova</div>
+<div class="meta-line">Venue: Ecology and Noospherology</div>
+<div class="meta-line">Published: 2026-12-14</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/d88d6de4f15a91317c3a4ec6f56ef248674125f8">Abs</a> · <a href="https://en.dp.ua/index.php/en/article/download/1534/273">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">This article presents a comparative analysis of the major natural and anthropogenic factors influencing soil formation and development in two contrasting climatic regions: the steppe zone of Ukraine and the subtropical region of Florida, USA. Particular attention is devoted to the characteristics, genesis, and spatial distribution of chernozems in the Ukrainian steppe, as well as to the diversity of soil types in Florida. The study considers both anthropogenically disturbed landscapes surrounding the Indian River Lagoon and relatively undisturbed natural areas where soil development is primarily controlled by natural environmental processes. The research examines the combined influence of climate, topography, parent material, vegetation, hydrological conditions, and human activities on soil genesis, evolution, and spatial variability. Special consideration is given to the effects of temperature and precipitation regimes, seasonal moisture fluctuations, drainage conditions, and biological processes on soil properties, including organic matter accumulation, nutrient availability, soil structure, and horizon differentiation. The role of land-use practices, agricultural activities, urbanization, and other forms of human-induced disturbance in transforming natural soil properties and ecosystem functions is also discussed. The comparison highlights how contrasting climatic conditions and landscape characteristics determine specific pathways of soil formation. While Ukrainian steppe chernozems are largely associated with grassland vegetation, relatively continental climatic conditions, and substantial humus accumulation, Florida soils reflect the influence of a warm humid subtropical climate, diverse parent materials, variable drainage, and complex hydrological regimes. The Indian River Lagoon region provides an additional perspective on the interaction between coastal environmental processes and anthropogenic pressures. The study aims to identify the principal similarities and differences in soil-forming processes between the two regions, evaluate the relative importance of natural and anthropogenic factors, and assess their implications for soil quality, ecosystem stability, and landscape sustainability. The findings contribute to a broader understanding of soil-environment relationships and emphasize the importance of region-specific approaches to soil conservation, sustainable land management, and the protection of vulnerable terrestrial and coastal ecosystems.</div></details>
+</div>
+</div>
+<details style="margin-top:16px" class="detail"><summary>History</summary>
+<div class="history-list">
+
+</div>
+</details>
+<div class="footer">Generated by article_tracker</div>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  function apply(t){
+    if(t==='dark')root.setAttribute('data-theme','dark');
+    else if(t==='light')root.removeAttribute('data-theme');
+    else{
+      if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)
+        root.setAttribute('data-theme','dark');
+      else root.removeAttribute('data-theme');
+    }
+  }
+  var t=localStorage.getItem('theme')||'light';
+  if(!['light','dark','auto'].includes(t))t='light';
+  apply(t);
+  window.__toggleTheme=function(){
+    var cur=localStorage.getItem('theme')||'light';
+    if(cur==='light')cur='dark';
+    else if(cur==='dark')cur='auto';
+    else cur='light';
+    localStorage.setItem('theme',cur);apply(cur);
+    var el=document.getElementById('theme-label');
+    if(el)el.textContent=cur.toUpperCase();
+  };
+  window.__expandAll=function(open){
+    document.querySelectorAll('details').forEach(function(d){d.open=!!open});
+  };
+})();
+</script>
+</body>
+</html>
