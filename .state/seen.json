@@ -29914,5 +29914,69 @@
   "doi:10.1038/s41467-026-80496-7": {
     "source": "top_journal",
     "title": "Risk-aware optimization reconciles productivity and sustainability in China’s wheat systems"
+  },
+  "doi:10.5194/isprs-archives-l-2-w2-2026-371-2026": {
+    "source": "top_journal",
+    "title": "Image-processing-assisted 3D Reconstruction of Type 134 Bunker Fragments: a hierarchical SfM-DUSt3R Workflow with Simulation Validation"
+  },
+  "doi:10.5194/isprs-archives-l-2-w2-2026-295-2026": {
+    "source": "top_journal",
+    "title": "Optimal extraction view count for high-accuracy 3D point cloud reconstruction from neural radiance fields: a statistical filtering and multi-view fusion approach"
+  },
+  "doi:10.48550/arxiv.2612.21270": {
+    "source": "top_journal",
+    "title": "SensitiveSplat: Feed-Forward Controllable 3D Gaussian Splatting via Rendering Sensitivity and Self Distillation"
+  },
+  "arxiv:2612.22103": {
+    "source": "top_journal",
+    "title": "VGGM-Nexus: Unified Visual Geometry-Grounded Model"
+  },
+  "doi:10.5194/isprs-archives-l-2-w2-2026-1-2026": {
+    "source": "top_journal",
+    "title": "ROI-driven Defect Cloning in 3D Gaussian Splatting"
+  },
+  "doi:10.3390/pr14244079": {
+    "source": "top_journal",
+    "title": "Evaluation of Generative and SfM-Based 3D Reconstruction Methods for Autonomous Robotic Grasp Planning"
+  },
+  "arxiv:2612.21741": {
+    "source": "top_journal",
+    "title": "OS-Omni: Optimal Selection of Geometric Features for Unsupervised Omnidirectional Stereo Matching"
+  },
+  "arxiv:2612.22525": {
+    "source": "top_journal",
+    "title": "EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos"
+  },
+  "doi:10.5194/isprs-archives-l-2-w2-2026-319-2026": {
+    "source": "top_journal",
+    "title": "Polarigrammetry: integrating Polarimetric Imaging with Photogrammetry for Physics-Guided 3D Reconstruction"
+  },
+  "doi:10.5194/isprs-archives-l-2-w1-2026-67-2026": {
+    "source": "top_journal",
+    "title": "An Innovative Monitoring System integrating Photogrammetry and Radar Interferometry"
+  },
+  "arxiv:2612.21763": {
+    "source": "top_journal",
+    "title": "Degradation-Aware HRSI-Guided DSM Super-Resolution with Bidirectional Cross-Scale Interaction and Anisotropic Diffusion"
+  },
+  "arxiv:2612.23281": {
+    "source": "top_journal",
+    "title": "SlicerCR: Open-Source Continuum Robot Visualization and Control Architecture in 3D Slicer"
+  },
+  "doi:10.1302/1358-992x.2026.13.019": {
+    "source": "top_journal",
+    "title": "DOES IMAGELESS NAVIGATION ADD VALUE BEYOND CT-BASED 3D PLANNING IN PRIMARY TOTAL HIP ARTHROPLASTY? A RANDOMIZED CONTROLLED TRIAL"
+  },
+  "doi:10.5194/isprs-archives-l-2-w1-2026-89-2026": {
+    "source": "top_journal",
+    "title": "Photogrammetric 3D Fragment Tracking and Shape Reconstruction for Energy Dissipation Analysis in Impact Tests"
+  },
+  "doi:10.5194/isprs-archives-l-2-w2-2026-53-2026": {
+    "source": "top_journal",
+    "title": "HyperPano: Integration of Depth Maps into Spherical Panoramas for 3D Measurements and Annotations"
+  },
+  "arxiv:2612.21599": {
+    "source": "top_journal",
+    "title": "VTL-GraphNet: A Graph-based Visual-Tactile-Language Fusion Framework with Derived High-level Semantic Priors"
   }
 }
