@@ -30078,5 +30078,125 @@
   "doi:10.15421/032614": {
     "source": "top_journal",
     "title": "Comparative analysis of soil cover formation factors in different climatic zones"
+  },
+  "arxiv:2612.23577": {
+    "source": "top_journal",
+    "title": "PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views"
+  },
+  "doi:10.1109/tvcg.2026.3763171": {
+    "source": "top_journal",
+    "title": "PCP-GS: Efficient 3D Scene Pre-Training with Direct Point-to-Gaussian Modeling."
+  },
+  "arxiv:2612.31825v1": {
+    "source": "arxiv",
+    "title": "4DSplatTracker: Self-Supervised Image-Conditioned 4D Gaussian Splatting for Behavioral Tracking of Freely Moving Animals"
+  },
+  "arxiv:2612.32227v1": {
+    "source": "arxiv",
+    "title": "Relay3R: Rethinking Frame Participation in Feed-Forward 3D Reconstruction"
+  },
+  "arxiv:2612.31363v1": {
+    "source": "arxiv",
+    "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction"
+  },
+  "arxiv:2612.30703v1": {
+    "source": "arxiv",
+    "title": "MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM"
+  },
+  "doi:10.1109/tvcg.2026.3764108": {
+    "source": "top_journal",
+    "title": "D2M-GS: Diffusion-Driven Few-to-Multiple Gaussian Splatting."
+  },
+  "doi:10.48550/arxiv.2612.24119": {
+    "source": "top_journal",
+    "title": "Magnifier3R: A Feed-Forward 3R Framework for Ultra High-Resolution Aerial Imagery"
+  },
+  "arxiv:2612.32457v1": {
+    "source": "arxiv",
+    "title": "Enhancing 3D Visual SLAM via Roadside Infrastructure and Cloud-aggregated References"
+  },
+  "arxiv:2612.30758v1": {
+    "source": "arxiv",
+    "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention"
+  },
+  "arxiv:2612.29779v1": {
+    "source": "arxiv",
+    "title": "Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation"
+  },
+  "arxiv:2612.24299": {
+    "source": "top_journal",
+    "title": "CountRnG: Make Every Training Sample Count in Unified 3D Reconstruction"
+  },
+  "arxiv:2612.32502v1": {
+    "source": "arxiv",
+    "title": "Caladan: Multimodal 3D World Generation"
+  },
+  "arxiv:2612.32084v1": {
+    "source": "arxiv",
+    "title": "GeoTexGS: Geometry-Anchored Textured Gaussian Splatting for Cinematic Medical Visualization"
+  },
+  "arxiv:2612.32036v1": {
+    "source": "arxiv",
+    "title": "Inspect-IL: Memory-Augmented Imitation Learning for Autonomous Infrastructure Inspection"
+  },
+  "arxiv:2612.31838v1": {
+    "source": "arxiv",
+    "title": "R2-PolGS: High-Fidelity Polarimetric Splatting via Roughness-Guided Illumination and Residual-Progressive Densification"
+  },
+  "arxiv:2612.30578v1": {
+    "source": "arxiv",
+    "title": "UHR-GS: Which Gaussians to Add in 3D Gaussian Splatting from Ultra-High Resolution Aerial Images"
+  },
+  "arxiv:2612.30187v1": {
+    "source": "arxiv",
+    "title": "VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting"
+  },
+  "arxiv:2612.29510v1": {
+    "source": "arxiv",
+    "title": "InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training"
+  },
+  "arxiv:2612.28101v2": {
+    "source": "arxiv",
+    "title": "The Bend Is in the Data: Apparent Beam Elevation Offsets in Six Public LiDAR Datasets, Estimated from Gravity"
+  },
+  "arxiv:2612.31680v1": {
+    "source": "arxiv",
+    "title": "Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation"
+  },
+  "arxiv:2612.31390v1": {
+    "source": "arxiv",
+    "title": "WorldZero: Mastering Camera Control from Its Own Dreams"
+  },
+  "arxiv:2612.29948v1": {
+    "source": "arxiv",
+    "title": "HeLi-Loc: Heterogeneous LiDAR Global Localization for Autonomous Driving Systems"
+  },
+  "arxiv:2612.32499v1": {
+    "source": "arxiv",
+    "title": "Spend Bits Where the Renderer Looks: Observability-Guided Rate-Distortion Optimization for Dynamic Gaussian Splatting Compression"
+  },
+  "arxiv:2612.32394v1": {
+    "source": "arxiv",
+    "title": "Many Steps, One Pass: Latent Trajectory Simulation for Efficient LiDAR Scene Completion"
+  },
+  "arxiv:2612.32275v1": {
+    "source": "arxiv",
+    "title": "AquaStream: Feedforward Streaming 3D Reconstruction in Underwater Environments"
+  },
+  "arxiv:2612.32189v1": {
+    "source": "arxiv",
+    "title": "TriNav-UAV: Benchmarking Task-Dependent Behavior in Aerial Vision-Language Navigation"
+  },
+  "arxiv:2612.32052v1": {
+    "source": "arxiv",
+    "title": "GaugeLift: Correcting Two Cancelling Errors in Training-Free 3D Object Localization"
+  },
+  "arxiv:2612.31930v1": {
+    "source": "arxiv",
+    "title": "GaussianTryOn: 2D Gaussian Splatting for Image-Based Virtual Try-On"
+  },
+  "arxiv:2612.31747v1": {
+    "source": "arxiv",
+    "title": "Foveated Radar-Camera Fusion for Long-Range Object Detection"
   }
 }
