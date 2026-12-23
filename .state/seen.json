@@ -30286,5 +30286,125 @@
   "doi:10.60923/issn.2281-4485/26277": {
     "source": "top_journal",
     "title": "Optimizing wastewater bioremediation through constructed wetland technology: investigating hydraulic retention time efficacy for heavy metal removal and irrigation water quality enhancement in semi-arid climates of Pakistan"
+  },
+  "arxiv:2612.34292v1": {
+    "source": "arxiv",
+    "title": "HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM"
+  },
+  "arxiv:2612.36625v1": {
+    "source": "arxiv",
+    "title": "OneField: A Shared Embedding Space for NeRFs and 3D Gaussian Splatting"
+  },
+  "arxiv:2612.25705": {
+    "source": "top_journal",
+    "title": "Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors"
+  },
+  "arxiv:2612.34595v1": {
+    "source": "arxiv",
+    "title": "SampleSplat: Efficient Feed-Forward 3D Gaussian Splatting via Scene-Aware Spatial Sampling"
+  },
+  "arxiv:2612.35478v1": {
+    "source": "arxiv",
+    "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction"
+  },
+  "arxiv:2612.33895v1": {
+    "source": "arxiv",
+    "title": "GeoPrune: Task-Aware Training-Free Structured Head Pruning for Visual Geometry Transformers"
+  },
+  "arxiv:2612.33250v1": {
+    "source": "arxiv",
+    "title": "VDGS: Improving Fidelity in Fast 3D Gaussian Splatting Training via Virtual Densification"
+  },
+  "arxiv:2612.32879v1": {
+    "source": "arxiv",
+    "title": "Splat in Place: Point-Pinned Gaussians for 3D Point Cloud Segmentation"
+  },
+  "arxiv:2612.36188v1": {
+    "source": "arxiv",
+    "title": "SynUrbanSAT: Controllable Satellite Data Synthesis for Urban Semantic 3D Reconstruction"
+  },
+  "arxiv:2612.34705v1": {
+    "source": "arxiv",
+    "title": "Latent Bridge Trajectory Distillation for 3D Super-Resolution"
+  },
+  "arxiv:2612.33696v1": {
+    "source": "arxiv",
+    "title": "MPGS-SLAM: Robust Metric Gaussian Splatting SLAM from a Single Plenoptic Camera"
+  },
+  "doi:10.1016/j.cmpb.2026.109752": {
+    "source": "top_journal",
+    "title": "3D Gaussian Splatting with geometry guided densification for endoscopic reconstruction."
+  },
+  "arxiv:2612.36641v1": {
+    "source": "arxiv",
+    "title": "DriveReGen: Generating Driving Scenes as Gaussians in Reconstruction Space"
+  },
+  "arxiv:2612.36617v1": {
+    "source": "arxiv",
+    "title": "TopTree: Generating 3D Tree Models from Aerial Images"
+  },
+  "arxiv:2612.35960v1": {
+    "source": "arxiv",
+    "title": "StatefulSplats: From Pixels to Pose for 3D Gaussian Splatting Change Detection"
+  },
+  "arxiv:2612.35271v1": {
+    "source": "arxiv",
+    "title": "Synthetic-to-real machine learning enables retrieval of forest leaf area index from UAV LiDAR"
+  },
+  "arxiv:2612.35100v1": {
+    "source": "arxiv",
+    "title": "CodecSplat: Exploiting Video-Coding References for Online Dynamic Gaussian Splatting"
+  },
+  "arxiv:2612.34406v1": {
+    "source": "arxiv",
+    "title": "DCSCI: A LiDAR-derived index of canopy structural complexity based on spherical directional representation"
+  },
+  "arxiv:2612.33904v1": {
+    "source": "arxiv",
+    "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian"
+  },
+  "arxiv:2612.33552v1": {
+    "source": "arxiv",
+    "title": "ZIPP: Fast and Pixel-Precise Refinement of 3D Reconstructions"
+  },
+  "arxiv:2612.33147v1": {
+    "source": "arxiv",
+    "title": "An Open-Source Simulator of Random Noise Attacks on Velodyne VLP-16 and VLP-32C LiDARs"
+  },
+  "arxiv:2612.28101v3": {
+    "source": "arxiv",
+    "title": "The Bend Is in the Data: Apparent Beam Elevation Offsets in Six Public LiDAR Datasets, Estimated from Gravity"
+  },
+  "doi:10.48550/arxiv.2612.27041": {
+    "source": "top_journal",
+    "title": "GXSplat: High performance GPU accelerated 3DGS-based X-ray imaging"
+  },
+  "arxiv:2612.36250v1": {
+    "source": "arxiv",
+    "title": "DSCE-Net: Dual Spatial Contrast Encoding for Camera-LiDAR Off-Road Segmentation"
+  },
+  "arxiv:2612.36222v1": {
+    "source": "arxiv",
+    "title": "Intent2Query: From Natural Language Intent to Executable Spatiotemporal Queries for Multi-Agent Trajectory Retrieval"
+  },
+  "arxiv:2612.35238v1": {
+    "source": "arxiv",
+    "title": "From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery"
+  },
+  "arxiv:2612.35077v1": {
+    "source": "arxiv",
+    "title": "CPTFNet: Category-Prototype Guided Attention and Task-Feedback Correction Network for HSI-LiDAR Classification"
+  },
+  "arxiv:2612.35022v1": {
+    "source": "arxiv",
+    "title": "MindShape: Superquadric-Constrained High-Fidelity 3D Reconstruction from fMRI"
+  },
+  "arxiv:2612.34987v1": {
+    "source": "arxiv",
+    "title": "DUET: Separating Predictive Error and Observation Support in Dynamic Gaussian Splatting"
+  },
+  "arxiv:2612.34945v1": {
+    "source": "arxiv",
+    "title": "LOGIC: LiDAR-Only Geometric-Intensity Channel-based Drivable Area Estimation in Urban Environments"
   }
 }
