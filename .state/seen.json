@@ -30474,5 +30474,125 @@
   "doi:10.15421/442604": {
     "source": "top_journal",
     "title": "Transformation of the chemical composition of soils under the influence of Robinia pseudoacacia communities of different ages"
+  },
+  "doi:10.3390/drones10120937": {
+    "source": "top_journal",
+    "title": "IMU-Free Visual-LiDAR 3D Gaussian SLAM for UAV Inspection of Large Cable-Supported Bridges"
+  },
+  "arxiv:2612.37198v1": {
+    "source": "arxiv",
+    "title": "3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis"
+  },
+  "arxiv:2612.38456v1": {
+    "source": "arxiv",
+    "title": "VCSplat: Learning Geometry through View-Consistent Color Estimation for Feed-Forward 3D Gaussian Splatting"
+  },
+  "arxiv:2612.36778v1": {
+    "source": "arxiv",
+    "title": "Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map"
+  },
+  "arxiv:2612.38240v1": {
+    "source": "arxiv",
+    "title": "GRACE: Generalizable Camera-Agnostic Ray Encoding for 3D Reconstruction"
+  },
+  "arxiv:2612.37408v1": {
+    "source": "arxiv",
+    "title": "CARE3R: Contact-Aware Feed-Forward 3D Reconstruction for Surgical Endoscopy"
+  },
+  "arxiv:2612.37177v1": {
+    "source": "arxiv",
+    "title": "Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction"
+  },
+  "arxiv:2612.36944v1": {
+    "source": "arxiv",
+    "title": "VGGT-Confluence: Frame Sinks as Bridges for Consistent Long-Sequence 3D Reconstruction"
+  },
+  "doi:10.1117/12.3143457": {
+    "source": "top_journal",
+    "title": "Density-based spatial clustering and Hough transform for robust line feature matching"
+  },
+  "arxiv:2612.38455v1": {
+    "source": "arxiv",
+    "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS"
+  },
+  "arxiv:2612.38443v1": {
+    "source": "arxiv",
+    "title": "Sampling by Target-Neighborhood Sensitivity for Accelerated Implicit Neural Representations"
+  },
+  "arxiv:2612.37777v1": {
+    "source": "arxiv",
+    "title": "Painter's GS: Progressive Residual Learning for Gaussian Splatting"
+  },
+  "arxiv:2612.37525v1": {
+    "source": "arxiv",
+    "title": "Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization"
+  },
+  "arxiv:2612.37418v1": {
+    "source": "arxiv",
+    "title": "DyGS-Dataset: A High-Fidelity and Temporal-stable Dynamic 3DGS Dataset"
+  },
+  "arxiv:2612.37051v1": {
+    "source": "arxiv",
+    "title": "SplatAdam: Zero-Drift Sparse Optimization for Large-Scale Gaussian Splatting"
+  },
+  "arxiv:2612.36877v1": {
+    "source": "arxiv",
+    "title": "EARMS: Exploring Unknown Radio Fields via 3DGS-Guided Active Data Acquisition"
+  },
+  "arxiv:2612.38685v1": {
+    "source": "arxiv",
+    "title": "GoForward: Geometry- and Observation-Grounded Feed-Forward 4D Gaussian Reconstruction for Autonomous Driving"
+  },
+  "arxiv:2612.37560v1": {
+    "source": "arxiv",
+    "title": "CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication"
+  },
+  "arxiv:2612.37446v1": {
+    "source": "arxiv",
+    "title": "Multimodal Unstructured Drive (MUDrive)"
+  },
+  "arxiv:2612.29914v2": {
+    "source": "arxiv",
+    "title": "NeuroCRISPR: A Weight-Space Programming System via Generalized Schur-Complement Absorption"
+  },
+  "arxiv:2612.38588v1": {
+    "source": "arxiv",
+    "title": "RISE: Reconstructing Interactive 3D Scene from a Single Image"
+  },
+  "arxiv:2612.37691v1": {
+    "source": "arxiv",
+    "title": "Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video"
+  },
+  "arxiv:2612.36775v1": {
+    "source": "arxiv",
+    "title": "Certified Evidence Reuse for 3D Scene Memory Under SLAM Pose Revisions"
+  },
+  "arxiv:2612.36761v1": {
+    "source": "arxiv",
+    "title": "Learning a Spatial Memory Codec for Video World Models"
+  },
+  "arxiv:2612.34900v1": {
+    "source": "arxiv",
+    "title": "TerraPlan: An Agentic Terrain Adaptation Framework for Robot Navigation Across Platforms"
+  },
+  "arxiv:2612.34621v1": {
+    "source": "arxiv",
+    "title": "LEVEL: Calibrating the LiDAR Elevation Offset to Suppress Vertical Drift in LiDAR Odometry"
+  },
+  "arxiv:2612.34614v1": {
+    "source": "arxiv",
+    "title": "RewriteSLAM: Rewriting Visual Memory for a Changing World"
+  },
+  "arxiv:2612.34372v1": {
+    "source": "arxiv",
+    "title": "3DIS: Real-Time Hybrid Relighting via 3D Importance Sampling from 3DGS Scenes"
+  },
+  "arxiv:2612.34213v1": {
+    "source": "arxiv",
+    "title": "SlidingPillar: Sliding-Window Attention in the BEV Transformer of PillarDETR for Real-Time 3D Object Detection"
+  },
+  "arxiv:2612.33982v1": {
+    "source": "arxiv",
+    "title": "ReFOCUS: Object-Centric Learning and Reframing for Multi-View Object Insertion"
   }
 }
