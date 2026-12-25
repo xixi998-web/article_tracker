@@ -30658,5 +30658,125 @@
   "doi:10.3390/microorganisms14122984": {
     "source": "top_journal",
     "title": "Ecological Modules Reveal Key Bacterial Taxa Structuring Microbial Community Dynamics During Poultry Manure Composting"
+  },
+  "doi:10.3390/electronics15245962": {
+    "source": "top_journal",
+    "title": "An Integrated LiDAR-Camera Workflow for Colored 3D Reconstruction and Vineyard Corridor Navigation Support Using a Quadruped Robot"
+  },
+  "arxiv:2612.40204v1": {
+    "source": "arxiv",
+    "title": "NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements"
+  },
+  "arxiv:2612.30758": {
+    "source": "top_journal",
+    "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention"
+  },
+  "arxiv:2612.39900v1": {
+    "source": "arxiv",
+    "title": "SpecGS: Frequency-Spatial Support Coupled Gaussian Splatting for Memory-Efficient Large-Scale Scene Reconstruction"
+  },
+  "arxiv:2612.39578v1": {
+    "source": "arxiv",
+    "title": "WorldVerse: Any Views To Compose, One World To Traverse"
+  },
+  "arxiv:2612.39566v1": {
+    "source": "arxiv",
+    "title": "EViL: Tomographic Error-Volume-in-the-Loop Densification for 3DGS"
+  },
+  "arxiv:2612.39240v1": {
+    "source": "arxiv",
+    "title": "Align to Cooperate: AI-RAN Coordination for Multi-Robot Spatial Alignment"
+  },
+  "arxiv:2612.37525v2": {
+    "source": "arxiv",
+    "title": "Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization"
+  },
+  "arxiv:2612.39901v1": {
+    "source": "arxiv",
+    "title": "LiZARD: Probabilistic Implicit LiDAR Mapping with Non-Carving Distance Priors"
+  },
+  "arxiv:2612.39658v1": {
+    "source": "arxiv",
+    "title": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention"
+  },
+  "arxiv:2612.29914": {
+    "source": "top_journal",
+    "title": "NeuroCRISPR: A Weight-Space Programming System via Generalized Schur-Complement Absorption"
+  },
+  "arxiv:2612.40092v1": {
+    "source": "arxiv",
+    "title": "Blink: Efficient Egocentric Video Labeling for Robot Foundation Models"
+  },
+  "arxiv:2612.39400v1": {
+    "source": "arxiv",
+    "title": "Temporal Prediction and Perception-Guided Compression of Roadside LiDAR Features for Cooperative 3D Detection and Tracking"
+  },
+  "arxiv:2612.39231v1": {
+    "source": "arxiv",
+    "title": "MARO: Bounding Heading Drift in Single-Chip Radar Odometry with Indoor Walls"
+  },
+  "arxiv:2612.39182v1": {
+    "source": "arxiv",
+    "title": "ZeroSync: Learning Motion Matching from Paired Relative Timestamp Shifts"
+  },
+  "arxiv:2612.38340v1": {
+    "source": "arxiv",
+    "title": "SelfFence: Training-Free, Self-Calibrated Filtering for Mesh Extraction from Gaussian Splatting"
+  },
+  "arxiv:2612.38330v1": {
+    "source": "arxiv",
+    "title": "SPAR-GS: Semantic Prior-Guided Representation Allocation for Satellite Gaussian Splatting"
+  },
+  "arxiv:2612.33958v1": {
+    "source": "arxiv",
+    "title": "MultiLive: On-Policy Distillation of Video and Multi-View Priors for Multi-View Video Generation"
+  },
+  "arxiv:2612.33815v1": {
+    "source": "arxiv",
+    "title": "Progressive 4D Gaussian Splatting for Dynamic Scene Rendering"
+  },
+  "arxiv:2612.33055v1": {
+    "source": "arxiv",
+    "title": "Differential Radiation Observations Enable Decoupling of Absorption and Scattering in Water"
+  },
+  "arxiv:2612.32778v1": {
+    "source": "arxiv",
+    "title": "On-Demand Feed-Forward 4D Gaussian Splatting"
+  },
+  "arxiv:2612.32675v1": {
+    "source": "arxiv",
+    "title": "Beyond the Captured Views: Angular Coverage and Regularization in Per-Texel Spherical Harmonic Textures"
+  },
+  "arxiv:2612.32626v1": {
+    "source": "arxiv",
+    "title": "HyperSense-GS: Sensor Aware Spectral-Angular Gaussian Splatting for Hyperspectral Novel View Synthesis"
+  },
+  "arxiv:2612.32613v1": {
+    "source": "arxiv",
+    "title": "Developing Traffic Signal Digital Shadows from Roadside LiDAR and SPaT Data: Automated Network Reconstruction and Vehicle Trajectory Replay"
+  },
+  "arxiv:2612.30791v1": {
+    "source": "arxiv",
+    "title": "Rectifying Class-Agnostic Supervision for Open-Vocabulary 3D Occupancy Prediction"
+  },
+  "arxiv:2612.30342v1": {
+    "source": "arxiv",
+    "title": "Higher Order Gaussian Splatting"
+  },
+  "arxiv:2612.30011v1": {
+    "source": "arxiv",
+    "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering"
+  },
+  "doi:10.3390/s26248032": {
+    "source": "top_journal",
+    "title": "BEV-3DNet: Radar-Informed Spatial Perception and Rendering for Accurate 3D Object Detection"
+  },
+  "doi:10.3390/rs18244393": {
+    "source": "top_journal",
+    "title": "Center-Enhanced Dual-View Collaborative Fusion Network for Hyperspectral and LiDAR Data Classification"
+  },
+  "doi:10.1117/12.3139343": {
+    "source": "top_journal",
+    "title": "Defect detection of solar thermal equipment based on 3D point cloud and deep learning"
   }
 }
