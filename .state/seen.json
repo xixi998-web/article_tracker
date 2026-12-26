@@ -30854,5 +30854,81 @@
   "doi:10.3390/land15122494": {
     "source": "top_journal",
     "title": "Effects of Combining Dicyandiamide (DCD) and Modified Biochar on Greenhouse Gas Emissions from Black Soil in Northeast China"
+  },
+  "arxiv:2612.41154v1": {
+    "source": "arxiv",
+    "title": "GeoMo: Geometry Is Enough for Camera-Motion Recognition"
+  },
+  "arxiv:2612.41456v1": {
+    "source": "arxiv",
+    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction"
+  },
+  "arxiv:2612.41138v1": {
+    "source": "arxiv",
+    "title": "C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting"
+  },
+  "arxiv:2612.41073v1": {
+    "source": "arxiv",
+    "title": "AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping"
+  },
+  "arxiv:2612.32227": {
+    "source": "top_journal",
+    "title": "Relay3R: Rethinking Frame Participation in Feed-Forward 3D Reconstruction"
+  },
+  "arxiv:2612.41122v1": {
+    "source": "arxiv",
+    "title": "HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model"
+  },
+  "arxiv:2612.40339v1": {
+    "source": "arxiv",
+    "title": "Motion from Doppler: Evaluating and Correcting Vehicle Motion in Dynamic Gaussian Splatting of Driving Scenes"
+  },
+  "arxiv:2612.41358v1": {
+    "source": "arxiv",
+    "title": "Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation"
+  },
+  "arxiv:2612.40948v1": {
+    "source": "arxiv",
+    "title": "SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation"
+  },
+  "arxiv:2612.40864v1": {
+    "source": "arxiv",
+    "title": "Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery"
+  },
+  "arxiv:2612.40857v1": {
+    "source": "arxiv",
+    "title": "Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction"
+  },
+  "doi:10.48550/arxiv.2612.32084": {
+    "source": "top_journal",
+    "title": "GeoTexGS: Geometry-Anchored Textured Gaussian Splatting for Cinematic Medical Visualization"
+  },
+  "arxiv:2612.32502": {
+    "source": "top_journal",
+    "title": "Caladan: Multimodal 3D World Generation"
+  },
+  "arxiv:2612.40950v1": {
+    "source": "arxiv",
+    "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos"
+  },
+  "arxiv:2612.40650v1": {
+    "source": "arxiv",
+    "title": "PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction"
+  },
+  "arxiv:2612.41439v1": {
+    "source": "arxiv",
+    "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots"
+  },
+  "arxiv:2612.40687v1": {
+    "source": "arxiv",
+    "title": "Compact and Unified Feed-Forward 4D Gaussian Splatting"
+  },
+  "arxiv:2612.40520v1": {
+    "source": "arxiv",
+    "title": "Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions"
+  },
+  "doi:10.24061/3083-5887.j.nmsmme.2026.5.i.1": {
+    "source": "top_journal",
+    "title": "3d reconstruction method in detailing the spatial topography of the tendinous chordae of the atrioventricular valvular apparatus of the heart in newborns"
   }
 }
