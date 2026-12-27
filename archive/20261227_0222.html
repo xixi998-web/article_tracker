@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Tracker</title>
+<style>:root{--acc:#2563eb}</style>
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--text:#0f172a;--muted:#667085;--border:#e5e7eb;--acc:#2563eb}
+:root[data-theme="dark"]{--bg:#0b0f17;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--border:#1f2937;--acc:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6}
+.container{max-width:900px;margin:0 auto;padding:18px}
+.header{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:8px 0 16px;flex-wrap:wrap}
+h1{font-size:22px;margin:0}
+.badge{font-size:12px;color:#111827;background:var(--acc);padding:2px 8px;border-radius:999px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.title{font-weight:700;margin:0 0 6px 0;font-size:18px}
+.meta-line{color:var(--muted);font-size:13px;margin:2px 0}
+.links a{color:var(--acc);text-decoration:none;margin-right:12px}
+.links a:hover{text-decoration:underline}
+.detail{margin-top:10px;background:rgba(2,6,23,.03);border:1px solid var(--border);border-radius:10px;padding:8px 10px}
+summary{cursor:pointer;color:var(--acc)}
+.mono{white-space:pre-wrap;background:rgba(2,6,23,.03);border:1px solid var(--border);padding:10px;border-radius:10px}
+.tier-badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px}
+.tier-core{background:#dbeafe;color:#1d4ed8}
+.tier-proxy{background:#fef3c7;color:#92400e}
+.tier-eco{background:#d1fae5;color:#065f46}
+.tier-noise{background:#f3f4f6;color:#6b7280}
+[data-theme="dark"] .tier-core{background:#1e3a5f;color:#93c5fd}
+[data-theme="dark"] .tier-proxy{background:#422006;color:#fbbf24}
+[data-theme="dark"] .tier-eco{background:#064e3b;color:#6ee7b7}
+[data-theme="dark"] .tier-noise{background:#374151;color:#9ca3af}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--border);background:var(--card);padding:6px 10px;border-radius:10px;cursor:pointer;color:var(--text)}
+.btn:hover{border-color:var(--acc)}
+.hr{height:1px;background:var(--border);margin:14px 0}
+.history-list a{display:block;color:var(--acc);text-decoration:none;margin:4px 0}
+.history-list a:hover{text-decoration:underline}
+.footer{color:var(--muted);font-size:13px;margin:20px 0 10px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>Paper Tracker</h1>
+<div style="display:flex;gap:10px;align-items:center">
+
+<div class="controls">
+  <button class="btn" onclick="__toggleTheme()">Theme: <span id="theme-label" style="margin-left:6px">AUTO</span></button>
+  <button class="btn" onclick="__expandAll(true)">Expand All</button>
+  <button class="btn" onclick="__expandAll(false)">Collapse All</button>
+</div>
+<span class="badge">2026-12-27 02:22 · Core 1 · Proxy 0 · Eco 2</span>
+</div>
+</div>
+<div class="hr"></div>
+<div class="row">
+<div class="card"><div class="title">Clinical application of a personalised 3D-printed guide system based on indirect reduction techniques in the external fixation of tibial fractures<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Hao-Ran Zhou, Xiang-Long Zhou, Wei-Chen Chen, Fu-Lin Zhou, Tian-Yi Xia...</div>
+<div class="meta-line">Venue: Journal of Orthopaedic Surgery and Research</div>
+<div class="meta-line">Published: 2026-12-20</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/6d2c7d5c192a2b2f19bc973407ff7856fde9229c">Abs</a> · <a href="https://doi.org/10.1186/s13018-026-07424-9">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Translating preoperative three-dimensional planning into intraoperative execution remains challenging during indirect fracture reduction. We developed a personalised 3D-printed guide system (PGS) to facilitate alignment-oriented indirect reduction and external fixation of tibial fractures. This retrospective cohort study evaluated its surgical efficiency and planning-to-outcome concordance. Forty-seven patients who underwent external fixation for tibial fractures between June 2019 and October 2024 were included; 22 received PGS-assisted treatment and 25 underwent conventional external fixation. In the PGS group, CT-based 3D reconstruction, virtual reduction, and Schanz screw trajectory planning were performed preoperatively, followed by fabrication of a patient-specific guide system for guided Schanz screw insertion, multi-step reduction, and temporary stabilisation. Intraoperative efficiency and follow-up outcomes were compared between groups. Planning-to-outcome concordance was assessed using tibial length, medial proximal tibial angle (MPTA), lateral distal tibial angle (LDTA), anterior distal tibial angle (ADTA), posterior proximal tibial angle (PPTA), and a composite conformity index (CCI). Baseline characteristics were comparable between groups. Compared with the control group, the PGS group had a shorter reduction and fixation time (34.5 ± 11.4 vs. 48.6 ± 13.5 min), lower intraoperative blood loss (41.1 ± 23.4 vs. 70.2 ± 32.7 mL), and fewer fluoroscopic shots (5.9 ± 2.7 vs. 8.7 ± 3.6; all P &lt; 0.05). In the PGS group, tibial length, MPTA, LDTA, and PPTA did not differ significantly between preoperative planning and postoperative measurements, whereas ADTA differed significantly. The mean single-parameter CCIs for all five radiographic parameters were &lt; 1; the mean overall CCI was 0.41, and all patients had an individual overall CCI &lt; 1. Tibial length deviation was within the predefined 10-mm reference threshold in 18 of 22 patients (81.8%). Fracture healing time, pin tract infection, other complications, and final functional outcomes did not differ significantly between groups. By facilitating indirect, alignment-oriented reduction and guided fixation, PGS improves intraoperative efficiency and demonstrates good planning-to-outcome concordance across most radiographic parameters. This patient-specific approach provides a reproducible and minimally invasive workflow for tibial fracture management and may support future integration with AI-assisted planning, navigation, and robotic trauma surgery.</div></details>
+</div>
+<div class="card"><div class="title">Cloud-edge collaborative controllable generation with vision transformer and conditional diffusion models for apparel design<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Fan-Jia Liu</div>
+<div class="meta-line">Venue: Third International Conference on Computer Network and Cloud Computing (ICCNCC 2026)</div>
+<div class="meta-line">Published: 2026-12-20</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/e6f8d7ee43548ddd73d89ba567ba7597c693cacf">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Intelligent apparel design requires a model to simultaneously understand garment semantics, preserve category-specific structural cues, and provide controllable image synthesis with response times that suit interactive design. Existing garment generation methods usually treat visual understanding and image generation as two weakly connected stages and are typically deployed as centralized cloud services. Global image embeddings are commonly used as generation conditions, while the spatial information captured by discriminative visual models is discarded. This separation can cause semantic drift, inaccurate local structures, and unstable control strength during diffusion sampling, whereas cloudonly deployment adds wide-area latency to every design iteration and requires unreleased design drafts to be uploaded. To address these limitations, this paper proposes ViT-CDG, a cloud–edge collaborative framework for apparel-oriented garment understanding and controllable generation that integrates a lightweight Vision Transformer with a conditional diffusion model. In the understanding stage, a Vision Transformer converts garment images into patch-level visual tokens and learns both global semantic representations and class-sensitive attention distributions. A category-aware Attention Region Prototype mechanism converts last-layer CLS attention into zero-mean spatial prototypes, while attention-region pooling extracts structural information complementary to the global CLS token. Their fusion produces a continuous and interpolatable semantic condition for generation. In the generation stage, a compact conditional U-Net receives this semantic condition through feature-wise modulation. Instead of applying conventional uniform classifierfree guidance, an Attention-Guided Spatio-Temporal Guidance Field dynamically redistributes guidance strength over diffusion time and image space under a normalized equal-budget constraint, and semantic cycle consistency couples garment understanding with diffusion reconstruction. At the system level, computation-intensive learning tasks, including Vision Transformer training, conditional diffusion training, semantic-cycle optimization, and prototype construction, are performed in the cloud, whereas a quantized encoder–generator pair and the kilobyte-scale prototype bank are delivered to edge nodes close to designers. A latency-aware offloading rule decides whether each request is served at the edge or forwarded to the cloud. Edge inference is accelerated by precomputing the condition-dependent guidance field once per request, batching conditional and unconditional predictions, and few-step deterministic sampling, while the equal-budget normalization keeps the average guidance strength unchanged when the number of sampling steps is reduced. The proposed formulation connects garment recognition, spatial attention, semantic conditioning, controllable diffusion, and cloud–edge deployment, providing a unified foundation for apparel redesign, semantic interpolation, attribute-preserving synthesis, and responsive fashion design assistance.</div></details>
+</div>
+<div class="card"><div class="title">From CAD and Arduino to Friction Physics: Pedagogical Implementation of an Engineering Design Challenge in Middle School Through Teacher Reflective Diaries<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Bahadır Gülcü, Cezmi Ünal</div>
+<div class="meta-line">Venue: Journal of Advancements in Education</div>
+<div class="meta-line">Published: 2026-12-20</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/507ff334a6b022dccb7966fb695d3dc40cd1baee">Abs</a> · <a href="https://doi.org/10.71284/jae.202624117">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">While the integration of engineering design processes (EDP) into K–12 science curricula has gained widespread prominence, teachers frequently experience significant difficulties in designing, orchestrating, and assessing authentic multidisciplinary design challenges in practice. This case study evaluates the design and classroom implementation of an authentic, multi-week engineering design activity—&quot;Let’s Design the Winter Tire!&quot;—integrating 3D computer-aided design (Fusion 360), rapid prototyping/molding, and robotics (Arduino microcontroller control) into middle school science education. Designed and led by the first author in the laboratory of a Science and Art Center (BİLSEM), the intervention was conducted with 16 fifth-grade public school students supported by prerequisite training modules in coding and 3D modeling, and was observed and evaluated by three in-service science teachers over a four-week core design implementation. Qualitative data were gathered through weekly teacher reflective diaries focused on curriculum feasibility, student alignment, learning contributions, operational challenges, and systemic requirements. Inductive content analysis of the teacher diaries indicated that the participating educators perceived the activity as an effective way to enact the six-stage design-thinking-informed engineering design sequence, connect friction concepts with tangible engineering practices, and facilitate experimental variable control through digital design and programmable motor control. However, teachers highlighted critical implementation hurdles, including hardware and filament costs, time constraints imposed by 3D printing and iterative troubleshooting, and a steep learning curve requiring targeted teacher professional development and scaffolded organizational worksheets. The findings provide practical design implications for curriculum developers seeking to embed CAD and physical computing into standard science curricula without overburdening classroom teachers.</div></details>
+</div>
+</div>
+<details style="margin-top:16px" class="detail"><summary>History</summary>
+<div class="history-list">
+
+</div>
+</details>
+<div class="footer">Generated by article_tracker</div>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  function apply(t){
+    if(t==='dark')root.setAttribute('data-theme','dark');
+    else if(t==='light')root.removeAttribute('data-theme');
+    else{
+      if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)
+        root.setAttribute('data-theme','dark');
+      else root.removeAttribute('data-theme');
+    }
+  }
+  var t=localStorage.getItem('theme')||'light';
+  if(!['light','dark','auto'].includes(t))t='light';
+  apply(t);
+  window.__toggleTheme=function(){
+    var cur=localStorage.getItem('theme')||'light';
+    if(cur==='light')cur='dark';
+    else if(cur==='dark')cur='auto';
+    else cur='light';
+    localStorage.setItem('theme',cur);apply(cur);
+    var el=document.getElementById('theme-label');
+    if(el)el.textContent=cur.toUpperCase();
+  };
+  window.__expandAll=function(open){
+    document.querySelectorAll('details').forEach(function(d){d.open=!!open});
+  };
+})();
+</script>
+</body>
+</html>
