@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Tracker</title>
+<style>:root{--acc:#2563eb}</style>
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--text:#0f172a;--muted:#667085;--border:#e5e7eb;--acc:#2563eb}
+:root[data-theme="dark"]{--bg:#0b0f17;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--border:#1f2937;--acc:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6}
+.container{max-width:900px;margin:0 auto;padding:18px}
+.header{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:8px 0 16px;flex-wrap:wrap}
+h1{font-size:22px;margin:0}
+.badge{font-size:12px;color:#111827;background:var(--acc);padding:2px 8px;border-radius:999px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.title{font-weight:700;margin:0 0 6px 0;font-size:18px}
+.meta-line{color:var(--muted);font-size:13px;margin:2px 0}
+.links a{color:var(--acc);text-decoration:none;margin-right:12px}
+.links a:hover{text-decoration:underline}
+.detail{margin-top:10px;background:rgba(2,6,23,.03);border:1px solid var(--border);border-radius:10px;padding:8px 10px}
+summary{cursor:pointer;color:var(--acc)}
+.mono{white-space:pre-wrap;background:rgba(2,6,23,.03);border:1px solid var(--border);padding:10px;border-radius:10px}
+.tier-badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px}
+.tier-core{background:#dbeafe;color:#1d4ed8}
+.tier-proxy{background:#fef3c7;color:#92400e}
+.tier-eco{background:#d1fae5;color:#065f46}
+.tier-noise{background:#f3f4f6;color:#6b7280}
+[data-theme="dark"] .tier-core{background:#1e3a5f;color:#93c5fd}
+[data-theme="dark"] .tier-proxy{background:#422006;color:#fbbf24}
+[data-theme="dark"] .tier-eco{background:#064e3b;color:#6ee7b7}
+[data-theme="dark"] .tier-noise{background:#374151;color:#9ca3af}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--border);background:var(--card);padding:6px 10px;border-radius:10px;cursor:pointer;color:var(--text)}
+.btn:hover{border-color:var(--acc)}
+.hr{height:1px;background:var(--border);margin:14px 0}
+.history-list a{display:block;color:var(--acc);text-decoration:none;margin:4px 0}
+.history-list a:hover{text-decoration:underline}
+.footer{color:var(--muted);font-size:13px;margin:20px 0 10px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>Paper Tracker</h1>
+<div style="display:flex;gap:10px;align-items:center">
+
+<div class="controls">
+  <button class="btn" onclick="__toggleTheme()">Theme: <span id="theme-label" style="margin-left:6px">AUTO</span></button>
+  <button class="btn" onclick="__expandAll(true)">Expand All</button>
+  <button class="btn" onclick="__expandAll(false)">Collapse All</button>
+</div>
+<span class="badge">2026-12-28 02:45 · Core 6 · Proxy 2 · Eco 1</span>
+</div>
+</div>
+<div class="hr"></div>
+<div class="row">
+<div class="card"><div class="title">DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">7</span></div>
+<div class="meta-line">Authors: Xu-Dong Jiang, Philipp Lindenberger, Paul-Edouard Sarlin, Silvano Galliani, Christoph Vogel...</div>
+<div class="meta-line">Venue: Information Fusion</div>
+<div class="meta-line">Published: 2026-12-21</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/8f2381d38523eb78a548cc98d267abedebfe08b5">Abs</a> · <a href="https://github.com/cvg/dmap">Code1</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Deep 3D models provide remarkable global robustness, but direct regression acts as an information bottleneck that discards sub-pixel geometric constraints. Conversely, classical optimization achieves sub-pixel precision but fails to scale to dense correspondences and relies on heuristic, discrete track building. We present DMap, a framework that bridges frozen foundation representations with efficient dense optimization. First, DMap extracts dense multi-view correspondences from the latent features of a frozen multi-view backbone, amortizing per-view representation computation so that per-pair decoding reduces to lightweight coarse feature matching and local convolutional refinement. Second, we resolve the efficiency bottleneck of dense bundle adjustment by exploiting a regular view graph over regular 2D pixel grids rather than irregular point tracks. By anchoring tracks to source rays, dense warps enter the optimization directly without keypoint quantization or track merging, and millions of depth variables are marginalized in parallel within milliseconds. DMap achieves state-of-the-art accuracy across unordered (ETH3D, Texture-Poor) and sequential (TUM RGB-D, ETH3D-SLAM) benchmarks, improving relative-pose AUC@$1^\circ$ to 88.6% on ETH3D. Code will be available at https://github.com/cvg/dmap.</div></details>
+</div>
+<div class="card"><div class="title">GeoPrune: Task-Aware Training-Free Structured Head Pruning for Visual Geometry Transformers<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">7</span></div>
+<div class="meta-line">Authors: Yi-Pu Zhang, Jin-Tao Cheng, Xiao-Han Jiang, Lin Jiang, Chao-Jian Li...</div>
+<div class="meta-line">Venue: arXiv</div>
+<div class="meta-line">Published: 2026-12-21</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/cdfb6f8c3d26afd93db6b7207ee6b0ce9c88e305">Abs</a> · <a href="https://arxiv.org/pdf/2612.33895">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Feed-forward 3D reconstruction models such as the Visual Geometry Grounded Transformer (VGGT) use a single network to predict camera pose, depth, and point maps. However, their deployment has been constrained by the billion-scale parameter and quadratic complexity. Existing VGGT acceleration methods mainly reduce tokens or sparsify attention entries, while the redundancy and task-dependent roles of complete attention heads remain underexplored. We instead ask whether a frozen visual geometry transformer contains smaller, structurally executable subnetworks specialized for different geometric task sets. To investigate this question, we present GeoPrune, which instruments both frame and global attention with complete-head gates and treats the pretrained model as a frozen parent network of candidate geometric subnetworks. Using dense-model predictions as label-free task teachers, GeoPrune estimates task-aware gate Gauss-Newton matrices and applies shrinkage to preserve useful cross-head interactions while suppressing estimation noise. Given a target head retention ratio, GeoPrune directly selects a fixed-budget subnet through a normalized multi-task objective, producing subnetworks of different sizes without fine-tuning. With 50% of heads retained, GeoPrune outperforms state-of-the-art methods at the corresponding retention setting by 5.93 percentage points on camera pose estimation and improves the point map estimation results by 43.5%. Code will be available after acceptance.</div></details>
+</div>
+<div class="card"><div class="title">CodecSplat: Exploiting Video-Coding References for Online Dynamic Gaussian Splatting<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">5</span></div>
+<div class="meta-line">Authors: Hao Feng, Jing-Yu Hu, Ka-Hei Hui, Kun Zhou, Rui-Hui Li...</div>
+<div class="meta-line">Venue: Information Fusion</div>
+<div class="meta-line">Published: 2026-12-21</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/bd2780bcc8509171f2e77c9038eb14eba5e62910">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Online dynamic scene reconstruction updates a 3D Gaussian scene frame by frame from multi-view videos under a tight per-frame time budget. At each frame, it must decide which Gaussians to update, how existing Gaussians move, and how new Gaussians are initialized. We observe that video codecs already answer these questions in 2D: when compressing a frame, a codec records which blocks cannot be predicted from earlier frames, where each block moved from, and which earlier content it refers to. Since multi-view videos are usually transmitted in compressed form, this information is available at decoding time with almost no extra computation. We present CodecSplat, which turns these codec records into 3D Gaussian updates through three contributions: (1) codec-evidence-driven update allocation, which uses prediction errors and coding modes to select Gaussians in regions that earlier frames cannot explain; (2) multi-view verified motion initialization, which combines per-view codec motion vectors into reliable 3D Gaussian displacements and rejects geometrically inconsistent views; and (3) codec reference-aware densification, which follows codec references to earlier Gaussians and initializes new Gaussians from their moved positions. Experiments on N3DV and Meet Room show that CodecSplat achieves state-of-the-art rendering quality with faster per-frame updates, without relying on optical-flow networks.</div></details>
+</div>
+<div class="card"><div class="title">StatefulSplats: From Pixels to Pose for 3D Gaussian Splatting Change Detection<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">5</span></div>
+<div class="meta-line">Authors: Matthew Strong, James Brown, John Paul Francis</div>
+<div class="meta-line">Venue: Image and Vision Computing</div>
+<div class="meta-line">Published: 2026-12-21</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/96abcc834d94df7011c3e830e70b58b5098ff5ad">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">3D change detection is traditionally presented as a binary masking problem where a set of&quot;pre-change&quot;images is compared to a set of&quot;post-change&quot;images in order to visually detect 2D object-level discrepancies across a changed 3D scene. Given recent step changes in vision foundation models, agentic reasoning, and 3D Gaussian Splatting capabilities, we propose an extension of traditional change detection methods to also estimate a changed object&#x27;s 4D rigid-body pose from significantly improved 2D object masks. Our method achieves SOTA across multiple change detection datasets, while also estimating multi-object 4D pose-estimation results without depth sensors, in order to deliver object-level edits that are competitive with the post-change ground truth reconstruction. Finally, we perform a proof-of-concept robot demonstration to move objects from one pose to another. Our method presents a paradigm shift for change detection to agentic, object-aware methods, improving its accuracy while also demonstrating its potential within the broader domain of dynamic scene reconstruction and understanding.</div></details>
+</div>
+<div class="card"><div class="title">Third Dimension of Chiral Moiré Reconstruction in Twisted van der Waals Bilayers.<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Hu Bao, Zhen-Xiao Zhang, Qi-Long Feng, Kun Ye, Tian-Yu Xue...</div>
+<div class="meta-line">Venue: ACS nano</div>
+<div class="meta-line">Published: 2026-12-21</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/3d1a2102925a3d5296f05f6d2c4465d849bc4a2a">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Twisted van der Waals bilayers are commonly viewed through their two-dimensional moiré patterns, but the atomic reconstruction that defines their moiré potentials is inherently three-dimensional and chiral. This structural dimension, involving layer-resolved corrugation, interlayer-spacing modulation, and twist handedness, has remained difficult to access directly at the atomic scale. Here, we introduce a varifocal electron ptychography approach based on four-dimensional scanning transmission electron microscopy and apply it to twisted bilayer WS2 as a representative transition-metal dichalcogenide moiré system. With an in-plane resolution of ∼35 pm, the method enables atomic-fidelity 3D reconstruction of the bilayer lattice and quantitative mapping of interlayer corrugations with amplitudes up to ∼60 pm. Across twist angles from 5.51° to 17.97°, we observe an increase in average interlayer spacing and a systematic decrease in corrugation amplitude. We also directly determine the helical chirality of the bilayer and show that it is encoded in opposite layer-resolved displacement and rotational-strain textures. Together with structural relaxation calculations, our results demonstrate that out-of-plane corrugation and in-plane reconstruction cooperate to stabilize the moiré lattice. These findings show that three-dimensional chiral reconstruction plays an important role in shaping moiré potentials in twisted van der Waals materials and provide an experimental approach for investigating the relationship between atomic reconstruction and emergent physical properties.</div></details>
+</div>
+<div class="card"><div class="title">From a Single Panoramic Radiograph to an Interactive Holographic Dental Arch: A Statistical-Shape-Model Pipeline for 3D Reconstruction and Volumetric Display<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Č. Livada, Josip Čes</div>
+<div class="meta-line">Venue: Electronics</div>
+<div class="meta-line">Published: 2026-12-21</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/77d5bf93b335c31fa2954cccb6b1771abbf997d3">Abs</a> · <a href="https://www.mdpi.com/2079-9292/15/24/6015/pdf">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">(1) Background: The panoramic radiograph is the most widely acquired dental image but is inherently two-dimensional, whereas cone-beam computed tomography provides depth at a considerably higher dose. Recovering three-dimensional geometry from a single panoramic projection is a severely ill-posed single-view reconstruction problem in which a shape prior is the route we adopt, making the construction of that prior the central data-processing task. (2) Methods: We present an end-to-end pipeline. It segments and labels individual teeth using a U-Net with connected-component analysis. It builds statistical shape models of the mandible and maxilla from 12 public cone-beam CT subjects through decimation, coherent point drift registration and principal component analysis. It then fits those models to tooth-derived landmarks by regularised least squares and renders the result on a rotating-blade volumetric display under markerless gesture control. (3) Results: Segmentation achieved a Dice coefficient of 0.905 ± 0.006 under nested five-fold cross-validation, and a complete, duplicate-free 28-tooth label set was produced for 67.2% of 116 radiographs; this counts completeness of the label set, not per-tooth anatomical correctness. On 28 of 30 radiographs annotated by a dental examiner, the remaining two having no detectable dentition, 91.2% of emitted labels named a tooth that was present and 4.2% of present teeth were rendered as gaps, the failures falling almost entirely on the second molars; a second, non-author reader of half the sample agreed with the first at κ=0.901. Leave-one-out reconstruction, with the model rebuilt per fold, yielded mean symmetric surface errors of 6.64 and 5.31 mm over the 11 subjects not used as the registration template, outperforming the population mean shape in 11 of 11 and 10 of 11 subjects (p≤0.004). We obtained these figures by fitting to ground-truth three-dimensional tooth landmarks from cone-beam CT rather than to landmarks taken from radiographs, and the two image sources are disjoint cohorts. They describe the shape model. They do not establish end-to-end accuracy from a radiograph. They are also exploratory rather than independent estimates, since the fitting regularisation was selected on the same folds. (4) Conclusions: The reconstruction supports illustration but not measurement. Over the range of cohort sizes available to us reconstruction error changed little, while per-subject registration error tracked per-subject reconstruction error closely; our experiments do not separate these two factors, and we make no claim about which limits accuracy. A registration tuned on surface distance alone can improve that metric by an order of magnitude while destroying the correspondence it exists to establish.</div></details>
+</div>
+<div class="card"><div class="title">RealArt: Bridging Generation and Reconstruction for Articulated 3D Objects<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Yu-Xin Yao, Ruining Li, Hirokatsu Kataoka, J. Lasenby, Shangzhe Wu</div>
+<div class="meta-line">Venue: arXiv</div>
+<div class="meta-line">Published: 2026-12-21</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/f44680ed0714f024c3f37333d47a74b7ab252fd5">Abs</a> · <a href="https://arxiv.org/pdf/2612.34728">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Reconstructing real-world articulated 3D objects is essential for robotics simulation, virtual reality, and embodied agents. Recent works generate articulated objects from single or multiple images with either 3D generative models or coding agents. However, faithful reconstruction requires recovering the observed object with its correct 3D extent together with its functional parts, and neither approach achieves both. To bridge this gap between generation and reconstruction, we introduce RealArt, a model that takes an image, a partial point cloud from the same view, and a target kinematic condition (part names, connectivity, and optional point prompts). It applies a generative 3D prior to the observed point cloud, completing the unobserved parts while respecting the 3D observation, and generates an articulated 3D mesh that matches both the observed 3D extent and the specified kinematic parts. The kinematic condition also lets users control which internal parts are generated. On the simulation-ready objects of Lightwheel, RealArt outperforms all compared methods in matching the observed 3D extent, while missing the fewest internal parts.</div></details>
+</div>
+<div class="card"><div class="title">SuperStream: Incremental Superquadric Decomposition from Egocentric Videos<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Giacomo Cirò, Elisabetta Fedele, M. Pollefeys, Z. Bauer, Chiara Plizzari</div>
+<div class="meta-line">Venue: arXiv</div>
+<div class="meta-line">Published: 2026-12-21</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/8445128976595a46efd3f0dd40b2399f887800db">Abs</a> · <a href="https://arxiv.org/pdf/2612.34795">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Reconstructing a scene from egocentric video requires building a coherent 3D representation from a stream of partial views. As the camera moves, newly revealed geometry must be integrated while information about regions that leave the field of view is retained. Superquadric primitives offer a compact representation of objects, but existing decomposition methods have been developed on synthetic data and to reconstruct input point clouds in a single forward pass, without accumulating information across frames. We introduce SuperStream, the first method for incremental superquadric reconstruction from real egocentric RGB-D video. SuperStream learns to aggregate partial views into a compact latent superquadric state, recovering object geometry without storing or revisiting past inputs, keeping memory constant over the sequence. Experiments show that SuperStream preserves geometry and, relative to a full-cloud oracle, keeps improving as coverage increases, while baselines plateau or deteriorate. It achieves higher IoU with both ground-truth and estimated cameras and masks.</div></details>
+</div>
+<div class="card"><div class="title">STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: I. del Pino, A. Garrell, A. Sanfeliu</div>
+<div class="meta-line">Venue: Information Fusion</div>
+<div class="meta-line">Published: 2026-12-21</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/e9597340cf8f58e5513c754b9e295bb3cd9f0d8d">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Open-vocabulary 3D scene graphs enable rich semantic querying, yet while they excel in simulation, they remain fragile in physical deployments. Dense geometric-semantic fusion tightly couples open-set features with metric geometry, leaving representations vulnerable to real-world localization noise, depth artifacts, and segmentation errors. These unmodeled perturbations trigger cascading metric failures, such as depth smearing and entity duplications, compromising map reliability under non-ideal conditions. To address these limitations, we present Semantic Topological Object Retrieval and Mapping (STORM), a novel viewpoint-centric paradigm that shifts focus from noise-sensitive 3D object reconstructions to a decoupled, topological memory anchored to observation poses. STORM organizes spatial knowledge into a hierarchical scene graph, enabling fine-grained disambiguation of similar objects through surrounding context and spatial relationships. Given an open-vocabulary query, an embedding-driven Retrieval-Augmented Generation (RAG) engine with adaptive query expansion resolves spatial intent into a navigation waypoint. Upon arrival, an in-situ VLM re-detection loop locks onto the target instance to establish a reliable staging pose for downstream controllers. Across real-world evaluations (spanning six VLM backbones) and the ScanNet benchmark, STORM substantially outperforms dense geometric-semantic baselines in mapping fidelity and Object Density Ratio (ODR) while constructing spatial graphs an order of magnitude faster. Furthermore, under severe viewpoint perturbations, camera orientation offsets, and terminal positioning tolerances, our framework maintains remarkably robust visual re-detection, demonstrating high operational resilience for embodied AI and mobile robotics.</div></details>
+</div>
+</div>
+<details style="margin-top:16px" class="detail"><summary>History</summary>
+<div class="history-list">
+
+</div>
+</details>
+<div class="footer">Generated by article_tracker</div>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  function apply(t){
+    if(t==='dark')root.setAttribute('data-theme','dark');
+    else if(t==='light')root.removeAttribute('data-theme');
+    else{
+      if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)
+        root.setAttribute('data-theme','dark');
+      else root.removeAttribute('data-theme');
+    }
+  }
+  var t=localStorage.getItem('theme')||'light';
+  if(!['light','dark','auto'].includes(t))t='light';
+  apply(t);
+  window.__toggleTheme=function(){
+    var cur=localStorage.getItem('theme')||'light';
+    if(cur==='light')cur='dark';
+    else if(cur==='dark')cur='auto';
+    else cur='light';
+    localStorage.setItem('theme',cur);apply(cur);
+    var el=document.getElementById('theme-label');
+    if(el)el.textContent=cur.toUpperCase();
+  };
+  window.__expandAll=function(open){
+    document.querySelectorAll('details').forEach(function(d){d.open=!!open});
+  };
+})();
+</script>
+</body>
+</html>
