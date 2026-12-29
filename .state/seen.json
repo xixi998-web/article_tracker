@@ -31258,5 +31258,53 @@
   "arxiv:2612.42000v1": {
     "source": "arxiv",
     "title": "ProxyAnything: Scalable Video-to-Proxy Synthesis for Code World Models"
+  },
+  "doi:10.9734/asrj/2026/v10i4255": {
+    "source": "top_journal",
+    "title": "Spatial Variation in Rainwater Acidity and Soil Acid-Buffering Capacity across Industrial, Residential and Reference Sites in the Niger Delta, Nigeria"
+  },
+  "doi:10.1080/10549811.2026.2770886": {
+    "source": "top_journal",
+    "title": "Biochar and Fertilization Effects on Soil Chemical and Physical Properties, Nutrient Uptake, and Eucalyptus Biomass Production"
+  },
+  "doi:10.1016/j.jenvman.2026.131699": {
+    "source": "top_journal",
+    "title": "Differential responses of soil acid and alkaline phosphatase activities to nitrogen addition across terrestrial ecosystems."
+  },
+  "doi:10.1080/03650340.2026.2783516": {
+    "source": "top_journal",
+    "title": "Effect of maize straw biochar application in combination with chemical fertilisers on the soil microenvironment and tea leaf quality in tea plantations"
+  },
+  "doi:10.1038/s41598-026-85461-4": {
+    "source": "top_journal",
+    "title": "Human feces biogas slurry alleviated continuous cropping stress in amaranth by enhancing soil structural stability and antioxidant defense capacity"
+  },
+  "doi:10.55679/semantik.v12i2.295": {
+    "source": "top_journal",
+    "title": "Rancang Bangun Sistem Smart Farming Tanaman Tomat Menggunakan Sensor Multimodal dan Fuzzy Logic"
+  },
+  "doi:10.3390/ijms0004689600": {
+    "source": "top_journal",
+    "title": "Effects of a Microbial Consortium Combined with Potassium Fulvate on Rice Growth and Rhizosphere Microecology"
+  },
+  "doi:10.3390/w0004715982": {
+    "source": "top_journal",
+    "title": "Sulfate Sources and Hydrogeochemical Contrasts Between Cave Dripwater and Reservoir Water in a Karst Region, Southwest China"
+  },
+  "doi:10.14445/23488360/ijme-v13i12p105": {
+    "source": "top_journal",
+    "title": "Performance, Emission and Combustion Analysis of Jackfruit Peel Oil with Different Nanoparticles"
+  },
+  "doi:10.3390/microorganisms0004746444": {
+    "source": "top_journal",
+    "title": "Variation in Arbuscular Mycorrhizal Fungal Communities in the Root Endosphere and Rhizosphere Soil of Tung Tree (Vernicia fordii) Plantations Along a Stand-Age Gradient"
+  },
+  "doi:10.25258/ijddt.16.84s.65": {
+    "source": "top_journal",
+    "title": "ANALYSIS OF HEAVY METALS AND PHYSIOCHEMICAL PROPERTIES OF GOMTI RIVER WATER IN LUCKNOW"
+  },
+  "doi:10.1039/d6ra09341h": {
+    "source": "top_journal",
+    "title": "Chemical activation of bentonite to produce a nanoscale sorbent for removal of Fe(ii), Ni(ii), and Cu(ii): characterization, sorption kinetics, isotherms, and thermodynamics"
   }
 }
