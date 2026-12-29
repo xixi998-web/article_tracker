@@ -31138,5 +31138,125 @@
   "doi:10.29298/rmcf.v18i99.1717": {
     "source": "top_journal",
     "title": "Influencia topográfica sobre las propiedades químicas del suelo en bosques templados del noroeste de México"
+  },
+  "arxiv:2612.42499v1": {
+    "source": "arxiv",
+    "title": "USCILab3D: A Large-scale, Long-term, Semantically Annotated Outdoor Dataset"
+  },
+  "arxiv:2612.42213v1": {
+    "source": "arxiv",
+    "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views"
+  },
+  "arxiv:2612.42018v1": {
+    "source": "arxiv",
+    "title": "Impact of Viewpoint Optimality and Localization Accuracy on UAV-based 3D Gaussian Splatting"
+  },
+  "arxiv:2612.41852v1": {
+    "source": "arxiv",
+    "title": "DIVE-Mapping: Metric-Divergence-Guided Large-Scale Multi-Session LiDAR Mapping"
+  },
+  "arxiv:2612.41737v1": {
+    "source": "arxiv",
+    "title": "WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids"
+  },
+  "arxiv:2612.36778": {
+    "source": "top_journal",
+    "title": "Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map"
+  },
+  "arxiv:2612.42952v1": {
+    "source": "arxiv",
+    "title": "OrthoSpin-GS: Non-Coaxial Event-RGB 3D Reconstruction and Conditional Color Recovery under Fast Rotation"
+  },
+  "arxiv:2612.42257v1": {
+    "source": "arxiv",
+    "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video"
+  },
+  "arxiv:2612.36944": {
+    "source": "top_journal",
+    "title": "VGGT-Confluence: Frame Sinks as Bridges for Consistent Long-Sequence 3D Reconstruction"
+  },
+  "arxiv:2612.37408": {
+    "source": "top_journal",
+    "title": "CARE3R: Contact-Aware Feed-Forward 3D Reconstruction for Surgical Endoscopy"
+  },
+  "arxiv:2612.41763v1": {
+    "source": "arxiv",
+    "title": "Gate3R: Confidence-Gated Prior Selection for Feed-Forward 3D Reconstruction"
+  },
+  "arxiv:2612.41628v1": {
+    "source": "arxiv",
+    "title": "Khronos-2: Lifelong Spatio-Temporal Metric-Semantic SLAM with Bounded Memory"
+  },
+  "arxiv:2612.42683v1": {
+    "source": "arxiv",
+    "title": "LNEM: Lunar Neural Elevation Model"
+  },
+  "arxiv:2612.42674v1": {
+    "source": "arxiv",
+    "title": "TraNeRF: Fast Transmittance-Based Rendering of Neural Radiance Fields"
+  },
+  "arxiv:2612.42481v1": {
+    "source": "arxiv",
+    "title": "Automated virtual forest reconstruction from terrestrial lidar for radiative transfer simulation and synthetic data generation"
+  },
+  "arxiv:2612.42302v1": {
+    "source": "arxiv",
+    "title": "AeroGround: Language Grounding in Large-Scale Aerial Gaussian Scenes"
+  },
+  "arxiv:2612.42191v1": {
+    "source": "arxiv",
+    "title": "AGE: Agentic Gaussian Editing in 3D Scenarios"
+  },
+  "arxiv:2612.41929v1": {
+    "source": "arxiv",
+    "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting"
+  },
+  "arxiv:2612.40857v2": {
+    "source": "arxiv",
+    "title": "Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction"
+  },
+  "arxiv:2612.37051v2": {
+    "source": "arxiv",
+    "title": "SplatAdam: Zero-Drift Sparse Optimization for Large-Scale Gaussian Splatting"
+  },
+  "doi:10.3390/robotics0004689821": {
+    "source": "top_journal",
+    "title": "APEX: Asymptotic Primitive Expansion for Real-Time Visual Odometry and Relocalization on the Edge"
+  },
+  "arxiv:2612.41717v1": {
+    "source": "arxiv",
+    "title": "Reliability-Aware Temporal Multimodal Fusion of LiDAR and 4D Radar for Adverse-Weather 3D Object Detection"
+  },
+  "arxiv:2612.41679v1": {
+    "source": "arxiv",
+    "title": "PACE: Proxy-Assisted Continuous Exploration for UAV Active Scene Reconstruction"
+  },
+  "arxiv:2612.41600v1": {
+    "source": "arxiv",
+    "title": "LyapEvolve: Recursive LLM Self-Improvement via Feedback Prompting for Lyapunov-Based Control Synthesis"
+  },
+  "arxiv:2612.42854v1": {
+    "source": "arxiv",
+    "title": "Interpretable Behavior Planning for Long-Tail Urban Driving"
+  },
+  "arxiv:2612.42756v1": {
+    "source": "arxiv",
+    "title": "STAGEs: Static-Temporal Adaptive Gaussian Estimation"
+  },
+  "arxiv:2612.42598v1": {
+    "source": "arxiv",
+    "title": "Hybrid Mesh and Gaussian Representations for Efficient Rendering of Radiance Fields"
+  },
+  "arxiv:2612.42345v1": {
+    "source": "arxiv",
+    "title": "RPDrive: Rich Multi-Teacher Distillation for Plain Driving VLMs"
+  },
+  "arxiv:2612.42100v1": {
+    "source": "arxiv",
+    "title": "DuoLoc: Fusing Multi-Planar Bird's-Eye and Range Views for Real-Time LiDAR Localization"
+  },
+  "arxiv:2612.42000v1": {
+    "source": "arxiv",
+    "title": "ProxyAnything: Scalable Video-to-Proxy Synthesis for Code World Models"
   }
 }
