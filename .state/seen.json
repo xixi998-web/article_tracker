@@ -31306,5 +31306,125 @@
   "doi:10.1039/d6ra09341h": {
     "source": "top_journal",
     "title": "Chemical activation of bentonite to produce a nanoscale sorbent for removal of Fe(ii), Ni(ii), and Cu(ii): characterization, sorption kinetics, isotherms, and thermodynamics"
+  },
+  "arxiv:2612.45186v1": {
+    "source": "arxiv",
+    "title": "Subsecond Structure from Motion: From Photos to Trained Gaussians in About One Second"
+  },
+  "arxiv:2612.43588v1": {
+    "source": "arxiv",
+    "title": "PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams"
+  },
+  "arxiv:2612.46247v1": {
+    "source": "arxiv",
+    "title": "PASAR-3D: Skeleton-Guided Part-Level Reconstruction of Road Furniture from a Single Image"
+  },
+  "arxiv:2612.46116v1": {
+    "source": "arxiv",
+    "title": "Separating Look-Alike Places and Aligning Revisits in Feed-Forward 3D Reconstruction"
+  },
+  "arxiv:2612.45777v1": {
+    "source": "arxiv",
+    "title": "SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing"
+  },
+  "arxiv:2612.45159v1": {
+    "source": "arxiv",
+    "title": "SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds"
+  },
+  "arxiv:2612.46195v1": {
+    "source": "arxiv",
+    "title": "Event-based Optical Flow Using Spatio-temporal Registration"
+  },
+  "arxiv:2612.45651v1": {
+    "source": "arxiv",
+    "title": "How Much Context Do 3D Object Detectors Need? An Oracle-Based Sensitivity Analysis"
+  },
+  "arxiv:2612.44466v1": {
+    "source": "arxiv",
+    "title": "Structure over Appearance: Label-Efficient Pretraining for Neural Radiance Fields"
+  },
+  "arxiv:2612.43200v1": {
+    "source": "arxiv",
+    "title": "COS-GS: Cross-View Open-Vocabulary Semantic Gaussian Splatting for UAV Scene Understanding"
+  },
+  "arxiv:2612.38455": {
+    "source": "top_journal",
+    "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS"
+  },
+  "arxiv:2612.46086v1": {
+    "source": "arxiv",
+    "title": "OSM-VSLAM: A General OpenStreetMap-Aided Framework for On-Road Stereo Visual SLAM"
+  },
+  "arxiv:2612.45884v1": {
+    "source": "arxiv",
+    "title": "3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery"
+  },
+  "arxiv:2612.40864v2": {
+    "source": "arxiv",
+    "title": "Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery"
+  },
+  "arxiv:2612.46169v1": {
+    "source": "arxiv",
+    "title": "The Camera That Never Moved: How Wrong Focal Lengths Create False Motion in Feed-Forward 3D Models"
+  },
+  "arxiv:2612.44652v1": {
+    "source": "arxiv",
+    "title": "GeoAct: Queryable Geometric Representations for Autonomous Driving"
+  },
+  "arxiv:2612.40950v2": {
+    "source": "arxiv",
+    "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos"
+  },
+  "doi:10.5194/eo-1-261-2026": {
+    "source": "top_journal",
+    "title": "Modular Hardware and Software System for Multi-Sensor Environment Perception (MOSEP)"
+  },
+  "arxiv:2612.45964v1": {
+    "source": "arxiv",
+    "title": "Vernier3D: Beyond Human-Centric 3D Segmentation Toward Agent-Centric 3D Metrology"
+  },
+  "arxiv:2612.45341v1": {
+    "source": "arxiv",
+    "title": "VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos"
+  },
+  "arxiv:2612.44729v1": {
+    "source": "arxiv",
+    "title": "SemChartGS: Semantic Chart-Conditioned Reconstruction of Textured Mesh Assets from Gaussian Splatting"
+  },
+  "arxiv:2612.44702v1": {
+    "source": "arxiv",
+    "title": "GOOD-LO: Geometry-Guided On-Demand Doppler Fusion for Robust FMCW LiDAR Odometry"
+  },
+  "arxiv:2612.44508v1": {
+    "source": "arxiv",
+    "title": "Gravity-Anchored Tilt Correction: A Plug-in Layer that Suppresses Height Drift in LiDAR-Inertial Odometry"
+  },
+  "arxiv:2612.44502v1": {
+    "source": "arxiv",
+    "title": "TAC-4DGS: Trajectory-Aware Compression for Rate-Distortion Optimized 4D Gaussian Splatting"
+  },
+  "arxiv:2612.44390v1": {
+    "source": "arxiv",
+    "title": "CRISP-SLAM: Calibration-Free Rotation-Consistent Feed-Forward-Guided Monocular SLAM for Kilometer-Scale Driving"
+  },
+  "arxiv:2612.44148v1": {
+    "source": "arxiv",
+    "title": "EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid"
+  },
+  "arxiv:2612.44019v1": {
+    "source": "arxiv",
+    "title": "Layer-Based Gaussian Splatting with 3D Error Guidance for Sparse-View CT Reconstruction"
+  },
+  "arxiv:2612.43654v1": {
+    "source": "arxiv",
+    "title": "GOLD: Gravity-Free, Orientation-Invariant LiDAR Place Recognition with Utonia-Distilled Features"
+  },
+  "arxiv:2612.43317v1": {
+    "source": "arxiv",
+    "title": "Scene-SSM: A World-Anchored State Space Memory for Streaming LiDAR Semantic Segmentation"
+  },
+  "arxiv:2612.41651v1": {
+    "source": "arxiv",
+    "title": "GaussTrace: Persistent 3D Trajectories for Dynamic Gaussian Reconstruction from Monocular Video"
   }
 }
