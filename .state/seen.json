@@ -31498,5 +31498,125 @@
   "doi:10.1080/03650340.2026.2775697": {
     "source": "top_journal",
     "title": "Soil revitalization and yield benefits from the simulation-based combined effects of reduced tillage and cereal–legume strip intercropping"
+  },
+  "arxiv:2612.48154v1": {
+    "source": "arxiv",
+    "title": "Roadside-Aided Drift Correction for Streaming Visual Reconstruction"
+  },
+  "arxiv:2612.47553v1": {
+    "source": "arxiv",
+    "title": "What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry"
+  },
+  "arxiv:2612.41073": {
+    "source": "top_journal",
+    "title": "AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping"
+  },
+  "arxiv:2612.47798v1": {
+    "source": "arxiv",
+    "title": "RVWNet: Range-View Wavelet Networks for LiDAR Semantic Segmentation"
+  },
+  "arxiv:2612.41122": {
+    "source": "top_journal",
+    "title": "HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model"
+  },
+  "arxiv:2612.48124v1": {
+    "source": "arxiv",
+    "title": "PHOIR: Point-Based Hand-Object Interaction Reconstruction in World Space from Egocentric Videos"
+  },
+  "arxiv:2612.47945v1": {
+    "source": "arxiv",
+    "title": "Multi-Light Relightable Gaussian Splatting with Phong Reflectance from in-the-wild images"
+  },
+  "arxiv:2612.47901v1": {
+    "source": "arxiv",
+    "title": "When RGB goes blind: Robust Depth Estimation via Event-LiDAR Fusion"
+  },
+  "arxiv:2612.47900v1": {
+    "source": "arxiv",
+    "title": "HighVisc-GS: Physics-Aware Simulation of Highly Viscous Materials with 3D Gaussian Splatting"
+  },
+  "arxiv:2612.47790v1": {
+    "source": "arxiv",
+    "title": "AppiaDet: A Deployable Drivable Area Detection Network with Interpretable Geometric Feature Transformation and Infusion"
+  },
+  "arxiv:2612.47729v1": {
+    "source": "arxiv",
+    "title": "Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting"
+  },
+  "arxiv:2612.46834v1": {
+    "source": "arxiv",
+    "title": "Select, Don't Estimate: Cross-Modal Evidence for Correcting Misaligned LiDAR-Camera Fusion"
+  },
+  "arxiv:2612.40857": {
+    "source": "top_journal",
+    "title": "Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction"
+  },
+  "arxiv:2612.46987v1": {
+    "source": "arxiv",
+    "title": "Resilient 3D Object Detection under Beam Sparsity: Structured Scan-Line Supervision and Soft Cross-Modal Gating"
+  },
+  "arxiv:2612.46525v2": {
+    "source": "arxiv",
+    "title": "OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving"
+  },
+  "arxiv:2612.40950": {
+    "source": "top_journal",
+    "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos"
+  },
+  "doi:10.48550/arxiv.2612.40650": {
+    "source": "top_journal",
+    "title": "PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction"
+  },
+  "arxiv:2612.48091v1": {
+    "source": "arxiv",
+    "title": "Keep the Detail, Leave the Light: RGB-NIR Fusion for Depth at Night and under Overexposure"
+  },
+  "arxiv:2612.48076v1": {
+    "source": "arxiv",
+    "title": "ChartSplat: Local Geometry from Correspondences for Feedforward Gaussian Splatting"
+  },
+  "arxiv:2612.47963v1": {
+    "source": "arxiv",
+    "title": "Seeing Is Not Believing: Object Permanence for Online Zero-Shot 3D Segmentation in a Changing World"
+  },
+  "arxiv:2612.47951v1": {
+    "source": "arxiv",
+    "title": "VON-LIO: Uncertainty-Aware Viewpoint-Oriented Normals for Indoor LiDAR-Inertial Odometry Under Structural Occlusion"
+  },
+  "arxiv:2612.47774v1": {
+    "source": "arxiv",
+    "title": "Self-Supervised Object-Centric Cross-View Reasoning from a Single Image"
+  },
+  "arxiv:2612.47768v1": {
+    "source": "arxiv",
+    "title": "MoSt-GS: Physics-Based Monocular Reconstruction of Motion and Internal Stress with Gaussian Splatting"
+  },
+  "arxiv:2612.47511v1": {
+    "source": "arxiv",
+    "title": "When Two Wrongs Almost Make a Right: Systematic Errors in the KITTI Odometry Benchmark"
+  },
+  "arxiv:2612.47329v1": {
+    "source": "arxiv",
+    "title": "WiGS: WiFi-Informed Gaussian Splatting for Physically Grounded Reconstruction and Relighting"
+  },
+  "arxiv:2612.41645v1": {
+    "source": "arxiv",
+    "title": "HippoMapping: A Hippocampal-Inspired Cognitive Mapping"
+  },
+  "arxiv:2612.40687v2": {
+    "source": "arxiv",
+    "title": "Compact and Unified Feed-Forward 4D Gaussian Splatting"
+  },
+  "arxiv:2612.45778v1": {
+    "source": "arxiv",
+    "title": "VDASplat: Feed-Forward Viewpoint-Guided Decoupled Adaptation and Rendering"
+  },
+  "doi:10.3390/jimaging0004772228": {
+    "source": "top_journal",
+    "title": "Uncertainty-Driven Cross-View Registration and Fusion for Partially Overlapping Point Clouds of Mechanical Parts"
+  },
+  "doi:10.48550/arxiv.2612.41174": {
+    "source": "top_journal",
+    "title": "Acquisition-Physics-Defined Joint-Embedding Multi-View Learning for 3D Computed Tomography"
   }
 }
