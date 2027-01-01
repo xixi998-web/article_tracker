@@ -31686,5 +31686,117 @@
   "doi:10.29050/harranziraat.1182221": {
     "source": "top_journal",
     "title": "Can disease-suppressive soils be a solution for multiple stresses?"
+  },
+  "arxiv:2612.48734v1": {
+    "source": "arxiv",
+    "title": "Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis"
+  },
+  "doi:10.3390/s0004703449": {
+    "source": "top_journal",
+    "title": "DynaSem-GS: Robust Semantic SLAM with 3D Gaussian Splatting for Dynamic Environments"
+  },
+  "arxiv:2612.48688v1": {
+    "source": "arxiv",
+    "title": "Hiding in Plain Sight: Test-Time Invisible Watermark Attack in Feed-Forward 3D Gaussian Splatting"
+  },
+  "arxiv:2612.42018": {
+    "source": "top_journal",
+    "title": "Impact of Viewpoint Optimality and Localization Accuracy on UAV-based 3D Gaussian Splatting"
+  },
+  "doi:10.48550/arxiv.2612.42213": {
+    "source": "top_journal",
+    "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views"
+  },
+  "arxiv:2612.41737": {
+    "source": "top_journal",
+    "title": "WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids"
+  },
+  "arxiv:2612.50084v1": {
+    "source": "arxiv",
+    "title": "Heterogeneous Multi-Robot Air-Ground Collaborative SLAM"
+  },
+  "arxiv:2612.44466v2": {
+    "source": "arxiv",
+    "title": "Structure over Appearance: Label-Efficient Pretraining for Neural Radiance Fields"
+  },
+  "arxiv:2612.41763": {
+    "source": "top_journal",
+    "title": "Gate3R: Confidence-Gated Prior Selection for Feed-Forward 3D Reconstruction"
+  },
+  "arxiv:2612.49141v1": {
+    "source": "arxiv",
+    "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks"
+  },
+  "arxiv:2612.50274v1": {
+    "source": "arxiv",
+    "title": "TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion"
+  },
+  "arxiv:2612.50024v1": {
+    "source": "arxiv",
+    "title": "STGSD: Street Gaussians with DIFIX for High-Quality Novel View Synthesis"
+  },
+  "doi:10.48550/arxiv.2612.41717": {
+    "source": "top_journal",
+    "title": "Reliability-Aware Temporal Multimodal Fusion of LiDAR and 4D Radar for Adverse-Weather 3D Object Detection"
+  },
+  "arxiv:2612.41688": {
+    "source": "top_journal",
+    "title": "ActMVS++: Online Monocular Active Reconstruction with Accurate Pose Estimation and Hierarchical Planning"
+  },
+  "arxiv:2612.50067v1": {
+    "source": "arxiv",
+    "title": "DirectDraw: Evaluating Proposal-Free 3D Car Annotation with Vision-Language Models for Detector Training"
+  },
+  "arxiv:2612.50035v1": {
+    "source": "arxiv",
+    "title": "QR-DOV: A DeepONet-Aided Unscented Kalman Filter for Quadrupedal Robot Navigation"
+  },
+  "arxiv:2612.49991v1": {
+    "source": "arxiv",
+    "title": "Adaptive Scene Change-Based Loop Closure Detection via a Pyramid- and Heap-Based Dual-Codebook"
+  },
+  "arxiv:2612.49943v1": {
+    "source": "arxiv",
+    "title": "ConsCa: Context-Aware Scale Estimation for Long-Horizon Monocular 3D Reconstruction"
+  },
+  "arxiv:2612.49401v1": {
+    "source": "arxiv",
+    "title": "Monotone Camera Response Calibration for HDR 3D Reconstruction"
+  },
+  "arxiv:2612.49116v1": {
+    "source": "arxiv",
+    "title": "Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception"
+  },
+  "arxiv:2612.49085v1": {
+    "source": "arxiv",
+    "title": "A Unified 3D Generation Model for the Agent Era"
+  },
+  "arxiv:2612.48844v1": {
+    "source": "arxiv",
+    "title": "CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction"
+  },
+  "arxiv:2612.48477v1": {
+    "source": "arxiv",
+    "title": "VGGSaT: Learning Pose and Geometry in Orbit"
+  },
+  "doi:10.53093/mephoj.1884916": {
+    "source": "top_journal",
+    "title": "Smartphone-Based Photogrammetry for 3D Reconstruction: A Comparative Study of SfM and AI-Assisted Approaches"
+  },
+  "doi:10.12989/ose.2026.16.4.06": {
+    "source": "top_journal",
+    "title": "Elevation angle estimation for AUV-based 3D reconstruction using imaging sonar’s tilt and altitude"
+  },
+  "arxiv:2612.49149v1": {
+    "source": "arxiv",
+    "title": "Weight-Space 3D Object Localization on Real-World NeRFs"
+  },
+  "doi:10.3390/a0004686464": {
+    "source": "top_journal",
+    "title": "Robust Point Cloud Registration with Spectral Geometric Enhancement and Radial Consistency"
+  },
+  "doi:10.1002/mp.70792": {
+    "source": "top_journal",
+    "title": "Dual‐filament 3D printing of patient‐specific CT phantoms with embedded implants and tunable metal‐artifact intensity"
   }
 }
