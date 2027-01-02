@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Tracker</title>
+<style>:root{--acc:#16a34a}</style>
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--text:#0f172a;--muted:#667085;--border:#e5e7eb;--acc:#2563eb}
+:root[data-theme="dark"]{--bg:#0b0f17;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--border:#1f2937;--acc:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6}
+.container{max-width:900px;margin:0 auto;padding:18px}
+.header{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:8px 0 16px;flex-wrap:wrap}
+h1{font-size:22px;margin:0}
+.badge{font-size:12px;color:#111827;background:var(--acc);padding:2px 8px;border-radius:999px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.title{font-weight:700;margin:0 0 6px 0;font-size:18px}
+.meta-line{color:var(--muted);font-size:13px;margin:2px 0}
+.links a{color:var(--acc);text-decoration:none;margin-right:12px}
+.links a:hover{text-decoration:underline}
+.detail{margin-top:10px;background:rgba(2,6,23,.03);border:1px solid var(--border);border-radius:10px;padding:8px 10px}
+summary{cursor:pointer;color:var(--acc)}
+.mono{white-space:pre-wrap;background:rgba(2,6,23,.03);border:1px solid var(--border);padding:10px;border-radius:10px}
+.tier-badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px}
+.tier-core{background:#dbeafe;color:#1d4ed8}
+.tier-proxy{background:#fef3c7;color:#92400e}
+.tier-eco{background:#d1fae5;color:#065f46}
+.tier-noise{background:#f3f4f6;color:#6b7280}
+[data-theme="dark"] .tier-core{background:#1e3a5f;color:#93c5fd}
+[data-theme="dark"] .tier-proxy{background:#422006;color:#fbbf24}
+[data-theme="dark"] .tier-eco{background:#064e3b;color:#6ee7b7}
+[data-theme="dark"] .tier-noise{background:#374151;color:#9ca3af}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--border);background:var(--card);padding:6px 10px;border-radius:10px;cursor:pointer;color:var(--text)}
+.btn:hover{border-color:var(--acc)}
+.hr{height:1px;background:var(--border);margin:14px 0}
+.history-list a{display:block;color:var(--acc);text-decoration:none;margin:4px 0}
+.history-list a:hover{text-decoration:underline}
+.footer{color:var(--muted);font-size:13px;margin:20px 0 10px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>Paper Tracker</h1>
+<div style="display:flex;gap:10px;align-items:center">
+
+<div class="controls">
+  <button class="btn" onclick="__toggleTheme()">Theme: <span id="theme-label" style="margin-left:6px">AUTO</span></button>
+  <button class="btn" onclick="__expandAll(true)">Expand All</button>
+  <button class="btn" onclick="__expandAll(false)">Collapse All</button>
+</div>
+<span class="badge">2027-01-02 07:33 · Core 4 · Proxy 1 · Eco 1</span>
+</div>
+</div>
+<div class="hr"></div>
+<div class="row">
+<div class="card"><div class="title">Pyroligneous acid for saline-alkaline soils amelioration: Current understanding and future perspectives.<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">4</span></div>
+<div class="meta-line">Authors: Li Wang, Hao-Tian Pang, Yan-Zhi Liu, Wei Mao, Han Guo...</div>
+<div class="meta-line">Venue: Journal of environmental management</div>
+<div class="meta-line">Published: 2026-12-26</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/b206b9636b03a7c7bb59715a86cb67460cfa0dfc">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">The reclamation of large tracts of salt-affected soils worldwide for use as reserve cropland is of vital strategic importance. However, saline-alkaline soils are subjected to dual saline and alkaline stresses coupled with complex environmental conditions, and remain extremely recalcitrant to amelioration. Pyroligneous acid (PA), a novel biomass-derived product rich in organic acids and other bioactive compounds, was demonstrated to regulate soil pH, improve soil nutrient status, and activate soil biochemical functions. These multifunctional characteristics were recognized to render PA highly promising for the efficient amelioration of saline-alkaline soils. Matching analyses between the intrinsic components of PA and the physicochemical limitations of saline-alkaline soils were conducted. Dose-dependent effects of PA on saline-alkaline soil amelioration were explored. The targeted conditioning efficacy of PA&#x27;s main components in improving the nutritional status of saline-alkaline soils was summarized. Mechanisms whereby soil biochemical functions were activated by PA were elucidated, and the plant growth-promoting potential of remediated saline-alkaline soils utilized as reserve cropland was assessed. The practical feasibility and future prospects of PA application for saline-alkaline soil amelioration were also discussed. Innovative technical approaches for the amelioration of saline-alkaline soils were finally provided.</div></details>
+</div>
+<div class="card"><div class="title">Exploratory assessment of asbestos and heavy metals in earthquake debris-affected soils at ten Hatay sites<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">4</span></div>
+<div class="meta-line">Authors: Engin Eribol, S. Turp</div>
+<div class="meta-line">Venue: International Journal of Agriculture, Environment and Food Sciences</div>
+<div class="meta-line">Published: 2026-12-26</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/b463e69932ccd19a5f3eace6835312d8879d9a62">Abs</a> · <a href="https://dergipark.org.tr/en/download/article-file/6684920">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Debris from the 6 February 2023 Kahramanmaraş earthquakes may leave asbestos and metals in nearby soils, but data from the period after debris removal are scarce. This exploratory study screened asbestos and ten elements in soil-debris mixtures (0–30 cm) collected on 24–31 March 2026 at ten purposively selected sites in Defne, Antakya, Kırıkhan, Serinyol and Ovakent (central and northern Hatay, Türkiye). Asbestos was determined by ASTM D7521 (polarized light microscopy; analytical sensitivity 0.25% by weight) outside the laboratory&#x27;s accreditation scope, and Al, Cd, Co, Cr, Cu, Fe, Mn, Ni, Pb and Zn by inductively coupled plasma optical emission spectrometry after acid digestion. Asbestos was not detected in any sample; with ten samples, the 95% upper confidence bound for the proportion of positive sites is 31%, so absence is not demonstrated. The laboratory reported lead at 1814.81–2000.00 mg/kg (median 1846.38 mg/kg), 4.5–5.0 times the Turkish generic residential limit (400 mg/kg) and 9–10 times the US EPA residential screening level (200 mg/kg); the exceedance holds within the 24.8% measurement uncertainty. Chromium and cobalt were below 2 mg/kg in all samples except cobalt in two, and Al, Fe and Ni were far below regional soil values, indicating incomplete extraction of lithogenic elements; all results are therefore acid-extractable concentrations. The near-uniform lead values (coefficient of variation 2.9%) and the low lithogenic elements mean that the lead data require independent verification. A rank association between lead and cadmium (Spearman rho = 0.830, permutation p = 0.005) did not persist when adjacent sites were merged. The findings are preliminary; follow-up sampling with background sites, soil pH and independently verified lead analyses is needed.</div></details>
+</div>
+<div class="card"><div class="title">Microbial Diversity and Hydrocarbon-Degrading Bacteria in Petroleum-Contaminated Soils of Oil-Producing Communities in Rivers State, Nigeria<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Idongesit Covenant F., Obunadike Joy C., Okoye Chinenye V., Egwu Joel O., Okorie Emmanuel K....</div>
+<div class="meta-line">Venue: Asian Journal of Biotechnology and Bioresource Technology</div>
+<div class="meta-line">Published: 2026-12-26</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/0cdc316b99033d1c2f3facea23736b4a04126314">Abs</a> · <a href="https://doi.org/10.9734/ajb2t/2026/v12i4357">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Petroleum hydrocarbon contamination poses persistent ecological and public health risks across the Niger Delta, making the identification of indigenous hydrocarbon-degrading microorganisms important for site-specific bioremediation. This study evaluated the physicochemical properties, total petroleum hydrocarbon (TPH) concentrations and hydrocarbon-utilising bacterial (HUB) communities of surface soils (0–15 cm) collected from four petroleum-impacted communities in Rivers State, Nigeria (Bodo, K-Dere, Tombia and Okrika) and an unimpacted reference community (Umuanyagu). Soil physicochemical parameters were determined using standard analytical protocols; TPH (C₈–C₄₀) was quantified using gas chromatography–flame ionisation detection (GC-FID), and total heterotrophic bacteria (THB) and HUB were enumerated using culture-dependent plate counts. Purified bacterial isolates were presumptively identified through phenotypic characterisation, screened for hydrocarbon utilisation and evaluated for quantitative biodegradation performance over 28 days. Petroleum-impacted soils were moderately acidic (pH 5.42 ± 0.16 to 5.83 ± 0.18) and exhibited elevated electrical conductivity (318.46–486.35 μS/cm), organic carbon (2.91–3.84%) and TPH concentrations (964.28 ± 58.72 to 1,486.72 ± 85.36 mg/kg) compared with the Umuanyagu reference soil (pH 6.71 ± 0.12; TPH 42.16 ± 6.35 mg/kg). Bacterial populations were also higher in the impacted soils, with the highest THB and HUB counts recorded in Bodo (7.42 ± 0.21 and 6.38 ± 0.19 log₁₀ CFU/g, respectively; HUB/THB geometric mean ratio = 9.12%) and the lowest in Umuanyagu (5.86 ± 0.18 and 4.12 ± 0.15 log₁₀ CFU/g, respectively; ratio = 1.82%). Exploratory Pearson correlation analysis across the five community means revealed strong positive associations between TPH and organic carbon (r = 0.9983), THB (r = 0.9990) and HUB (r = 0.9980), alongside strong negative correlations between pH and the measured contamination and bacterial parameters (r = −0.9946 to −0.9860; Bonferroni-adjusted p &lt; 0.05). Of the 60 bacterial isolates recovered and assigned to nine presumptive bacterial groups, 43 (71.7%) demonstrated hydrocarbon-utilising potential. The predominant isolates were Pseudomonas aeruginosa (23.3%), Bacillus subtilis (16.7%) and Acinetobacter sp. (13.3%). In quantitative liquid-culture assays conducted at an initial TPH concentration of 100.00 mg/L, P. aeruginosa exhibited the highest removal efficiency (78.6% gross reduction; 73.4% net biodegradation after correction for 5.2% abiotic loss), followed by Rhodococcus sp. (74.2% gross; 69.0% net) and Acinetobacter sp. (69.8% gross; 64.6% net). These findings indicate that petroleum-impacted soils in the study area harbour indigenous bacterial populations with considerable hydrocarbon-degrading potential, providing a microbiological basis for further investigation of targeted bioaugmentation and biostimulation approaches.</div></details>
+</div>
+<div class="card"><div class="title">Resilient, Affordable, Offline-First IoT Architecture for Rural Smallholder Agriculture under Intermittent Connectivity and Power Constraints<span class="tier-badge tier-core">CORE</span><span class="tier-badge tier-core" style="margin-left:4px">3</span></div>
+<div class="meta-line">Authors: Maw Maw, Ye Thu Aung</div>
+<div class="meta-line">Venue: Andalasian International Journal of Information Technology for Livelihood</div>
+<div class="meta-line">Published: 2026-12-26</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/28edb6ae8318c438264bdd3a85be4e3b5c319ae5">Abs</a> · <a href="https://aijitl.lppm.unand.ac.id/index.php/aijitl/article/download/offline-first-iot-architecture-rural-smallholder-agriculture/9">PDF</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Smallholder agricultural initiatives in topographically constrained, resource-limited rural environments are frequently undermined by infrastructural assumptions that presume continuous cloud reachability, stable electricity grids, and inexpensive recurring data telemetry. Field deployments across developing agricultural landscapes consistently identify erratic mobile network coverage, recurring communications billing, challenging maintenance logistics, and volatile power supplies as primary failure vectors that precipitate premature operational abandonment. This study develops an evidence-informed, non-empirical architectural design for an affordable, offline-first agricultural Internet of Things (IoT) system engineered to maintain high utility during prolonged network disconnection and severe energy harvesting deficits. Grounded in the C4 architectural modeling framework, the proposed system establishes a decoupled three-tier topology comprising low-power physical sensing nodes, an autonomous single-board edge gateway, and an opportunistic upstream synchronization pipeline. Sensor nodes measure soil moisture, soil pH, and microclimatic variables, communicating over sub-gigahertz LoRa links to the edge gateway. The gateway maintains a persistent local time-series datastore, provides autonomous closed-loop irrigation decision support, and exposes a local-first web interface to growers without external Internet dependencies. Data resilience across intermittent uplinks is achieved by decoupling immutable time-series telemetry, governed by globally unique event identifiers, durable append-only queues, and idempotent ingestion, from concurrently mutable shared state, which is coordinated using Conflict-Free Replicated Data Types (CRDTs). Furthermore, the architecture incorporates multi-stage brownout-aware graceful degradation, sensor-fault isolation, and analytical energy-neutral sizing. Constraint analyses, formal synchronization latency models, and a ten-dimensional validation benchmark matrix demonstrate how the offline-first paradigm eliminates reliance on commercial cloud subscriptions, reinforces household economic endurance, and delivers long-term technical viability for smallholder agriculture.</div></details>
+</div>
+<div class="card"><div class="title">Multi-media contaminant transport modeling in subsurface water-soil systems: A case study of uranium.<span class="tier-badge tier-proxy">PROXY</span><span class="tier-badge tier-core" style="margin-left:4px">2</span></div>
+<div class="meta-line">Authors: Chao Chen, Cheng-Long Xu, Peng-Liang Liang, Jun Zhu</div>
+<div class="meta-line">Venue: Journal of environmental radioactivity</div>
+<div class="meta-line">Published: 2026-12-26</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/f3e23eee65a918b8afec3317459517c1ac9d1916">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Numerical models are critical for assessing the environmental migration of radionuclides from nuclear facilities. Uranium mobility is largely dependent on its valence state, and spent fuel also contains fission products, plutonium and minor actinides. Oxidation of spent UO2 accelerates nuclide leaching and migration. This study established a refined nuclide migration model for soil and groundwater via hydrogeochemical simulation and dynamic column tests. Multiple environmental conditions, nuclide speciation transformation, multi-media adsorption and convective dispersion were fully coupled. PHREEQC simulation showed the equilibrium pH was 7.363, and dissolved uranium mainly existed as hexavalent complexes, with (UO2)2CO3(OH)3- accounting for 25.5%. Hydrus-1D fitting revealed asymmetric breakthrough curves of 3H and U in strongly weathered granite due to heterogeneous structure and preferential flow. Medium sand and gravelly sand presented symmetrical curves, indicating more uniform media and weaker physical non-equilibrium effects.</div></details>
+</div>
+<div class="card"><div class="title">Sepiolite amendment reduces cadmium accumulation in Panax notoginseng via coordinated physicochemical immobilization and rhizosphere microbiome restructuring.<span class="tier-badge tier-eco">ECO</span><span class="tier-badge tier-core" style="margin-left:4px">1</span></div>
+<div class="meta-line">Authors: Li-Jie Jia, Zhi-Hui Huang, Tai-Xin Yang, Chun-Qi Lu, Qi Yan...</div>
+<div class="meta-line">Venue: Journal of hazardous materials</div>
+<div class="meta-line">Published: 2026-12-26</div>
+<div class="links" style="margin-top:8px"><a href="https://www.semanticscholar.org/paper/5688c752d588ed77f73183181fda6ee6af692d8d">Abs</a></div>
+<details class="detail"><summary>Abstract</summary><div class="mono">Simultaneously mitigating heavy metal accumulation and enhancing the quality of medicinal crops in contaminated soils remains a major challenge. Here, sepiolite (10, 20, and 30 g kg-1) was applied in a pot experiment to evaluate its remediation efficacy on Panax notoginseng under Cd stress (16.07 mg kg-1). Compared with the Cd treatment, sepiolite reduced soil available Cd by 19.2%-34.0% and root Cd concentration by 68.0%-80.3%, while substantially increasing total saponin content. SEM-EDS, FTIR, and XPS analyses showed distinct Cd2+ adsorption on sepiolite, accompanied by spectral shifts, decreases in surface Si-OH and Mg-OH groups, and changes in carbonate phases. In PLS-PM, sepiolite modified pH and dissolved organic carbon (DOC) contents, which were negatively and positively associated with available Cd, respectively. Furthermore, sepiolite promoted deterministic homogeneous selection in the rhizosphere microbiome and enriched Sphingomonas. Relative importance (LMG) analysis identified Sphingomonas as a major contributor, and partial correlation showed its strong negative correlations with soil available Cd and root Cd. In cross-kingdom networks, Sphingomonas correlated positively with root genes involved in DNA repair, but negatively with genes related to autophagy, peroxisome function, and oxidative phosphorylation. Overall, sepiolite alleviated Cd stress and improved saponin content in P. notoginseng, which was closely associated with both physicochemical Cd adsorption and rhizosphere microbiome restructuring.</div></details>
+</div>
+</div>
+<details style="margin-top:16px" class="detail"><summary>History</summary>
+<div class="history-list">
+
+</div>
+</details>
+<div class="footer">Generated by article_tracker</div>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  function apply(t){
+    if(t==='dark')root.setAttribute('data-theme','dark');
+    else if(t==='light')root.removeAttribute('data-theme');
+    else{
+      if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)
+        root.setAttribute('data-theme','dark');
+      else root.removeAttribute('data-theme');
+    }
+  }
+  var t=localStorage.getItem('theme')||'light';
+  if(!['light','dark','auto'].includes(t))t='light';
+  apply(t);
+  window.__toggleTheme=function(){
+    var cur=localStorage.getItem('theme')||'light';
+    if(cur==='light')cur='dark';
+    else if(cur==='dark')cur='auto';
+    else cur='light';
+    localStorage.setItem('theme',cur);apply(cur);
+    var el=document.getElementById('theme-label');
+    if(el)el.textContent=cur.toUpperCase();
+  };
+  window.__expandAll=function(open){
+    document.querySelectorAll('details').forEach(function(d){d.open=!!open});
+  };
+})();
+</script>
+</body>
+</html>
