@@ -31850,5 +31850,65 @@
   "doi:10.12912/27197050/244871": {
     "source": "top_journal",
     "title": "Using Earth remote sensing data to assess water-ecological risks and the state of a river basin"
+  },
+  "doi:10.52202/079017-1735": {
+    "source": "top_journal",
+    "title": "USCILab3D: A Large-scale, Long-term, Semantically Annotated Outdoor Dataset"
+  },
+  "arxiv:2612.51197v1": {
+    "source": "arxiv",
+    "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene"
+  },
+  "arxiv:2612.51075v1": {
+    "source": "arxiv",
+    "title": "CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting"
+  },
+  "arxiv:2612.51054v1": {
+    "source": "arxiv",
+    "title": "PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting"
+  },
+  "arxiv:2612.50817v1": {
+    "source": "arxiv",
+    "title": "PHAME: Polar Hierarchical Adaptive Multi-task Encoder for Joint 3D Detection and Occupancy Prediction"
+  },
+  "arxiv:2612.51029v1": {
+    "source": "arxiv",
+    "title": "ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality"
+  },
+  "arxiv:2612.50547v1": {
+    "source": "arxiv",
+    "title": "Where to Focus Matters: Cubic Unfolding Interaction for Efficient Semi-Dense Feature Matching"
+  },
+  "arxiv:2612.42481": {
+    "source": "top_journal",
+    "title": "Automated virtual forest reconstruction from terrestrial lidar for radiative transfer simulation and synthetic data generation"
+  },
+  "arxiv:2612.51123v1": {
+    "source": "arxiv",
+    "title": "I-Init: IMU-Only Initialization for Learning Inertial Odometry"
+  },
+  "arxiv:2612.50864v1": {
+    "source": "arxiv",
+    "title": "Revisiting spherical SIFT"
+  },
+  "arxiv:2612.42756": {
+    "source": "top_journal",
+    "title": "STAGEs: Static-Temporal Adaptive Gaussian Estimation"
+  },
+  "doi:10.21009/ijlecr.v12i2.67272": {
+    "source": "top_journal",
+    "title": "Representation of Identity and Collective Memory of the Mandar Community in the Song Topole di Balitung"
+  },
+  "doi:10.3390/horticulturae0004707659": {
+    "source": "top_journal",
+    "title": "A 3D Reconstruction Method Integrating Geometric Complexity Perception and Adaptive Density Control for Apple Trees"
+  },
+  "arxiv:2612.42505": {
+    "source": "top_journal",
+    "title": "A fast hierarchical radial basis functions method to reconstruct surfaces"
+  },
+  "arxiv:2612.42853": {
+    "source": "top_journal",
+    "title": "AnchorGen: Consistent 3D Vehicle Asset Generation from Sparse Roadside Observations"
   }
 }
